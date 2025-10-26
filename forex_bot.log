@@ -1,0 +1,1921 @@
+2025-10-26 16:08:37,458 - ForexBot - INFO - ✅ تم تكوين Gemini AI (gemini-pro)
+2025-10-26 16:08:47,949 - ForexBot - WARNING - ⚠️ Alpha Vantage API key غير موجود
+2025-10-26 16:08:47,951 - ForexBot - WARNING - ⚠️ Twelve Data API key غير موجود
+2025-10-26 16:08:48,071 - ForexBot - INFO - ✅ تم إنشاء جداول قاعدة البيانات
+2025-10-26 16:08:48,071 - ForexBot - INFO - 🔄 بدء جمع بيانات EUR/USD من جميع المصادر...
+2025-10-26 16:08:48,726 - ForexBot - ERROR - ❌ خطأ في Yahoo Finance (EUR/USD): 'tuple' object has no attribute 'lower'
+2025-10-26 16:08:48,726 - ForexBot - WARNING - ⚠️ لم يتم جمع أي بيانات لـ EUR/USD
+2025-10-26 16:08:48,764 - ForexBot - INFO - 🔒 تم إغلاق الاتصال بقاعدة البيانات
+2025-10-26 16:09:24,159 - ForexBot - WARNING - ⚠️ Alpha Vantage API key غير موجود
+2025-10-26 16:09:24,159 - ForexBot - WARNING - ⚠️ Twelve Data API key غير موجود
+2025-10-26 16:09:24,182 - ForexBot - INFO - ✅ تم إنشاء جداول قاعدة البيانات
+2025-10-26 16:09:24,183 - ForexBot - INFO - 🔄 بدء جمع بيانات EUR/USD من جميع المصادر...
+2025-10-26 16:09:24,606 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Yahoo Finance: 1349 سجل
+2025-10-26 16:09:24,607 - ForexBot - INFO - ✅ تم دمج 1 مصادر بيانات لـ EUR/USD: 1349 سجل
+2025-10-26 16:09:24,611 - ForexBot - INFO - 🔒 تم إغلاق الاتصال بقاعدة البيانات
+2025-10-26 16:09:52,485 - ForexBot - WARNING - ⚠️ Alpha Vantage API key غير موجود
+2025-10-26 16:09:52,486 - ForexBot - WARNING - ⚠️ Twelve Data API key غير موجود
+2025-10-26 16:09:52,539 - ForexBot - INFO - ✅ تم إنشاء جداول قاعدة البيانات
+2025-10-26 16:09:52,540 - ForexBot - INFO - 🔄 بدء جمع بيانات EUR/USD من جميع المصادر...
+2025-10-26 16:09:53,428 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Yahoo Finance: 1349 سجل
+2025-10-26 16:09:53,430 - ForexBot - INFO - ✅ تم دمج 1 مصادر بيانات لـ EUR/USD: 1349 سجل
+2025-10-26 16:09:53,448 - ForexBot - INFO - 🔒 تم إغلاق الاتصال بقاعدة البيانات
+2025-10-26 16:09:53,449 - ForexBot - INFO - 🔄 بدء حساب جميع المؤشرات الفنية...
+2025-10-26 16:09:53,454 - ForexBot - INFO - ✅ تم حساب RSI (period=14)
+2025-10-26 16:09:53,457 - ForexBot - INFO - ✅ تم حساب MACD (fast=12, slow=26, signal=9)
+2025-10-26 16:09:53,459 - ForexBot - INFO - ✅ تم حساب EMA للفترات: [9, 21, 50]
+2025-10-26 16:09:53,463 - ForexBot - INFO - ✅ تم حساب Bollinger Bands (period=20, std=2)
+2025-10-26 16:09:53,475 - ForexBot - INFO - ✅ تم حساب ATR (period=14)
+2025-10-26 16:09:53,482 - ForexBot - INFO - ✅ تم حساب ميزات السعر الإضافية
+2025-10-26 16:09:53,485 - ForexBot - WARNING - ⚠️ بيانات الحجم غير متوفرة
+2025-10-26 16:09:53,501 - ForexBot - INFO - 🗑️ تم حذف 94 صف يحتوي على قيم مفقودة
+2025-10-26 16:09:53,503 - ForexBot - INFO - ✅ اكتملت جميع المؤشرات الفنية - البيانات النهائية: 1255 صف
+2025-10-26 16:09:53,508 - ForexBot - INFO - 📊 تم تحضير 22 ميزة للتعلم الآلي
+2025-10-26 16:09:53,509 - ForexBot - INFO -    الميزات: rsi, macd, macd_signal, macd_diff, ema_9...
+2025-10-26 16:09:53,510 - ForexBot - INFO - ✅ تم تكوين Gemini AI (gemini-pro)
+2025-10-26 16:09:53,510 - ForexBot - INFO - ℹ️ لم يتم العثور على نموذج محفوظ - سيتم التدريب عند الحاجة
+2025-10-26 16:09:53,510 - ForexBot - INFO - 🔧 جهاز LSTM: cpu
+2025-10-26 16:09:53,510 - ForexBot - INFO - ℹ️ لم يتم العثور على نموذج محفوظ - سيتم التدريب عند الحاجة
+2025-10-26 16:09:53,511 - ForexBot - INFO - ✅ تم إنشاء Ensemble Predictor
+2025-10-26 16:09:53,511 - ForexBot - INFO - 🤖 بدء Ensemble prediction لـ EUR/USD...
+2025-10-26 16:09:53,511 - ForexBot - INFO - 🤖 إرسال طلب تحليل إلى Gemini لـ EUR/USD...
+2025-10-26 16:09:53,866 - ForexBot - ERROR - ❌ خطأ في Gemini analysis: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2025-10-26 16:09:53,866 - ForexBot - WARNING - ⚠️ النموذج غير مدرب
+2025-10-26 16:09:53,867 - ForexBot - WARNING - ⚠️ النموذج غير مدرب
+2025-10-26 16:09:53,867 - ForexBot - INFO - ✅ Ensemble نتيجة: neutral (ثقة: 0.00%, اتفاق: 3/3)
+2025-10-26 16:10:16,980 - ForexBot - WARNING - ⚠️ Alpha Vantage API key غير موجود
+2025-10-26 16:10:16,984 - ForexBot - WARNING - ⚠️ Twelve Data API key غير موجود
+2025-10-26 16:10:17,152 - ForexBot - INFO - ✅ تم إنشاء جداول قاعدة البيانات
+2025-10-26 16:10:17,153 - ForexBot - INFO - ✅ تم تكوين Gemini AI (gemini-pro)
+2025-10-26 16:10:17,153 - ForexBot - INFO - ℹ️ لم يتم العثور على نموذج محفوظ - سيتم التدريب عند الحاجة
+2025-10-26 16:10:17,153 - ForexBot - INFO - 🔧 جهاز LSTM: cpu
+2025-10-26 16:10:17,154 - ForexBot - INFO - ℹ️ لم يتم العثور على نموذج محفوظ - سيتم التدريب عند الحاجة
+2025-10-26 16:10:17,154 - ForexBot - INFO - ✅ تم إنشاء Ensemble Predictor
+2025-10-26 16:10:17,154 - ForexBot - INFO - ✅ تم إنشاء Performance Tracker
+2025-10-26 16:10:17,482 - ForexBot - INFO - ✅ تم تسجيل المعالجات
+2025-10-26 16:10:17,483 - ForexBot - INFO - ✅ تم إنشاء Telegram Bot
+2025-10-26 16:10:17,483 - ForexBot - INFO - 🚀 بدء تشغيل Telegram Bot...
+2025-10-26 16:10:25,743 - ForexBot - INFO - 👤 مستخدم جديد: Garren_Support
+2025-10-26 16:10:47,080 - ForexBot - INFO - ✅ تم تكوين Gemini AI (gemini-1.5-flash)
+2025-10-26 16:10:47,081 - ForexBot - INFO - 🤖 إرسال طلب تحليل إلى Gemini لـ EUR/USD...
+2025-10-26 16:10:47,348 - ForexBot - ERROR - ❌ خطأ في Gemini analysis: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2025-10-26 16:10:53,081 - ForexBot - INFO - 📩 رسالة: 📈 الإحصائيات
+2025-10-26 16:10:56,677 - ForexBot - INFO - 📩 رسالة: 💱 الأزواج المتاحة
+2025-10-26 16:11:02,509 - ForexBot - INFO - 📩 رسالة: ⚙️ الإعدادات
+2025-10-26 16:11:09,751 - ForexBot - INFO - 📩 رسالة: 📊 إشارة جديدة
+2025-10-26 16:11:10,247 - ForexBot - INFO - 🔄 جمع بيانات EUR/USD...
+2025-10-26 16:11:10,248 - ForexBot - INFO - 🔄 بدء جمع بيانات EUR/USD من جميع المصادر...
+2025-10-26 16:11:10,569 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Yahoo Finance: 1349 سجل
+2025-10-26 16:11:10,573 - ForexBot - INFO - ✅ تم دمج 1 مصادر بيانات لـ EUR/USD: 1349 سجل
+2025-10-26 16:11:10,576 - ForexBot - INFO - 🔄 حساب المؤشرات الفنية...
+2025-10-26 16:11:10,576 - ForexBot - INFO - 🔄 بدء حساب جميع المؤشرات الفنية...
+2025-10-26 16:11:10,579 - ForexBot - INFO - ✅ تم حساب RSI (period=14)
+2025-10-26 16:11:10,580 - ForexBot - INFO - ✅ تم حساب MACD (fast=12, slow=26, signal=9)
+2025-10-26 16:11:10,583 - ForexBot - INFO - ✅ تم حساب EMA للفترات: [9, 21, 50]
+2025-10-26 16:11:10,586 - ForexBot - INFO - ✅ تم حساب Bollinger Bands (period=20, std=2)
+2025-10-26 16:11:10,599 - ForexBot - INFO - ✅ تم حساب ATR (period=14)
+2025-10-26 16:11:10,609 - ForexBot - INFO - ✅ تم حساب ميزات السعر الإضافية
+2025-10-26 16:11:10,610 - ForexBot - WARNING - ⚠️ بيانات الحجم غير متوفرة
+2025-10-26 16:11:10,612 - ForexBot - INFO - 🗑️ تم حذف 94 صف يحتوي على قيم مفقودة
+2025-10-26 16:11:10,612 - ForexBot - INFO - ✅ اكتملت جميع المؤشرات الفنية - البيانات النهائية: 1255 صف
+2025-10-26 16:11:10,620 - ForexBot - INFO - 📊 تم تحضير 22 ميزة للتعلم الآلي
+2025-10-26 16:11:10,620 - ForexBot - INFO -    الميزات: rsi, macd, macd_signal, macd_diff, ema_9...
+2025-10-26 16:11:10,620 - ForexBot - INFO - 🤖 بدء التنبؤ...
+2025-10-26 16:11:10,620 - ForexBot - INFO - 🤖 بدء Ensemble prediction لـ EUR/USD...
+2025-10-26 16:11:10,621 - ForexBot - INFO - 🤖 إرسال طلب تحليل إلى Gemini لـ EUR/USD...
+2025-10-26 16:11:10,867 - ForexBot - ERROR - ❌ خطأ في Gemini analysis: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2025-10-26 16:11:10,869 - ForexBot - WARNING - ⚠️ النموذج غير مدرب
+2025-10-26 16:11:10,869 - ForexBot - WARNING - ⚠️ النموذج غير مدرب
+2025-10-26 16:11:10,869 - ForexBot - INFO - ✅ Ensemble نتيجة: neutral (ثقة: 0.00%, اتفاق: 3/3)
+2025-10-26 16:11:10,870 - ForexBot - INFO - 📊 تم تسجيل إشارة: EUR/USD neutral (0.0%)
+2025-10-26 16:11:28,500 - ForexBot - INFO - ✅ تم تكوين Gemini AI (gemini-2.0-flash)
+2025-10-26 16:11:28,501 - ForexBot - INFO - 🤖 إرسال طلب تحليل إلى Gemini لـ EUR/USD...
+2025-10-26 16:11:29,670 - ForexBot - INFO - ✅ تحليل Gemini: up (ثقة: 80.00%)
+2025-10-26 16:11:52,465 - ForexBot - INFO - 📩 رسالة: 📊 إشارة جديدة
+2025-10-26 16:11:52,835 - ForexBot - INFO - 🔄 جمع بيانات EUR/USD...
+2025-10-26 16:11:52,842 - ForexBot - INFO - 🔄 بدء جمع بيانات EUR/USD من جميع المصادر...
+2025-10-26 16:11:53,010 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Yahoo Finance: 1349 سجل
+2025-10-26 16:11:53,014 - ForexBot - INFO - ✅ تم دمج 1 مصادر بيانات لـ EUR/USD: 1349 سجل
+2025-10-26 16:11:53,016 - ForexBot - INFO - 🔄 حساب المؤشرات الفنية...
+2025-10-26 16:11:53,020 - ForexBot - INFO - 🔄 بدء حساب جميع المؤشرات الفنية...
+2025-10-26 16:11:53,025 - ForexBot - INFO - ✅ تم حساب RSI (period=14)
+2025-10-26 16:11:53,028 - ForexBot - INFO - ✅ تم حساب MACD (fast=12, slow=26, signal=9)
+2025-10-26 16:11:53,029 - ForexBot - INFO - ✅ تم حساب EMA للفترات: [9, 21, 50]
+2025-10-26 16:11:53,032 - ForexBot - INFO - ✅ تم حساب Bollinger Bands (period=20, std=2)
+2025-10-26 16:11:53,045 - ForexBot - INFO - ✅ تم حساب ATR (period=14)
+2025-10-26 16:11:53,051 - ForexBot - INFO - ✅ تم حساب ميزات السعر الإضافية
+2025-10-26 16:11:53,052 - ForexBot - WARNING - ⚠️ بيانات الحجم غير متوفرة
+2025-10-26 16:11:53,054 - ForexBot - INFO - 🗑️ تم حذف 94 صف يحتوي على قيم مفقودة
+2025-10-26 16:11:53,054 - ForexBot - INFO - ✅ اكتملت جميع المؤشرات الفنية - البيانات النهائية: 1255 صف
+2025-10-26 16:11:53,057 - ForexBot - INFO - 📊 تم تحضير 22 ميزة للتعلم الآلي
+2025-10-26 16:11:53,057 - ForexBot - INFO -    الميزات: rsi, macd, macd_signal, macd_diff, ema_9...
+2025-10-26 16:11:53,057 - ForexBot - INFO - 🤖 بدء التنبؤ...
+2025-10-26 16:11:53,057 - ForexBot - INFO - 🤖 بدء Ensemble prediction لـ EUR/USD...
+2025-10-26 16:11:53,058 - ForexBot - INFO - 🤖 إرسال طلب تحليل إلى Gemini لـ EUR/USD...
+2025-10-26 16:11:53,108 - ForexBot - ERROR - ❌ خطأ في Gemini analysis: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2025-10-26 16:11:53,113 - ForexBot - WARNING - ⚠️ النموذج غير مدرب
+2025-10-26 16:11:53,113 - ForexBot - WARNING - ⚠️ النموذج غير مدرب
+2025-10-26 16:11:53,113 - ForexBot - INFO - ✅ Ensemble نتيجة: neutral (ثقة: 0.00%, اتفاق: 3/3)
+2025-10-26 16:11:53,129 - ForexBot - INFO - 📊 تم تسجيل إشارة: EUR/USD neutral (0.0%)
+2025-10-26 16:12:07,311 - ForexBot - WARNING - ⚠️ Alpha Vantage API key غير موجود
+2025-10-26 16:12:07,314 - ForexBot - WARNING - ⚠️ Twelve Data API key غير موجود
+2025-10-26 16:12:39,833 - ForexBot - WARNING - ⚠️ Alpha Vantage API key غير موجود
+2025-10-26 16:12:39,836 - ForexBot - WARNING - ⚠️ Twelve Data API key غير موجود
+2025-10-26 16:18:42,029 - ForexBot - INFO - ✅ تم الاتصال بـ Alpha Vantage
+2025-10-26 16:18:42,168 - ForexBot - INFO - ✅ تم الاتصال بـ Twelve Data
+2025-10-26 16:18:42,226 - ForexBot - INFO - ✅ تم إنشاء جداول قاعدة البيانات
+2025-10-26 16:18:42,227 - ForexBot - INFO - ✅ تم تكوين Gemini AI (gemini-2.0-flash)
+2025-10-26 16:18:42,227 - ForexBot - INFO - ℹ️ لم يتم العثور على نموذج محفوظ - سيتم التدريب عند الحاجة
+2025-10-26 16:18:42,227 - ForexBot - INFO - 🔧 جهاز LSTM: cpu
+2025-10-26 16:18:42,227 - ForexBot - INFO - ℹ️ لم يتم العثور على نموذج محفوظ - سيتم التدريب عند الحاجة
+2025-10-26 16:18:42,227 - ForexBot - INFO - ✅ تم إنشاء Ensemble Predictor
+2025-10-26 16:18:42,228 - ForexBot - INFO - ✅ تم تحميل الإحصائيات من performance_stats.json
+2025-10-26 16:18:42,228 - ForexBot - INFO - ✅ تم إنشاء Performance Tracker
+2025-10-26 16:18:42,407 - ForexBot - INFO - ✅ تم تسجيل المعالجات
+2025-10-26 16:18:42,407 - ForexBot - INFO - ✅ تم إنشاء Telegram Bot
+2025-10-26 16:18:42,407 - ForexBot - INFO - 🚀 بدء تشغيل Telegram Bot...
+2025-10-26 16:19:02,174 - ForexBot - INFO - 👤 مستخدم جديد: Garren_Support
+2025-10-26 16:19:15,123 - ForexBot - INFO - 📩 رسالة: ⚙️ الإعدادات
+2025-10-26 16:19:19,139 - ForexBot - INFO - 📩 رسالة: 📊 إشارة جديدة
+2025-10-26 16:19:19,297 - ForexBot - INFO - 🔄 جمع بيانات EUR/USD...
+2025-10-26 16:19:19,297 - ForexBot - INFO - 🔄 بدء جمع بيانات EUR/USD من جميع المصادر...
+2025-10-26 16:19:19,386 - ForexBot - ERROR - ❌ خطأ في Alpha Vantage (EUR/USD): Thank you for using Alpha Vantage! This is a premium endpoint. You may subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to instantly unlock all premium endpoints
+2025-10-26 16:19:19,438 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Twelve Data: 100 سجل
+2025-10-26 16:19:19,680 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Yahoo Finance: 1349 سجل
+2025-10-26 16:19:19,683 - ForexBot - ERROR - ❌ خطأ في توليد الإشارة: Cannot compare tz-naive and tz-aware timestamps
+2025-10-26 16:19:22,398 - ForexBot - INFO - 📩 رسالة: ❓ مساعدة
+2025-10-26 16:19:27,737 - ForexBot - INFO - 📩 رسالة: 📊 إشارة جديدة
+2025-10-26 16:19:28,159 - ForexBot - INFO - 🔄 جمع بيانات EUR/USD...
+2025-10-26 16:19:28,159 - ForexBot - INFO - 🔄 بدء جمع بيانات EUR/USD من جميع المصادر...
+2025-10-26 16:19:28,258 - ForexBot - ERROR - ❌ خطأ في Alpha Vantage (EUR/USD): Thank you for using Alpha Vantage! This is a premium endpoint. You may subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to instantly unlock all premium endpoints
+2025-10-26 16:19:28,304 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Twelve Data: 100 سجل
+2025-10-26 16:19:28,437 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Yahoo Finance: 1349 سجل
+2025-10-26 16:19:28,444 - ForexBot - ERROR - ❌ خطأ في توليد الإشارة: Cannot compare tz-naive and tz-aware timestamps
+2025-10-26 16:20:53,988 - ForexBot - INFO - 🔒 تم إغلاق الاتصال بقاعدة البيانات
+2025-10-26 16:20:53,989 - ForexBot - INFO - 🔒 تم إغلاق الموارد
+2025-10-26 16:20:58,969 - ForexBot - INFO - ✅ تم الاتصال بـ Alpha Vantage
+2025-10-26 16:20:59,092 - ForexBot - INFO - ✅ تم الاتصال بـ Twelve Data
+2025-10-26 16:20:59,106 - ForexBot - INFO - ✅ تم إنشاء جداول قاعدة البيانات
+2025-10-26 16:20:59,107 - ForexBot - INFO - ✅ تم تكوين Gemini AI (gemini-2.0-flash)
+2025-10-26 16:20:59,107 - ForexBot - INFO - ℹ️ لم يتم العثور على نموذج محفوظ - سيتم التدريب عند الحاجة
+2025-10-26 16:20:59,108 - ForexBot - INFO - 🔧 جهاز LSTM: cpu
+2025-10-26 16:20:59,108 - ForexBot - INFO - ℹ️ لم يتم العثور على نموذج محفوظ - سيتم التدريب عند الحاجة
+2025-10-26 16:20:59,108 - ForexBot - INFO - ✅ تم إنشاء Ensemble Predictor
+2025-10-26 16:20:59,108 - ForexBot - INFO - ✅ تم تحميل الإحصائيات من performance_stats.json
+2025-10-26 16:20:59,108 - ForexBot - INFO - ✅ تم إنشاء Performance Tracker
+2025-10-26 16:20:59,233 - ForexBot - INFO - ✅ تم تسجيل المعالجات
+2025-10-26 16:20:59,235 - ForexBot - INFO - ✅ تم إنشاء Telegram Bot
+2025-10-26 16:20:59,235 - ForexBot - INFO - 🚀 بدء تشغيل Telegram Bot...
+2025-10-26 16:21:03,226 - ForexBot - INFO - 📩 رسالة: 📊 إشارة جديدة
+2025-10-26 16:21:03,367 - ForexBot - INFO - 🔄 جمع بيانات EUR/USD...
+2025-10-26 16:21:03,368 - ForexBot - INFO - 🔄 بدء جمع بيانات EUR/USD من جميع المصادر...
+2025-10-26 16:21:03,504 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Twelve Data: 100 سجل
+2025-10-26 16:21:03,727 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Yahoo Finance: 1349 سجل
+2025-10-26 16:21:03,730 - ForexBot - INFO - ✅ تم دمج 2 مصادر بيانات لـ EUR/USD: 1359 سجل
+2025-10-26 16:21:03,730 - ForexBot - INFO - 🔄 حساب المؤشرات الفنية...
+2025-10-26 16:21:03,730 - ForexBot - INFO - 🔄 بدء حساب جميع المؤشرات الفنية...
+2025-10-26 16:21:03,733 - ForexBot - INFO - ✅ تم حساب RSI (period=14)
+2025-10-26 16:21:03,734 - ForexBot - INFO - ✅ تم حساب MACD (fast=12, slow=26, signal=9)
+2025-10-26 16:21:03,735 - ForexBot - INFO - ✅ تم حساب EMA للفترات: [9, 21, 50]
+2025-10-26 16:21:03,738 - ForexBot - INFO - ✅ تم حساب Bollinger Bands (period=20, std=2)
+2025-10-26 16:21:03,751 - ForexBot - INFO - ✅ تم حساب ATR (period=14)
+2025-10-26 16:21:03,758 - ForexBot - INFO - ✅ تم حساب ميزات السعر الإضافية
+2025-10-26 16:21:03,797 - ForexBot - WARNING - ⚠️ بيانات الحجم غير متوفرة
+2025-10-26 16:21:03,799 - ForexBot - INFO - 🗑️ تم حذف 145 صف يحتوي على قيم مفقودة
+2025-10-26 16:21:03,799 - ForexBot - INFO - ✅ اكتملت جميع المؤشرات الفنية - البيانات النهائية: 1214 صف
+2025-10-26 16:21:03,810 - ForexBot - INFO - 📊 تم تحضير 22 ميزة للتعلم الآلي
+2025-10-26 16:21:03,810 - ForexBot - INFO -    الميزات: rsi, macd, macd_signal, macd_diff, ema_9...
+2025-10-26 16:21:03,810 - ForexBot - INFO - 🤖 بدء التنبؤ...
+2025-10-26 16:21:03,810 - ForexBot - INFO - 🤖 بدء Ensemble prediction لـ EUR/USD...
+2025-10-26 16:21:03,811 - ForexBot - INFO - 🤖 إرسال طلب تحليل إلى Gemini لـ EUR/USD...
+2025-10-26 16:21:04,971 - ForexBot - INFO - ✅ تحليل Gemini: neutral (ثقة: 70.00%)
+2025-10-26 16:21:04,971 - ForexBot - WARNING - ⚠️ النموذج غير مدرب
+2025-10-26 16:21:04,972 - ForexBot - WARNING - ⚠️ النموذج غير مدرب
+2025-10-26 16:21:04,972 - ForexBot - INFO - ✅ Ensemble نتيجة: neutral (ثقة: 28.00%, اتفاق: 3/3)
+2025-10-26 16:21:04,973 - ForexBot - INFO - 📊 تم تسجيل إشارة: EUR/USD neutral (28.0%)
+2025-10-26 16:21:15,398 - ForexBot - INFO - 📩 رسالة: 📊 إشارة جديدة
+2025-10-26 16:21:15,776 - ForexBot - INFO - 🔄 جمع بيانات EUR/USD...
+2025-10-26 16:21:15,780 - ForexBot - INFO - 🔄 بدء جمع بيانات EUR/USD من جميع المصادر...
+2025-10-26 16:21:15,907 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Twelve Data: 100 سجل
+2025-10-26 16:21:16,020 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Yahoo Finance: 1349 سجل
+2025-10-26 16:21:16,022 - ForexBot - INFO - ✅ تم دمج 2 مصادر بيانات لـ EUR/USD: 1359 سجل
+2025-10-26 16:21:16,022 - ForexBot - INFO - 🔄 حساب المؤشرات الفنية...
+2025-10-26 16:21:16,022 - ForexBot - INFO - 🔄 بدء حساب جميع المؤشرات الفنية...
+2025-10-26 16:21:16,025 - ForexBot - INFO - ✅ تم حساب RSI (period=14)
+2025-10-26 16:21:16,027 - ForexBot - INFO - ✅ تم حساب MACD (fast=12, slow=26, signal=9)
+2025-10-26 16:21:16,028 - ForexBot - INFO - ✅ تم حساب EMA للفترات: [9, 21, 50]
+2025-10-26 16:21:16,032 - ForexBot - INFO - ✅ تم حساب Bollinger Bands (period=20, std=2)
+2025-10-26 16:21:16,047 - ForexBot - INFO - ✅ تم حساب ATR (period=14)
+2025-10-26 16:21:16,054 - ForexBot - INFO - ✅ تم حساب ميزات السعر الإضافية
+2025-10-26 16:21:16,055 - ForexBot - WARNING - ⚠️ بيانات الحجم غير متوفرة
+2025-10-26 16:21:16,099 - ForexBot - INFO - 🗑️ تم حذف 145 صف يحتوي على قيم مفقودة
+2025-10-26 16:21:16,099 - ForexBot - INFO - ✅ اكتملت جميع المؤشرات الفنية - البيانات النهائية: 1214 صف
+2025-10-26 16:21:16,102 - ForexBot - INFO - 📊 تم تحضير 22 ميزة للتعلم الآلي
+2025-10-26 16:21:16,103 - ForexBot - INFO -    الميزات: rsi, macd, macd_signal, macd_diff, ema_9...
+2025-10-26 16:21:16,103 - ForexBot - INFO - 🤖 بدء التنبؤ...
+2025-10-26 16:21:16,103 - ForexBot - INFO - 🤖 بدء Ensemble prediction لـ EUR/USD...
+2025-10-26 16:21:16,103 - ForexBot - INFO - 🤖 إرسال طلب تحليل إلى Gemini لـ EUR/USD...
+2025-10-26 16:21:17,163 - ForexBot - INFO - ✅ تحليل Gemini: neutral (ثقة: 70.00%)
+2025-10-26 16:21:17,163 - ForexBot - WARNING - ⚠️ النموذج غير مدرب
+2025-10-26 16:21:17,163 - ForexBot - WARNING - ⚠️ النموذج غير مدرب
+2025-10-26 16:21:17,164 - ForexBot - INFO - ✅ Ensemble نتيجة: neutral (ثقة: 28.00%, اتفاق: 3/3)
+2025-10-26 16:21:17,164 - ForexBot - INFO - 📊 تم تسجيل إشارة: EUR/USD neutral (28.0%)
+2025-10-26 16:21:22,848 - ForexBot - INFO - 📩 رسالة: 💱 الأزواج المتاحة
+2025-10-26 16:21:31,470 - ForexBot - INFO - 📩 رسالة: GBP/USD
+2025-10-26 16:21:35,699 - ForexBot - INFO - 📩 رسالة: 📊 إشارة جديدة
+2025-10-26 16:21:35,928 - ForexBot - INFO - 🔄 جمع بيانات GBP/USD...
+2025-10-26 16:21:35,928 - ForexBot - INFO - 🔄 بدء جمع بيانات GBP/USD من جميع المصادر...
+2025-10-26 16:21:36,130 - ForexBot - INFO - ✅ تم جمع بيانات GBP/USD من Twelve Data: 100 سجل
+2025-10-26 16:21:36,395 - ForexBot - INFO - ✅ تم جمع بيانات GBP/USD من Yahoo Finance: 1350 سجل
+2025-10-26 16:21:36,402 - ForexBot - INFO - ✅ تم دمج 2 مصادر بيانات لـ GBP/USD: 1359 سجل
+2025-10-26 16:21:36,404 - ForexBot - INFO - 🔄 حساب المؤشرات الفنية...
+2025-10-26 16:21:36,404 - ForexBot - INFO - 🔄 بدء حساب جميع المؤشرات الفنية...
+2025-10-26 16:21:36,413 - ForexBot - INFO - ✅ تم حساب RSI (period=14)
+2025-10-26 16:21:36,425 - ForexBot - INFO - ✅ تم حساب MACD (fast=12, slow=26, signal=9)
+2025-10-26 16:21:36,431 - ForexBot - INFO - ✅ تم حساب EMA للفترات: [9, 21, 50]
+2025-10-26 16:21:36,439 - ForexBot - INFO - ✅ تم حساب Bollinger Bands (period=20, std=2)
+2025-10-26 16:21:36,455 - ForexBot - INFO - ✅ تم حساب ATR (period=14)
+2025-10-26 16:21:36,465 - ForexBot - INFO - ✅ تم حساب ميزات السعر الإضافية
+2025-10-26 16:21:36,467 - ForexBot - WARNING - ⚠️ بيانات الحجم غير متوفرة
+2025-10-26 16:21:36,501 - ForexBot - INFO - 🗑️ تم حذف 98 صف يحتوي على قيم مفقودة
+2025-10-26 16:21:36,502 - ForexBot - INFO - ✅ اكتملت جميع المؤشرات الفنية - البيانات النهائية: 1261 صف
+2025-10-26 16:21:36,505 - ForexBot - INFO - 📊 تم تحضير 22 ميزة للتعلم الآلي
+2025-10-26 16:21:36,505 - ForexBot - INFO -    الميزات: rsi, macd, macd_signal, macd_diff, ema_9...
+2025-10-26 16:21:36,505 - ForexBot - INFO - 🤖 بدء التنبؤ...
+2025-10-26 16:21:36,505 - ForexBot - INFO - 🤖 بدء Ensemble prediction لـ GBP/USD...
+2025-10-26 16:21:36,506 - ForexBot - INFO - 🤖 إرسال طلب تحليل إلى Gemini لـ GBP/USD...
+2025-10-26 16:21:37,561 - ForexBot - INFO - ✅ تحليل Gemini: neutral (ثقة: 78.00%)
+2025-10-26 16:21:37,561 - ForexBot - WARNING - ⚠️ النموذج غير مدرب
+2025-10-26 16:21:37,561 - ForexBot - WARNING - ⚠️ النموذج غير مدرب
+2025-10-26 16:21:37,561 - ForexBot - INFO - ✅ Ensemble نتيجة: neutral (ثقة: 31.20%, اتفاق: 3/3)
+2025-10-26 16:21:37,562 - ForexBot - INFO - 📊 تم تسجيل إشارة: GBP/USD neutral (31.2%)
+2025-10-26 16:21:53,500 - ForexBot - INFO - 📩 رسالة: 📊 إشارة جديدة
+2025-10-26 16:21:53,879 - ForexBot - INFO - 🔄 جمع بيانات GBP/USD...
+2025-10-26 16:21:53,880 - ForexBot - INFO - 🔄 بدء جمع بيانات GBP/USD من جميع المصادر...
+2025-10-26 16:21:54,009 - ForexBot - INFO - ✅ تم جمع بيانات GBP/USD من Twelve Data: 100 سجل
+2025-10-26 16:21:54,143 - ForexBot - INFO - ✅ تم جمع بيانات GBP/USD من Yahoo Finance: 1350 سجل
+2025-10-26 16:21:54,146 - ForexBot - INFO - ✅ تم دمج 2 مصادر بيانات لـ GBP/USD: 1359 سجل
+2025-10-26 16:21:54,146 - ForexBot - INFO - 🔄 حساب المؤشرات الفنية...
+2025-10-26 16:21:54,146 - ForexBot - INFO - 🔄 بدء حساب جميع المؤشرات الفنية...
+2025-10-26 16:21:54,148 - ForexBot - INFO - ✅ تم حساب RSI (period=14)
+2025-10-26 16:21:54,150 - ForexBot - INFO - ✅ تم حساب MACD (fast=12, slow=26, signal=9)
+2025-10-26 16:21:54,151 - ForexBot - INFO - ✅ تم حساب EMA للفترات: [9, 21, 50]
+2025-10-26 16:21:54,153 - ForexBot - INFO - ✅ تم حساب Bollinger Bands (period=20, std=2)
+2025-10-26 16:21:54,161 - ForexBot - INFO - ✅ تم حساب ATR (period=14)
+2025-10-26 16:21:54,166 - ForexBot - INFO - ✅ تم حساب ميزات السعر الإضافية
+2025-10-26 16:21:54,167 - ForexBot - WARNING - ⚠️ بيانات الحجم غير متوفرة
+2025-10-26 16:21:54,168 - ForexBot - INFO - 🗑️ تم حذف 98 صف يحتوي على قيم مفقودة
+2025-10-26 16:21:54,169 - ForexBot - INFO - ✅ اكتملت جميع المؤشرات الفنية - البيانات النهائية: 1261 صف
+2025-10-26 16:21:54,171 - ForexBot - INFO - 📊 تم تحضير 22 ميزة للتعلم الآلي
+2025-10-26 16:21:54,197 - ForexBot - INFO -    الميزات: rsi, macd, macd_signal, macd_diff, ema_9...
+2025-10-26 16:21:54,197 - ForexBot - INFO - 🤖 بدء التنبؤ...
+2025-10-26 16:21:54,197 - ForexBot - INFO - 🤖 بدء Ensemble prediction لـ GBP/USD...
+2025-10-26 16:21:54,197 - ForexBot - INFO - 🤖 إرسال طلب تحليل إلى Gemini لـ GBP/USD...
+2025-10-26 16:21:55,070 - ForexBot - INFO - ✅ تحليل Gemini: neutral (ثقة: 70.00%)
+2025-10-26 16:21:55,070 - ForexBot - WARNING - ⚠️ النموذج غير مدرب
+2025-10-26 16:21:55,070 - ForexBot - WARNING - ⚠️ النموذج غير مدرب
+2025-10-26 16:21:55,070 - ForexBot - INFO - ✅ Ensemble نتيجة: neutral (ثقة: 28.00%, اتفاق: 3/3)
+2025-10-26 16:21:55,071 - ForexBot - INFO - 📊 تم تسجيل إشارة: GBP/USD neutral (28.0%)
+2025-10-26 16:23:03,338 - ForexBot - INFO - ✅ تم الاتصال بـ Alpha Vantage
+2025-10-26 16:23:03,458 - ForexBot - INFO - ✅ تم الاتصال بـ Twelve Data
+2025-10-26 16:23:03,471 - ForexBot - INFO - ✅ تم إنشاء جداول قاعدة البيانات
+2025-10-26 16:23:03,472 - ForexBot - INFO - ✅ تم تكوين Gemini AI (gemini-2.0-flash)
+2025-10-26 16:23:03,472 - ForexBot - INFO - ℹ️ لم يتم العثور على نموذج محفوظ - سيتم التدريب عند الحاجة
+2025-10-26 16:23:03,472 - ForexBot - INFO - 🔧 جهاز LSTM: cpu
+2025-10-26 16:23:03,472 - ForexBot - INFO - ℹ️ لم يتم العثور على نموذج محفوظ - سيتم التدريب عند الحاجة
+2025-10-26 16:23:03,472 - ForexBot - INFO - ✅ تم إنشاء Ensemble Predictor
+2025-10-26 16:23:03,473 - ForexBot - INFO - ✅ تم تحميل الإحصائيات من performance_stats.json
+2025-10-26 16:23:03,473 - ForexBot - INFO - ✅ تم إنشاء Performance Tracker
+2025-10-26 16:23:03,547 - ForexBot - INFO - ✅ تم تسجيل المعالجات
+2025-10-26 16:23:03,547 - ForexBot - INFO - ✅ تم إنشاء Telegram Bot
+2025-10-26 16:23:03,548 - ForexBot - INFO - 🚀 بدء تشغيل Telegram Bot...
+2025-10-26 16:23:32,622 - ForexBot - INFO - 📩 رسالة: 📊 إشارة جديدة
+2025-10-26 16:23:32,966 - ForexBot - INFO - 🔄 جمع بيانات EUR/USD...
+2025-10-26 16:23:32,967 - ForexBot - INFO - 🔄 بدء جمع بيانات EUR/USD من جميع المصادر...
+2025-10-26 16:23:33,096 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Twelve Data: 100 سجل
+2025-10-26 16:23:33,404 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Yahoo Finance: 1349 سجل
+2025-10-26 16:23:33,407 - ForexBot - INFO - ✅ تم دمج 2 مصادر بيانات لـ EUR/USD: 1359 سجل
+2025-10-26 16:23:33,410 - ForexBot - INFO - 🔄 حساب المؤشرات الفنية...
+2025-10-26 16:23:33,410 - ForexBot - INFO - 🔄 بدء حساب جميع المؤشرات الفنية...
+2025-10-26 16:23:33,414 - ForexBot - INFO - ✅ تم حساب RSI (period=14)
+2025-10-26 16:23:33,416 - ForexBot - INFO - ✅ تم حساب MACD (fast=12, slow=26, signal=9)
+2025-10-26 16:23:33,417 - ForexBot - INFO - ✅ تم حساب EMA للفترات: [9, 21, 50]
+2025-10-26 16:23:33,421 - ForexBot - INFO - ✅ تم حساب Bollinger Bands (period=20, std=2)
+2025-10-26 16:23:33,431 - ForexBot - INFO - ✅ تم حساب ATR (period=14)
+2025-10-26 16:23:33,437 - ForexBot - INFO - ✅ تم حساب ميزات السعر الإضافية
+2025-10-26 16:23:33,437 - ForexBot - WARNING - ⚠️ بيانات الحجم غير متوفرة
+2025-10-26 16:23:33,507 - ForexBot - INFO - 🗑️ تم حذف 145 صف يحتوي على قيم مفقودة
+2025-10-26 16:23:33,507 - ForexBot - INFO - ✅ اكتملت جميع المؤشرات الفنية - البيانات النهائية: 1214 صف
+2025-10-26 16:23:33,521 - ForexBot - INFO - 📊 تم تحضير 22 ميزة للتعلم الآلي
+2025-10-26 16:23:33,522 - ForexBot - INFO -    الميزات: rsi, macd, macd_signal, macd_diff, ema_9...
+2025-10-26 16:23:33,522 - ForexBot - INFO - 🤖 بدء التنبؤ...
+2025-10-26 16:23:33,522 - ForexBot - INFO - 🤖 بدء Ensemble prediction لـ EUR/USD...
+2025-10-26 16:23:33,523 - ForexBot - INFO - 🤖 إرسال طلب تحليل إلى Gemini لـ EUR/USD...
+2025-10-26 16:23:34,747 - ForexBot - INFO - ✅ تحليل Gemini: neutral (ثقة: 70.00%)
+2025-10-26 16:23:34,748 - ForexBot - WARNING - ⚠️ النموذج غير مدرب
+2025-10-26 16:23:34,750 - ForexBot - WARNING - ⚠️ النموذج غير مدرب
+2025-10-26 16:23:34,750 - ForexBot - INFO - ✅ Ensemble نتيجة: neutral (ثقة: 28.00%, اتفاق: 3/3)
+2025-10-26 16:23:34,751 - ForexBot - INFO - 📊 تم تسجيل إشارة: EUR/USD neutral (28.0%)
+2025-10-26 16:23:52,573 - ForexBot - INFO - 📩 رسالة: 💱 الأزواج المتاحة
+2025-10-26 16:23:59,279 - ForexBot - INFO - 📩 رسالة: USD/JPY
+2025-10-26 16:24:04,875 - ForexBot - INFO - 📩 رسالة: 📊 إشارة جديدة
+2025-10-26 16:24:05,303 - ForexBot - INFO - 🔄 جمع بيانات USD/JPY...
+2025-10-26 16:24:05,304 - ForexBot - INFO - 🔄 بدء جمع بيانات USD/JPY من جميع المصادر...
+2025-10-26 16:24:05,454 - ForexBot - INFO - ✅ تم جمع بيانات USD/JPY من Twelve Data: 100 سجل
+2025-10-26 16:24:05,693 - ForexBot - INFO - ✅ تم جمع بيانات USD/JPY من Yahoo Finance: 1319 سجل
+2025-10-26 16:24:05,696 - ForexBot - INFO - ✅ تم دمج 2 مصادر بيانات لـ USD/JPY: 1320 سجل
+2025-10-26 16:24:05,696 - ForexBot - INFO - 🔄 حساب المؤشرات الفنية...
+2025-10-26 16:24:05,697 - ForexBot - INFO - 🔄 بدء حساب جميع المؤشرات الفنية...
+2025-10-26 16:24:05,699 - ForexBot - INFO - ✅ تم حساب RSI (period=14)
+2025-10-26 16:24:05,701 - ForexBot - INFO - ✅ تم حساب MACD (fast=12, slow=26, signal=9)
+2025-10-26 16:24:05,703 - ForexBot - INFO - ✅ تم حساب EMA للفترات: [9, 21, 50]
+2025-10-26 16:24:05,706 - ForexBot - INFO - ✅ تم حساب Bollinger Bands (period=20, std=2)
+2025-10-26 16:24:05,719 - ForexBot - INFO - ✅ تم حساب ATR (period=14)
+2025-10-26 16:24:05,726 - ForexBot - INFO - ✅ تم حساب ميزات السعر الإضافية
+2025-10-26 16:24:05,726 - ForexBot - WARNING - ⚠️ بيانات الحجم غير متوفرة
+2025-10-26 16:24:05,728 - ForexBot - INFO - 🗑️ تم حذف 103 صف يحتوي على قيم مفقودة
+2025-10-26 16:24:05,729 - ForexBot - INFO - ✅ اكتملت جميع المؤشرات الفنية - البيانات النهائية: 1217 صف
+2025-10-26 16:24:05,731 - ForexBot - INFO - 📊 تم تحضير 22 ميزة للتعلم الآلي
+2025-10-26 16:24:05,731 - ForexBot - INFO -    الميزات: rsi, macd, macd_signal, macd_diff, ema_9...
+2025-10-26 16:24:05,731 - ForexBot - INFO - 🤖 بدء التنبؤ...
+2025-10-26 16:24:05,732 - ForexBot - INFO - 🤖 بدء Ensemble prediction لـ USD/JPY...
+2025-10-26 16:24:05,732 - ForexBot - INFO - 🤖 إرسال طلب تحليل إلى Gemini لـ USD/JPY...
+2025-10-26 16:24:06,651 - ForexBot - INFO - ✅ تحليل Gemini: up (ثقة: 80.00%)
+2025-10-26 16:24:06,652 - ForexBot - WARNING - ⚠️ النموذج غير مدرب
+2025-10-26 16:24:06,652 - ForexBot - WARNING - ⚠️ النموذج غير مدرب
+2025-10-26 16:24:06,652 - ForexBot - INFO - ✅ Ensemble نتيجة: neutral (ثقة: 0.00%, اتفاق: 2/3)
+2025-10-26 16:24:06,653 - ForexBot - INFO - 📊 تم تسجيل إشارة: USD/JPY neutral (0.0%)
+2025-10-26 16:25:32,270 - ForexBot - INFO - 🔒 تم إغلاق الاتصال بقاعدة البيانات
+2025-10-26 16:25:32,271 - ForexBot - INFO - 🔒 تم إغلاق الموارد
+2025-10-26 16:25:42,084 - ForexBot - INFO - ✅ تم الاتصال بـ Alpha Vantage
+2025-10-26 16:25:42,231 - ForexBot - INFO - ✅ تم الاتصال بـ Twelve Data
+2025-10-26 16:25:42,246 - ForexBot - INFO - ✅ تم إنشاء جداول قاعدة البيانات
+2025-10-26 16:25:42,247 - ForexBot - INFO - ✅ تم تكوين Gemini AI (gemini-2.0-flash)
+2025-10-26 16:25:42,247 - ForexBot - INFO - ℹ️ لم يتم العثور على نموذج محفوظ - سيتم التدريب عند الحاجة
+2025-10-26 16:25:42,247 - ForexBot - INFO - 🔧 جهاز LSTM: cpu
+2025-10-26 16:25:42,247 - ForexBot - INFO - ℹ️ لم يتم العثور على نموذج محفوظ - سيتم التدريب عند الحاجة
+2025-10-26 16:25:42,247 - ForexBot - INFO - ✅ تم إنشاء Ensemble Predictor
+2025-10-26 16:25:42,248 - ForexBot - INFO - ✅ تم تحميل الإحصائيات من performance_stats.json
+2025-10-26 16:25:42,248 - ForexBot - INFO - ✅ تم إنشاء Performance Tracker
+2025-10-26 16:25:42,426 - ForexBot - INFO - ✅ تم تسجيل المعالجات
+2025-10-26 16:25:42,426 - ForexBot - INFO - ✅ تم إنشاء Telegram Bot
+2025-10-26 16:25:42,426 - ForexBot - INFO - 🚀 بدء تشغيل Telegram Bot...
+2025-10-26 16:30:46,090 - ForexBot - INFO - 🔒 تم إغلاق الاتصال بقاعدة البيانات
+2025-10-26 16:30:46,090 - ForexBot - INFO - 🔒 تم إغلاق الموارد
+2025-10-26 16:30:51,806 - ForexBot - INFO - ✅ تم الاتصال بـ Alpha Vantage
+2025-10-26 16:30:51,939 - ForexBot - INFO - ✅ تم الاتصال بـ Twelve Data
+2025-10-26 16:30:51,957 - ForexBot - INFO - ✅ تم إنشاء جداول قاعدة البيانات
+2025-10-26 16:30:51,958 - ForexBot - INFO - ✅ تم تكوين Gemini AI (gemini-2.0-flash)
+2025-10-26 16:30:51,958 - ForexBot - INFO - ℹ️ لم يتم العثور على نموذج محفوظ - سيتم التدريب عند الحاجة
+2025-10-26 16:30:51,958 - ForexBot - INFO - 🔧 جهاز LSTM: cpu
+2025-10-26 16:30:51,958 - ForexBot - INFO - ℹ️ لم يتم العثور على نموذج محفوظ - سيتم التدريب عند الحاجة
+2025-10-26 16:30:51,960 - ForexBot - INFO - ✅ تم إنشاء Ensemble Predictor
+2025-10-26 16:30:51,960 - ForexBot - INFO - ✅ تم تحميل الإحصائيات من performance_stats.json
+2025-10-26 16:30:51,962 - ForexBot - INFO - ✅ تم إنشاء Performance Tracker
+2025-10-26 16:30:52,036 - ForexBot - INFO - ✅ تم تسجيل المعالجات
+2025-10-26 16:30:52,036 - ForexBot - INFO - ✅ تم إنشاء Telegram Bot
+2025-10-26 16:30:52,036 - ForexBot - INFO - 🚀 بدء تشغيل Telegram Bot...
+2025-10-26 16:31:03,246 - ForexBot - INFO - 👤 مستخدم جديد: Garren_Support
+2025-10-26 16:31:06,278 - ForexBot - INFO - 📩 رسالة: 📊 إشارة جديدة
+2025-10-26 16:31:06,419 - ForexBot - INFO - 🔄 جمع بيانات EUR/USD...
+2025-10-26 16:31:06,419 - ForexBot - INFO - 🔄 بدء جمع بيانات EUR/USD من جميع المصادر...
+2025-10-26 16:31:06,573 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Twelve Data: 100 سجل
+2025-10-26 16:31:06,818 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Exchangerate API: 1.16
+2025-10-26 16:31:08,734 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Yahoo Finance: 1349 سجل
+2025-10-26 16:31:08,740 - ForexBot - INFO - ✅ تم دمج 3 مصادر بيانات لـ EUR/USD: 1360 سجل
+2025-10-26 16:31:08,740 - ForexBot - INFO - 🔄 حساب المؤشرات الفنية...
+2025-10-26 16:31:08,740 - ForexBot - INFO - 🔄 بدء حساب جميع المؤشرات الفنية...
+2025-10-26 16:31:08,743 - ForexBot - INFO - ✅ تم حساب RSI (period=14)
+2025-10-26 16:31:08,745 - ForexBot - INFO - ✅ تم حساب MACD (fast=12, slow=26, signal=9)
+2025-10-26 16:31:08,746 - ForexBot - INFO - ✅ تم حساب EMA للفترات: [9, 21, 50]
+2025-10-26 16:31:08,749 - ForexBot - INFO - ✅ تم حساب Bollinger Bands (period=20, std=2)
+2025-10-26 16:31:08,759 - ForexBot - INFO - ✅ تم حساب ATR (period=14)
+2025-10-26 16:31:08,800 - ForexBot - INFO - ✅ تم حساب ميزات السعر الإضافية
+2025-10-26 16:31:08,800 - ForexBot - WARNING - ⚠️ بيانات الحجم غير متوفرة
+2025-10-26 16:31:08,802 - ForexBot - INFO - 🗑️ تم حذف 145 صف يحتوي على قيم مفقودة
+2025-10-26 16:31:08,803 - ForexBot - INFO - ✅ اكتملت جميع المؤشرات الفنية - البيانات النهائية: 1215 صف
+2025-10-26 16:31:08,805 - ForexBot - INFO - 📊 تم تحضير 22 ميزة للتعلم الآلي
+2025-10-26 16:31:08,805 - ForexBot - INFO -    الميزات: rsi, macd, macd_signal, macd_diff, ema_9...
+2025-10-26 16:31:08,805 - ForexBot - INFO - 🤖 بدء التنبؤ...
+2025-10-26 16:31:08,805 - ForexBot - INFO - 🤖 بدء Ensemble prediction لـ EUR/USD...
+2025-10-26 16:31:08,805 - ForexBot - INFO - 🤖 إرسال طلب تحليل إلى Gemini لـ EUR/USD...
+2025-10-26 16:31:10,083 - ForexBot - INFO - ✅ تحليل Gemini: down (ثقة: 85.00%)
+2025-10-26 16:31:10,083 - ForexBot - WARNING - ⚠️ النموذج غير مدرب
+2025-10-26 16:31:10,084 - ForexBot - WARNING - ⚠️ النموذج غير مدرب
+2025-10-26 16:31:10,084 - ForexBot - INFO - ✅ Ensemble نتيجة: neutral (ثقة: 0.00%, اتفاق: 2/3)
+2025-10-26 16:31:10,086 - ForexBot - INFO - 📊 تم تسجيل إشارة: EUR/USD neutral (0.0%)
+2025-10-26 16:33:27,551 - ForexBot - INFO - ✅ تم الاتصال بـ Alpha Vantage
+2025-10-26 16:33:27,675 - ForexBot - INFO - ✅ تم الاتصال بـ Twelve Data
+2025-10-26 16:33:27,695 - ForexBot - INFO - ✅ تم إنشاء جداول قاعدة البيانات
+2025-10-26 16:33:27,697 - ForexBot - INFO - ✅ تم تكوين Gemini AI (gemini-2.0-flash)
+2025-10-26 16:33:27,697 - ForexBot - INFO - ℹ️ لم يتم العثور على نموذج XGBoost أو Scaler محفوظ - سيتم التدريب عند الحاجة
+2025-10-26 16:33:27,697 - ForexBot - INFO - 🔧 جهاز LSTM: cpu
+2025-10-26 16:33:27,697 - ForexBot - INFO - ℹ️ لم يتم العثور على نموذج محفوظ - سيتم التدريب عند الحاجة
+2025-10-26 16:33:27,697 - ForexBot - INFO - ✅ تم إنشاء Ensemble Predictor
+2025-10-26 16:33:27,698 - ForexBot - INFO - ✅ تم تحميل الإحصائيات من performance_stats.json
+2025-10-26 16:33:27,698 - ForexBot - INFO - ✅ تم إنشاء Performance Tracker
+2025-10-26 16:33:27,834 - ForexBot - INFO - ✅ تم تسجيل المعالجات
+2025-10-26 16:33:27,835 - ForexBot - INFO - ✅ تم إنشاء Telegram Bot
+2025-10-26 16:33:27,835 - ForexBot - INFO - 🚀 بدء تشغيل Telegram Bot...
+2025-10-26 16:33:31,586 - ForexBot - INFO - 📩 رسالة: 💱 الأزواج المتاحة
+2025-10-26 16:33:39,315 - ForexBot - INFO - 📩 رسالة: EUR/USD
+2025-10-26 16:33:41,971 - ForexBot - INFO - 📩 رسالة: 📊 إشارة جديدة
+2025-10-26 16:33:42,115 - ForexBot - INFO - 🔄 جمع بيانات EUR/USD...
+2025-10-26 16:33:42,115 - ForexBot - INFO - 🔄 بدء جمع بيانات EUR/USD من جميع المصادر...
+2025-10-26 16:33:42,312 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Twelve Data: 100 سجل
+2025-10-26 16:33:42,540 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Exchangerate API: 1.16
+2025-10-26 16:33:42,807 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Yahoo Finance: 1349 سجل
+2025-10-26 16:33:42,813 - ForexBot - INFO - ✅ تم دمج 3 مصادر بيانات لـ EUR/USD: 1360 سجل
+2025-10-26 16:33:42,814 - ForexBot - INFO - 🔄 حساب المؤشرات الفنية...
+2025-10-26 16:33:42,814 - ForexBot - INFO - 🔄 بدء حساب جميع المؤشرات الفنية...
+2025-10-26 16:33:42,819 - ForexBot - INFO - ✅ تم حساب RSI (period=14)
+2025-10-26 16:33:42,823 - ForexBot - INFO - ✅ تم حساب MACD (fast=12, slow=26, signal=9)
+2025-10-26 16:33:42,825 - ForexBot - INFO - ✅ تم حساب EMA للفترات: [9, 21, 50]
+2025-10-26 16:33:42,828 - ForexBot - INFO - ✅ تم حساب Bollinger Bands (period=20, std=2)
+2025-10-26 16:33:42,846 - ForexBot - INFO - ✅ تم حساب ATR (period=14)
+2025-10-26 16:33:42,855 - ForexBot - INFO - ✅ تم حساب ميزات السعر الإضافية
+2025-10-26 16:33:42,898 - ForexBot - WARNING - ⚠️ بيانات الحجم غير متوفرة
+2025-10-26 16:33:42,900 - ForexBot - INFO - 🗑️ تم حذف 145 صف يحتوي على قيم مفقودة
+2025-10-26 16:33:42,901 - ForexBot - INFO - ✅ اكتملت جميع المؤشرات الفنية - البيانات النهائية: 1215 صف
+2025-10-26 16:33:42,904 - ForexBot - INFO - 📊 تم تحضير 22 ميزة للتعلم الآلي
+2025-10-26 16:33:42,904 - ForexBot - INFO -    الميزات: rsi, macd, macd_signal, macd_diff, ema_9...
+2025-10-26 16:33:42,904 - ForexBot - INFO - 🤖 بدء التنبؤ...
+2025-10-26 16:33:42,904 - ForexBot - INFO - 🤖 بدء Ensemble prediction لـ EUR/USD...
+2025-10-26 16:33:42,904 - ForexBot - INFO - 🤖 إرسال طلب تحليل إلى Gemini لـ EUR/USD...
+2025-10-26 16:33:43,877 - ForexBot - INFO - ✅ تحليل Gemini: down (ثقة: 85.00%)
+2025-10-26 16:33:43,879 - ForexBot - WARNING - ⚠️ النموذج غير مدرب، لا يمكن التنبؤ.
+2025-10-26 16:33:43,882 - ForexBot - WARNING - ⚠️ النموذج غير مدرب
+2025-10-26 16:33:43,882 - ForexBot - INFO - ✅ Ensemble نتيجة: neutral (ثقة: 0.00%, اتفاق: 2/3)
+2025-10-26 16:33:43,883 - ForexBot - INFO - 📊 تم تسجيل إشارة: EUR/USD neutral (0.0%)
+2025-10-26 16:33:48,221 - ForexBot - INFO - 📩 رسالة: 📊 إشارة جديدة
+2025-10-26 16:33:48,371 - ForexBot - INFO - 🔄 جمع بيانات EUR/USD...
+2025-10-26 16:33:48,371 - ForexBot - INFO - 🔄 بدء جمع بيانات EUR/USD من جميع المصادر...
+2025-10-26 16:33:48,517 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Twelve Data: 100 سجل
+2025-10-26 16:33:48,727 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Exchangerate API: 1.16
+2025-10-26 16:33:48,861 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Yahoo Finance: 1349 سجل
+2025-10-26 16:33:48,863 - ForexBot - INFO - ✅ تم دمج 3 مصادر بيانات لـ EUR/USD: 1360 سجل
+2025-10-26 16:33:48,863 - ForexBot - INFO - 🔄 حساب المؤشرات الفنية...
+2025-10-26 16:33:48,863 - ForexBot - INFO - 🔄 بدء حساب جميع المؤشرات الفنية...
+2025-10-26 16:33:48,865 - ForexBot - INFO - ✅ تم حساب RSI (period=14)
+2025-10-26 16:33:48,866 - ForexBot - INFO - ✅ تم حساب MACD (fast=12, slow=26, signal=9)
+2025-10-26 16:33:48,868 - ForexBot - INFO - ✅ تم حساب EMA للفترات: [9, 21, 50]
+2025-10-26 16:33:48,870 - ForexBot - INFO - ✅ تم حساب Bollinger Bands (period=20, std=2)
+2025-10-26 16:33:48,878 - ForexBot - INFO - ✅ تم حساب ATR (period=14)
+2025-10-26 16:33:48,883 - ForexBot - INFO - ✅ تم حساب ميزات السعر الإضافية
+2025-10-26 16:33:48,883 - ForexBot - WARNING - ⚠️ بيانات الحجم غير متوفرة
+2025-10-26 16:33:48,897 - ForexBot - INFO - 🗑️ تم حذف 145 صف يحتوي على قيم مفقودة
+2025-10-26 16:33:48,897 - ForexBot - INFO - ✅ اكتملت جميع المؤشرات الفنية - البيانات النهائية: 1215 صف
+2025-10-26 16:33:48,900 - ForexBot - INFO - 📊 تم تحضير 22 ميزة للتعلم الآلي
+2025-10-26 16:33:48,900 - ForexBot - INFO -    الميزات: rsi, macd, macd_signal, macd_diff, ema_9...
+2025-10-26 16:33:48,900 - ForexBot - INFO - 🤖 بدء التنبؤ...
+2025-10-26 16:33:48,900 - ForexBot - INFO - 🤖 بدء Ensemble prediction لـ EUR/USD...
+2025-10-26 16:33:48,900 - ForexBot - INFO - 🤖 إرسال طلب تحليل إلى Gemini لـ EUR/USD...
+2025-10-26 16:33:49,870 - ForexBot - INFO - ✅ تحليل Gemini: down (ثقة: 85.00%)
+2025-10-26 16:33:49,872 - ForexBot - WARNING - ⚠️ النموذج غير مدرب، لا يمكن التنبؤ.
+2025-10-26 16:33:49,872 - ForexBot - WARNING - ⚠️ النموذج غير مدرب
+2025-10-26 16:33:49,873 - ForexBot - INFO - ✅ Ensemble نتيجة: neutral (ثقة: 0.00%, اتفاق: 2/3)
+2025-10-26 16:33:49,874 - ForexBot - INFO - 📊 تم تسجيل إشارة: EUR/USD neutral (0.0%)
+2025-10-26 16:33:53,032 - ForexBot - INFO - 📩 رسالة: 📊 إشارة جديدة
+2025-10-26 16:33:53,276 - ForexBot - INFO - 🔄 جمع بيانات EUR/USD...
+2025-10-26 16:33:53,276 - ForexBot - INFO - 🔄 بدء جمع بيانات EUR/USD من جميع المصادر...
+2025-10-26 16:33:53,414 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Twelve Data: 100 سجل
+2025-10-26 16:33:53,643 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Exchangerate API: 1.16
+2025-10-26 16:33:53,780 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Yahoo Finance: 1349 سجل
+2025-10-26 16:33:53,785 - ForexBot - INFO - ✅ تم دمج 3 مصادر بيانات لـ EUR/USD: 1360 سجل
+2025-10-26 16:33:53,787 - ForexBot - INFO - 🔄 حساب المؤشرات الفنية...
+2025-10-26 16:33:53,789 - ForexBot - INFO - 🔄 بدء حساب جميع المؤشرات الفنية...
+2025-10-26 16:33:53,795 - ForexBot - INFO - ✅ تم حساب RSI (period=14)
+2025-10-26 16:33:53,798 - ForexBot - INFO - ✅ تم حساب MACD (fast=12, slow=26, signal=9)
+2025-10-26 16:33:53,802 - ForexBot - INFO - ✅ تم حساب EMA للفترات: [9, 21, 50]
+2025-10-26 16:33:53,807 - ForexBot - INFO - ✅ تم حساب Bollinger Bands (period=20, std=2)
+2025-10-26 16:33:53,830 - ForexBot - INFO - ✅ تم حساب ATR (period=14)
+2025-10-26 16:33:53,839 - ForexBot - INFO - ✅ تم حساب ميزات السعر الإضافية
+2025-10-26 16:33:53,840 - ForexBot - WARNING - ⚠️ بيانات الحجم غير متوفرة
+2025-10-26 16:33:53,843 - ForexBot - INFO - 🗑️ تم حذف 145 صف يحتوي على قيم مفقودة
+2025-10-26 16:33:53,843 - ForexBot - INFO - ✅ اكتملت جميع المؤشرات الفنية - البيانات النهائية: 1215 صف
+2025-10-26 16:33:53,847 - ForexBot - INFO - 📊 تم تحضير 22 ميزة للتعلم الآلي
+2025-10-26 16:33:53,847 - ForexBot - INFO -    الميزات: rsi, macd, macd_signal, macd_diff, ema_9...
+2025-10-26 16:33:53,847 - ForexBot - INFO - 🤖 بدء التنبؤ...
+2025-10-26 16:33:53,847 - ForexBot - INFO - 🤖 بدء Ensemble prediction لـ EUR/USD...
+2025-10-26 16:33:53,848 - ForexBot - INFO - 🤖 إرسال طلب تحليل إلى Gemini لـ EUR/USD...
+2025-10-26 16:33:54,866 - ForexBot - INFO - ✅ تحليل Gemini: down (ثقة: 85.00%)
+2025-10-26 16:33:54,866 - ForexBot - WARNING - ⚠️ النموذج غير مدرب، لا يمكن التنبؤ.
+2025-10-26 16:33:54,866 - ForexBot - WARNING - ⚠️ النموذج غير مدرب
+2025-10-26 16:33:54,866 - ForexBot - INFO - ✅ Ensemble نتيجة: neutral (ثقة: 0.00%, اتفاق: 2/3)
+2025-10-26 16:33:54,868 - ForexBot - INFO - 📊 تم تسجيل إشارة: EUR/USD neutral (0.0%)
+2025-10-26 16:38:50,402 - ForexBot - INFO - 🔒 تم إغلاق الاتصال بقاعدة البيانات
+2025-10-26 16:38:50,402 - ForexBot - INFO - 🔒 تم إغلاق الموارد
+2025-10-26 16:38:58,073 - ForexBot - INFO - ✅ تم الاتصال بـ Alpha Vantage
+2025-10-26 16:38:58,206 - ForexBot - INFO - ✅ تم الاتصال بـ Twelve Data
+2025-10-26 16:38:58,221 - ForexBot - INFO - ✅ تم إنشاء جداول قاعدة البيانات
+2025-10-26 16:38:58,222 - ForexBot - INFO - ✅ تم تكوين Gemini AI (gemini-2.0-flash)
+2025-10-26 16:38:58,222 - ForexBot - INFO - ℹ️ لم يتم العثور على نموذج XGBoost أو Scaler محفوظ - سيتم التدريب عند الحاجة
+2025-10-26 16:38:58,222 - ForexBot - INFO - 🔧 جهاز LSTM: cpu
+2025-10-26 16:38:58,222 - ForexBot - INFO - ℹ️ لم يتم العثور على نموذج محفوظ - سيتم التدريب عند الحاجة
+2025-10-26 16:38:58,223 - ForexBot - INFO - ✅ تم إنشاء Ensemble Predictor
+2025-10-26 16:38:58,223 - ForexBot - INFO - ✅ تم تحميل الإحصائيات من performance_stats.json
+2025-10-26 16:38:58,223 - ForexBot - INFO - ✅ تم إنشاء Performance Tracker
+2025-10-26 16:38:58,329 - ForexBot - INFO - ✅ تم تسجيل المعالجات
+2025-10-26 16:38:58,330 - ForexBot - INFO - ✅ تم إنشاء Telegram Bot
+2025-10-26 16:38:58,330 - ForexBot - INFO - 🚀 بدء تشغيل Telegram Bot...
+2025-10-26 16:39:26,046 - ForexBot - INFO - 👤 مستخدم جديد: Garren_Support
+2025-10-26 16:39:30,050 - ForexBot - INFO - 📩 رسالة: ⚙️ الإعدادات
+2025-10-26 16:39:32,083 - ForexBot - INFO - 📩 رسالة: 📊 إشارة جديدة
+2025-10-26 16:39:32,276 - ForexBot - INFO - 🔄 جمع بيانات EUR/USD...
+2025-10-26 16:39:32,276 - ForexBot - INFO - 🔄 بدء جمع بيانات EUR/USD من جميع المصادر...
+2025-10-26 16:39:32,428 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Twelve Data: 100 سجل
+2025-10-26 16:39:32,664 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Exchangerate API: 1.16
+2025-10-26 16:39:32,912 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Yahoo Finance: 1349 سجل
+2025-10-26 16:39:32,920 - ForexBot - INFO - ✅ تم دمج 3 مصادر بيانات لـ EUR/USD: 1360 سجل
+2025-10-26 16:39:32,921 - ForexBot - INFO - 🔄 حساب المؤشرات الفنية...
+2025-10-26 16:39:32,921 - ForexBot - INFO - 🔄 بدء حساب جميع المؤشرات الفنية...
+2025-10-26 16:39:32,937 - ForexBot - INFO - ✅ تم حساب RSI (period=14)
+2025-10-26 16:39:32,939 - ForexBot - INFO - ✅ تم حساب MACD (fast=12, slow=26, signal=9)
+2025-10-26 16:39:32,944 - ForexBot - INFO - ✅ تم حساب EMA للفترات: [9, 21, 50]
+2025-10-26 16:39:32,949 - ForexBot - INFO - ✅ تم حساب Bollinger Bands (period=20, std=2)
+2025-10-26 16:39:32,971 - ForexBot - INFO - ✅ تم حساب ATR (period=14)
+2025-10-26 16:39:32,997 - ForexBot - INFO - ✅ تم حساب ميزات السعر الإضافية
+2025-10-26 16:39:32,998 - ForexBot - WARNING - ⚠️ بيانات الحجم غير متوفرة
+2025-10-26 16:39:32,999 - ForexBot - INFO - 🗑️ تم حذف 145 صف يحتوي على قيم مفقودة
+2025-10-26 16:39:33,000 - ForexBot - INFO - ✅ اكتملت جميع المؤشرات الفنية - البيانات النهائية: 1215 صف
+2025-10-26 16:39:33,002 - ForexBot - INFO - 📊 تم تحضير 22 ميزة للتعلم الآلي
+2025-10-26 16:39:33,002 - ForexBot - INFO -    الميزات: rsi, macd, macd_signal, macd_diff, ema_9...
+2025-10-26 16:39:33,002 - ForexBot - INFO - 🤖 بدء التنبؤ...
+2025-10-26 16:39:33,003 - ForexBot - INFO - 🤖 بدء Ensemble prediction لـ EUR/USD...
+2025-10-26 16:39:33,003 - ForexBot - INFO - 🤖 إرسال طلب تحليل إلى Gemini لـ EUR/USD...
+2025-10-26 16:39:34,167 - ForexBot - INFO - ✅ تحليل Gemini: down (ثقة: 85.00%)
+2025-10-26 16:39:34,168 - ForexBot - WARNING - ⚠️ النموذج غير مدرب، لا يمكن التنبؤ.
+2025-10-26 16:39:34,168 - ForexBot - WARNING - ⚠️ النموذج غير مدرب
+2025-10-26 16:39:34,168 - ForexBot - INFO - ✅ Ensemble نتيجة: neutral (ثقة: 0.00%, اتفاق: 2/3)
+2025-10-26 16:39:34,169 - ForexBot - INFO - 📊 تم تسجيل إشارة: EUR/USD neutral (0.0%)
+2025-10-26 16:39:37,978 - ForexBot - INFO - 📩 رسالة: 📊 إشارة جديدة
+2025-10-26 16:39:38,130 - ForexBot - INFO - 🔄 جمع بيانات EUR/USD...
+2025-10-26 16:39:38,130 - ForexBot - INFO - 🔄 بدء جمع بيانات EUR/USD من جميع المصادر...
+2025-10-26 16:39:38,264 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Twelve Data: 100 سجل
+2025-10-26 16:39:38,483 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Exchangerate API: 1.16
+2025-10-26 16:39:38,638 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Yahoo Finance: 1349 سجل
+2025-10-26 16:39:38,641 - ForexBot - INFO - ✅ تم دمج 3 مصادر بيانات لـ EUR/USD: 1360 سجل
+2025-10-26 16:39:38,641 - ForexBot - INFO - 🔄 حساب المؤشرات الفنية...
+2025-10-26 16:39:38,641 - ForexBot - INFO - 🔄 بدء حساب جميع المؤشرات الفنية...
+2025-10-26 16:39:38,643 - ForexBot - INFO - ✅ تم حساب RSI (period=14)
+2025-10-26 16:39:38,645 - ForexBot - INFO - ✅ تم حساب MACD (fast=12, slow=26, signal=9)
+2025-10-26 16:39:38,647 - ForexBot - INFO - ✅ تم حساب EMA للفترات: [9, 21, 50]
+2025-10-26 16:39:38,655 - ForexBot - INFO - ✅ تم حساب Bollinger Bands (period=20, std=2)
+2025-10-26 16:39:38,674 - ForexBot - INFO - ✅ تم حساب ATR (period=14)
+2025-10-26 16:39:38,701 - ForexBot - INFO - ✅ تم حساب ميزات السعر الإضافية
+2025-10-26 16:39:38,701 - ForexBot - WARNING - ⚠️ بيانات الحجم غير متوفرة
+2025-10-26 16:39:38,704 - ForexBot - INFO - 🗑️ تم حذف 145 صف يحتوي على قيم مفقودة
+2025-10-26 16:39:38,704 - ForexBot - INFO - ✅ اكتملت جميع المؤشرات الفنية - البيانات النهائية: 1215 صف
+2025-10-26 16:39:38,706 - ForexBot - INFO - 📊 تم تحضير 22 ميزة للتعلم الآلي
+2025-10-26 16:39:38,707 - ForexBot - INFO -    الميزات: rsi, macd, macd_signal, macd_diff, ema_9...
+2025-10-26 16:39:38,707 - ForexBot - INFO - 🤖 بدء التنبؤ...
+2025-10-26 16:39:38,707 - ForexBot - INFO - 🤖 بدء Ensemble prediction لـ EUR/USD...
+2025-10-26 16:39:38,707 - ForexBot - INFO - 🤖 إرسال طلب تحليل إلى Gemini لـ EUR/USD...
+2025-10-26 16:39:39,736 - ForexBot - INFO - ✅ تحليل Gemini: down (ثقة: 85.00%)
+2025-10-26 16:39:39,736 - ForexBot - WARNING - ⚠️ النموذج غير مدرب، لا يمكن التنبؤ.
+2025-10-26 16:39:39,736 - ForexBot - WARNING - ⚠️ النموذج غير مدرب
+2025-10-26 16:39:39,736 - ForexBot - INFO - ✅ Ensemble نتيجة: neutral (ثقة: 0.00%, اتفاق: 2/3)
+2025-10-26 16:39:39,737 - ForexBot - INFO - 📊 تم تسجيل إشارة: EUR/USD neutral (0.0%)
+2025-10-26 16:39:42,153 - ForexBot - INFO - 📩 رسالة: 📊 إشارة جديدة
+2025-10-26 16:39:42,313 - ForexBot - INFO - 🔄 جمع بيانات EUR/USD...
+2025-10-26 16:39:42,313 - ForexBot - INFO - 🔄 بدء جمع بيانات EUR/USD من جميع المصادر...
+2025-10-26 16:39:42,458 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Twelve Data: 100 سجل
+2025-10-26 16:39:42,690 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Exchangerate API: 1.16
+2025-10-26 16:39:42,808 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Yahoo Finance: 1349 سجل
+2025-10-26 16:39:42,812 - ForexBot - INFO - ✅ تم دمج 3 مصادر بيانات لـ EUR/USD: 1360 سجل
+2025-10-26 16:39:42,813 - ForexBot - INFO - 🔄 حساب المؤشرات الفنية...
+2025-10-26 16:39:42,813 - ForexBot - INFO - 🔄 بدء حساب جميع المؤشرات الفنية...
+2025-10-26 16:39:42,815 - ForexBot - INFO - ✅ تم حساب RSI (period=14)
+2025-10-26 16:39:42,817 - ForexBot - INFO - ✅ تم حساب MACD (fast=12, slow=26, signal=9)
+2025-10-26 16:39:42,818 - ForexBot - INFO - ✅ تم حساب EMA للفترات: [9, 21, 50]
+2025-10-26 16:39:42,821 - ForexBot - INFO - ✅ تم حساب Bollinger Bands (period=20, std=2)
+2025-10-26 16:39:42,831 - ForexBot - INFO - ✅ تم حساب ATR (period=14)
+2025-10-26 16:39:42,836 - ForexBot - INFO - ✅ تم حساب ميزات السعر الإضافية
+2025-10-26 16:39:42,836 - ForexBot - WARNING - ⚠️ بيانات الحجم غير متوفرة
+2025-10-26 16:39:42,838 - ForexBot - INFO - 🗑️ تم حذف 145 صف يحتوي على قيم مفقودة
+2025-10-26 16:39:42,839 - ForexBot - INFO - ✅ اكتملت جميع المؤشرات الفنية - البيانات النهائية: 1215 صف
+2025-10-26 16:39:42,841 - ForexBot - INFO - 📊 تم تحضير 22 ميزة للتعلم الآلي
+2025-10-26 16:39:42,841 - ForexBot - INFO -    الميزات: rsi, macd, macd_signal, macd_diff, ema_9...
+2025-10-26 16:39:42,841 - ForexBot - INFO - 🤖 بدء التنبؤ...
+2025-10-26 16:39:42,841 - ForexBot - INFO - 🤖 بدء Ensemble prediction لـ EUR/USD...
+2025-10-26 16:39:42,841 - ForexBot - INFO - 🤖 إرسال طلب تحليل إلى Gemini لـ EUR/USD...
+2025-10-26 16:39:43,768 - ForexBot - INFO - ✅ تحليل Gemini: down (ثقة: 85.00%)
+2025-10-26 16:39:43,768 - ForexBot - WARNING - ⚠️ النموذج غير مدرب، لا يمكن التنبؤ.
+2025-10-26 16:39:43,768 - ForexBot - WARNING - ⚠️ النموذج غير مدرب
+2025-10-26 16:39:43,768 - ForexBot - INFO - ✅ Ensemble نتيجة: neutral (ثقة: 0.00%, اتفاق: 2/3)
+2025-10-26 16:39:43,769 - ForexBot - INFO - 📊 تم تسجيل إشارة: EUR/USD neutral (0.0%)
+2025-10-26 16:39:56,601 - ForexBot - INFO - 🔒 تم إغلاق الاتصال بقاعدة البيانات
+2025-10-26 16:39:56,601 - ForexBot - INFO - 🔒 تم إغلاق الموارد
+2025-10-26 16:40:03,682 - ForexBot - INFO - ✅ تم الاتصال بـ Alpha Vantage
+2025-10-26 16:40:03,815 - ForexBot - INFO - ✅ تم الاتصال بـ Twelve Data
+2025-10-26 16:40:03,831 - ForexBot - INFO - ✅ تم إنشاء جداول قاعدة البيانات
+2025-10-26 16:40:03,832 - ForexBot - INFO - ✅ تم تكوين Gemini AI (gemini-2.0-flash)
+2025-10-26 16:40:03,832 - ForexBot - INFO - ℹ️ لم يتم العثور على نموذج XGBoost أو Scaler محفوظ - سيتم التدريب عند الحاجة
+2025-10-26 16:40:03,832 - ForexBot - INFO - 🔧 جهاز LSTM: cpu
+2025-10-26 16:40:03,832 - ForexBot - INFO - ℹ️ لم يتم العثور على نموذج محفوظ - سيتم التدريب عند الحاجة
+2025-10-26 16:40:03,833 - ForexBot - INFO - ✅ تم إنشاء Ensemble Predictor
+2025-10-26 16:40:03,833 - ForexBot - INFO - ✅ تم تحميل الإحصائيات من performance_stats.json
+2025-10-26 16:40:03,833 - ForexBot - INFO - ✅ تم إنشاء Performance Tracker
+2025-10-26 16:40:03,936 - ForexBot - INFO - ✅ تم تسجيل المعالجات
+2025-10-26 16:40:03,937 - ForexBot - INFO - ✅ تم إنشاء Telegram Bot
+2025-10-26 16:40:03,937 - ForexBot - INFO - 🚀 بدء تشغيل Telegram Bot...
+2025-10-26 16:40:07,176 - ForexBot - INFO - 📩 رسالة: 📊 إشارة جديدة
+2025-10-26 16:40:07,324 - ForexBot - INFO - 🔄 جمع بيانات EUR/USD...
+2025-10-26 16:40:07,324 - ForexBot - INFO - 🔄 بدء جمع بيانات EUR/USD من جميع المصادر...
+2025-10-26 16:40:07,464 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Twelve Data: 100 سجل
+2025-10-26 16:40:07,578 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من FastForex: 1.16274
+2025-10-26 16:40:07,696 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Exchangerate API: 1.16
+2025-10-26 16:40:07,933 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Yahoo Finance: 1349 سجل
+2025-10-26 16:40:07,936 - ForexBot - INFO - ✅ تم دمج 4 مصادر بيانات لـ EUR/USD: 1361 سجل
+2025-10-26 16:40:07,936 - ForexBot - INFO - 🔄 حساب المؤشرات الفنية...
+2025-10-26 16:40:07,936 - ForexBot - INFO - 🔄 بدء حساب جميع المؤشرات الفنية...
+2025-10-26 16:40:07,938 - ForexBot - INFO - ✅ تم حساب RSI (period=14)
+2025-10-26 16:40:07,940 - ForexBot - INFO - ✅ تم حساب MACD (fast=12, slow=26, signal=9)
+2025-10-26 16:40:07,941 - ForexBot - INFO - ✅ تم حساب EMA للفترات: [9, 21, 50]
+2025-10-26 16:40:07,944 - ForexBot - INFO - ✅ تم حساب Bollinger Bands (period=20, std=2)
+2025-10-26 16:40:07,952 - ForexBot - INFO - ✅ تم حساب ATR (period=14)
+2025-10-26 16:40:07,958 - ForexBot - INFO - ✅ تم حساب ميزات السعر الإضافية
+2025-10-26 16:40:07,958 - ForexBot - WARNING - ⚠️ بيانات الحجم غير متوفرة
+2025-10-26 16:40:07,959 - ForexBot - INFO - 🗑️ تم حذف 140 صف يحتوي على قيم مفقودة
+2025-10-26 16:40:07,960 - ForexBot - INFO - ✅ اكتملت جميع المؤشرات الفنية - البيانات النهائية: 1221 صف
+2025-10-26 16:40:07,962 - ForexBot - INFO - 📊 تم تحضير 22 ميزة للتعلم الآلي
+2025-10-26 16:40:07,962 - ForexBot - INFO -    الميزات: rsi, macd, macd_signal, macd_diff, ema_9...
+2025-10-26 16:40:07,962 - ForexBot - INFO - 🤖 بدء التنبؤ...
+2025-10-26 16:40:07,962 - ForexBot - INFO - 🤖 بدء Ensemble prediction لـ EUR/USD...
+2025-10-26 16:40:07,962 - ForexBot - INFO - 🤖 إرسال طلب تحليل إلى Gemini لـ EUR/USD...
+2025-10-26 16:40:09,231 - ForexBot - INFO - ✅ تحليل Gemini: down (ثقة: 85.00%)
+2025-10-26 16:40:09,232 - ForexBot - WARNING - ⚠️ النموذج غير مدرب، لا يمكن التنبؤ.
+2025-10-26 16:40:09,232 - ForexBot - WARNING - ⚠️ النموذج غير مدرب
+2025-10-26 16:40:09,232 - ForexBot - INFO - ✅ Ensemble نتيجة: neutral (ثقة: 0.00%, اتفاق: 2/3)
+2025-10-26 16:40:09,233 - ForexBot - INFO - 📊 تم تسجيل إشارة: EUR/USD neutral (0.0%)
+2025-10-26 16:40:11,294 - ForexBot - INFO - 📩 رسالة: 📊 إشارة جديدة
+2025-10-26 16:40:11,443 - ForexBot - INFO - 🔄 جمع بيانات EUR/USD...
+2025-10-26 16:40:11,443 - ForexBot - INFO - 🔄 بدء جمع بيانات EUR/USD من جميع المصادر...
+2025-10-26 16:40:11,573 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Twelve Data: 100 سجل
+2025-10-26 16:40:11,683 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من FastForex: 1.16274
+2025-10-26 16:40:11,797 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Exchangerate API: 1.16
+2025-10-26 16:40:11,937 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Yahoo Finance: 1349 سجل
+2025-10-26 16:40:11,949 - ForexBot - INFO - ✅ تم دمج 4 مصادر بيانات لـ EUR/USD: 1361 سجل
+2025-10-26 16:40:11,950 - ForexBot - INFO - 🔄 حساب المؤشرات الفنية...
+2025-10-26 16:40:11,951 - ForexBot - INFO - 🔄 بدء حساب جميع المؤشرات الفنية...
+2025-10-26 16:40:11,953 - ForexBot - INFO - ✅ تم حساب RSI (period=14)
+2025-10-26 16:40:11,963 - ForexBot - INFO - ✅ تم حساب MACD (fast=12, slow=26, signal=9)
+2025-10-26 16:40:11,981 - ForexBot - INFO - ✅ تم حساب EMA للفترات: [9, 21, 50]
+2025-10-26 16:40:11,988 - ForexBot - INFO - ✅ تم حساب Bollinger Bands (period=20, std=2)
+2025-10-26 16:40:12,007 - ForexBot - INFO - ✅ تم حساب ATR (period=14)
+2025-10-26 16:40:12,023 - ForexBot - INFO - ✅ تم حساب ميزات السعر الإضافية
+2025-10-26 16:40:12,024 - ForexBot - WARNING - ⚠️ بيانات الحجم غير متوفرة
+2025-10-26 16:40:12,030 - ForexBot - INFO - 🗑️ تم حذف 140 صف يحتوي على قيم مفقودة
+2025-10-26 16:40:12,031 - ForexBot - INFO - ✅ اكتملت جميع المؤشرات الفنية - البيانات النهائية: 1221 صف
+2025-10-26 16:40:12,036 - ForexBot - INFO - 📊 تم تحضير 22 ميزة للتعلم الآلي
+2025-10-26 16:40:12,040 - ForexBot - INFO -    الميزات: rsi, macd, macd_signal, macd_diff, ema_9...
+2025-10-26 16:40:12,040 - ForexBot - INFO - 🤖 بدء التنبؤ...
+2025-10-26 16:40:12,040 - ForexBot - INFO - 🤖 بدء Ensemble prediction لـ EUR/USD...
+2025-10-26 16:40:12,041 - ForexBot - INFO - 🤖 إرسال طلب تحليل إلى Gemini لـ EUR/USD...
+2025-10-26 16:40:13,168 - ForexBot - INFO - ✅ تحليل Gemini: down (ثقة: 85.00%)
+2025-10-26 16:40:13,170 - ForexBot - WARNING - ⚠️ النموذج غير مدرب، لا يمكن التنبؤ.
+2025-10-26 16:40:13,172 - ForexBot - WARNING - ⚠️ النموذج غير مدرب
+2025-10-26 16:40:13,173 - ForexBot - INFO - ✅ Ensemble نتيجة: neutral (ثقة: 0.00%, اتفاق: 2/3)
+2025-10-26 16:40:13,182 - ForexBot - INFO - 📊 تم تسجيل إشارة: EUR/USD neutral (0.0%)
+2025-10-26 16:40:15,414 - ForexBot - INFO - 📩 رسالة: 💱 الأزواج المتاحة
+2025-10-26 16:40:21,414 - ForexBot - INFO - 📩 رسالة: USD/CAD
+2025-10-26 16:40:23,803 - ForexBot - INFO - 📩 رسالة: 📊 إشارة جديدة
+2025-10-26 16:40:24,013 - ForexBot - INFO - 🔄 جمع بيانات USD/CAD...
+2025-10-26 16:40:24,014 - ForexBot - INFO - 🔄 بدء جمع بيانات USD/CAD من جميع المصادر...
+2025-10-26 16:40:24,139 - ForexBot - INFO - ✅ تم جمع بيانات USD/CAD من Twelve Data: 100 سجل
+2025-10-26 16:40:24,246 - ForexBot - INFO - ✅ تم جمع بيانات USD/CAD من FastForex: 1.3996
+2025-10-26 16:40:24,367 - ForexBot - INFO - ✅ تم جمع بيانات USD/CAD من Exchangerate API: 1.4
+2025-10-26 16:40:24,619 - ForexBot - INFO - ✅ تم جمع بيانات USD/CAD من Yahoo Finance: 1323 سجل
+2025-10-26 16:40:24,624 - ForexBot - INFO - ✅ تم دمج 4 مصادر بيانات لـ USD/CAD: 1325 سجل
+2025-10-26 16:40:24,624 - ForexBot - INFO - 🔄 حساب المؤشرات الفنية...
+2025-10-26 16:40:24,624 - ForexBot - INFO - 🔄 بدء حساب جميع المؤشرات الفنية...
+2025-10-26 16:40:24,627 - ForexBot - INFO - ✅ تم حساب RSI (period=14)
+2025-10-26 16:40:24,629 - ForexBot - INFO - ✅ تم حساب MACD (fast=12, slow=26, signal=9)
+2025-10-26 16:40:24,631 - ForexBot - INFO - ✅ تم حساب EMA للفترات: [9, 21, 50]
+2025-10-26 16:40:24,635 - ForexBot - INFO - ✅ تم حساب Bollinger Bands (period=20, std=2)
+2025-10-26 16:40:24,647 - ForexBot - INFO - ✅ تم حساب ATR (period=14)
+2025-10-26 16:40:24,654 - ForexBot - INFO - ✅ تم حساب ميزات السعر الإضافية
+2025-10-26 16:40:24,654 - ForexBot - WARNING - ⚠️ بيانات الحجم غير متوفرة
+2025-10-26 16:40:24,656 - ForexBot - INFO - 🗑️ تم حذف 109 صف يحتوي على قيم مفقودة
+2025-10-26 16:40:24,656 - ForexBot - INFO - ✅ اكتملت جميع المؤشرات الفنية - البيانات النهائية: 1216 صف
+2025-10-26 16:40:24,658 - ForexBot - INFO - 📊 تم تحضير 22 ميزة للتعلم الآلي
+2025-10-26 16:40:24,658 - ForexBot - INFO -    الميزات: rsi, macd, macd_signal, macd_diff, ema_9...
+2025-10-26 16:40:24,658 - ForexBot - INFO - 🤖 بدء التنبؤ...
+2025-10-26 16:40:24,658 - ForexBot - INFO - 🤖 بدء Ensemble prediction لـ USD/CAD...
+2025-10-26 16:40:24,659 - ForexBot - INFO - 🤖 إرسال طلب تحليل إلى Gemini لـ USD/CAD...
+2025-10-26 16:40:25,509 - ForexBot - INFO - ✅ تحليل Gemini: up (ثقة: 80.00%)
+2025-10-26 16:40:25,510 - ForexBot - WARNING - ⚠️ النموذج غير مدرب، لا يمكن التنبؤ.
+2025-10-26 16:40:25,510 - ForexBot - WARNING - ⚠️ النموذج غير مدرب
+2025-10-26 16:40:25,510 - ForexBot - INFO - ✅ Ensemble نتيجة: neutral (ثقة: 0.00%, اتفاق: 2/3)
+2025-10-26 16:40:25,512 - ForexBot - INFO - 📊 تم تسجيل إشارة: USD/CAD neutral (0.0%)
+2025-10-26 16:43:20,686 - ForexBot - INFO - 🔒 تم إغلاق الاتصال بقاعدة البيانات
+2025-10-26 16:43:20,687 - ForexBot - INFO - 🔒 تم إغلاق الموارد
+2025-10-26 16:43:27,474 - ForexBot - INFO - ✅ تم الاتصال بـ Alpha Vantage
+2025-10-26 16:43:27,590 - ForexBot - INFO - ✅ تم الاتصال بـ Twelve Data
+2025-10-26 16:43:27,611 - ForexBot - INFO - ✅ تم إنشاء جداول قاعدة البيانات
+2025-10-26 16:43:27,612 - ForexBot - INFO - ✅ تم تكوين Gemini AI (gemini-2.0-flash)
+2025-10-26 16:43:27,613 - ForexBot - INFO - ℹ️ لم يتم العثور على نموذج XGBoost أو Scaler محفوظ - سيتم التدريب عند الحاجة
+2025-10-26 16:43:27,616 - ForexBot - INFO - 🔧 جهاز LSTM: cpu
+2025-10-26 16:43:27,616 - ForexBot - INFO - ℹ️ لم يتم العثور على نموذج محفوظ - سيتم التدريب عند الحاجة
+2025-10-26 16:43:27,616 - ForexBot - INFO - ✅ تم إنشاء Ensemble Predictor
+2025-10-26 16:43:27,616 - ForexBot - INFO - ✅ تم تحميل الإحصائيات من performance_stats.json
+2025-10-26 16:43:27,616 - ForexBot - INFO - ✅ تم إنشاء Performance Tracker
+2025-10-26 16:43:27,818 - ForexBot - INFO - ✅ تم تسجيل المعالجات
+2025-10-26 16:43:27,818 - ForexBot - INFO - ✅ تم إنشاء Telegram Bot
+2025-10-26 16:43:27,819 - ForexBot - INFO - 🚀 بدء تشغيل Telegram Bot...
+2025-10-26 16:43:33,015 - ForexBot - INFO - 👤 مستخدم جديد: Garren_Support
+2025-10-26 16:43:35,856 - ForexBot - INFO - 📩 رسالة: 📊 إشارة جديدة
+2025-10-26 16:43:36,007 - ForexBot - INFO - 🔄 جمع بيانات EUR/USD...
+2025-10-26 16:43:36,007 - ForexBot - INFO - 🔄 بدء جمع بيانات EUR/USD من جميع المصادر...
+2025-10-26 16:43:36,138 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Twelve Data: 100 سجل
+2025-10-26 16:43:36,268 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من FastForex: 1.16274
+2025-10-26 16:43:36,368 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Exchangerate API: 1.16
+2025-10-26 16:43:36,599 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Yahoo Finance: 1349 سجل
+2025-10-26 16:43:36,603 - ForexBot - INFO - ✅ تم دمج 4 مصادر بيانات لـ EUR/USD: 1361 سجل
+2025-10-26 16:43:36,605 - ForexBot - INFO - 🔄 حساب المؤشرات الفنية...
+2025-10-26 16:43:36,605 - ForexBot - INFO - 🔄 بدء حساب جميع المؤشرات الفنية...
+2025-10-26 16:43:36,607 - ForexBot - INFO - ✅ تم حساب RSI (period=14)
+2025-10-26 16:43:36,609 - ForexBot - INFO - ✅ تم حساب MACD (fast=12, slow=26, signal=9)
+2025-10-26 16:43:36,610 - ForexBot - INFO - ✅ تم حساب EMA للفترات: [9, 21, 50]
+2025-10-26 16:43:36,615 - ForexBot - INFO - ✅ تم حساب Bollinger Bands (period=20, std=2)
+2025-10-26 16:43:36,628 - ForexBot - INFO - ✅ تم حساب ATR (period=14)
+2025-10-26 16:43:36,635 - ForexBot - INFO - ✅ تم حساب ميزات السعر الإضافية
+2025-10-26 16:43:36,635 - ForexBot - WARNING - ⚠️ بيانات الحجم غير متوفرة
+2025-10-26 16:43:36,638 - ForexBot - INFO - 🗑️ تم حذف 140 صف يحتوي على قيم مفقودة
+2025-10-26 16:43:36,639 - ForexBot - INFO - ✅ اكتملت جميع المؤشرات الفنية - البيانات النهائية: 1221 صف
+2025-10-26 16:43:36,641 - ForexBot - INFO - 📊 تم تحضير 22 ميزة للتعلم الآلي
+2025-10-26 16:43:36,642 - ForexBot - INFO -    الميزات: rsi, macd, macd_signal, macd_diff, ema_9...
+2025-10-26 16:43:36,642 - ForexBot - INFO - 🔧 النماذج غير مدربة - بدء التدريب...
+2025-10-26 16:43:36,836 - ForexBot - INFO - 🎓 تدريب XGBoost...
+2025-10-26 16:43:36,837 - ForexBot - INFO - 🎓 بدء تدريب XGBoost بـ 1220 عينة...
+2025-10-26 16:43:37,093 - ForexBot - WARNING - ⚠️ لا يوجد نموذج أو scaler مدرب لحفظه.
+2025-10-26 16:43:37,093 - ForexBot - INFO - ✅ تم تدريب XGBoost بنجاح - الدقة: 70.90%
+2025-10-26 16:43:37,102 - ForexBot - INFO - ✅ تم تدريب XGBoost بنجاح
+2025-10-26 16:43:37,102 - ForexBot - INFO - 🎓 تدريب LSTM...
+2025-10-26 16:43:37,102 - ForexBot - INFO - 🎯 بدء تدريب LSTM...
+2025-10-26 16:43:37,102 - ForexBot - ERROR - ❌ خطأ في تدريب LSTM: Found array with dim 3, while dim <= 2 is required by MinMaxScaler.
+2025-10-26 16:43:37,132 - ForexBot - INFO - ✅ تم تدريب LSTM بنجاح
+2025-10-26 16:43:37,298 - ForexBot - INFO - 🤖 بدء التنبؤ...
+2025-10-26 16:43:37,299 - ForexBot - INFO - 🤖 بدء Ensemble prediction لـ EUR/USD...
+2025-10-26 16:43:37,299 - ForexBot - INFO - 🤖 إرسال طلب تحليل إلى Gemini لـ EUR/USD...
+2025-10-26 16:43:38,421 - ForexBot - INFO - ✅ تحليل Gemini: down (ثقة: 85.00%)
+2025-10-26 16:43:38,423 - ForexBot - WARNING - ⚠️ النموذج غير مدرب
+2025-10-26 16:43:38,423 - ForexBot - INFO - ✅ Ensemble نتيجة: neutral (ثقة: 67.90%, اتفاق: 2/3)
+2025-10-26 16:43:38,424 - ForexBot - INFO - 📊 تم تسجيل إشارة: EUR/USD neutral (67.9%)
+2025-10-26 16:43:51,809 - ForexBot - INFO - 📩 رسالة: 📊 إشارة جديدة
+2025-10-26 16:43:52,243 - ForexBot - INFO - 🔄 جمع بيانات EUR/USD...
+2025-10-26 16:43:52,243 - ForexBot - INFO - 🔄 بدء جمع بيانات EUR/USD من جميع المصادر...
+2025-10-26 16:43:52,384 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Twelve Data: 100 سجل
+2025-10-26 16:43:52,505 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من FastForex: 1.16274
+2025-10-26 16:43:52,609 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Exchangerate API: 1.16
+2025-10-26 16:43:52,728 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Yahoo Finance: 1349 سجل
+2025-10-26 16:43:52,732 - ForexBot - INFO - ✅ تم دمج 4 مصادر بيانات لـ EUR/USD: 1361 سجل
+2025-10-26 16:43:52,733 - ForexBot - INFO - 🔄 حساب المؤشرات الفنية...
+2025-10-26 16:43:52,733 - ForexBot - INFO - 🔄 بدء حساب جميع المؤشرات الفنية...
+2025-10-26 16:43:52,735 - ForexBot - INFO - ✅ تم حساب RSI (period=14)
+2025-10-26 16:43:52,737 - ForexBot - INFO - ✅ تم حساب MACD (fast=12, slow=26, signal=9)
+2025-10-26 16:43:52,738 - ForexBot - INFO - ✅ تم حساب EMA للفترات: [9, 21, 50]
+2025-10-26 16:43:52,741 - ForexBot - INFO - ✅ تم حساب Bollinger Bands (period=20, std=2)
+2025-10-26 16:43:52,755 - ForexBot - INFO - ✅ تم حساب ATR (period=14)
+2025-10-26 16:43:52,762 - ForexBot - INFO - ✅ تم حساب ميزات السعر الإضافية
+2025-10-26 16:43:52,798 - ForexBot - WARNING - ⚠️ بيانات الحجم غير متوفرة
+2025-10-26 16:43:52,801 - ForexBot - INFO - 🗑️ تم حذف 140 صف يحتوي على قيم مفقودة
+2025-10-26 16:43:52,801 - ForexBot - INFO - ✅ اكتملت جميع المؤشرات الفنية - البيانات النهائية: 1221 صف
+2025-10-26 16:43:52,805 - ForexBot - INFO - 📊 تم تحضير 22 ميزة للتعلم الآلي
+2025-10-26 16:43:52,806 - ForexBot - INFO -    الميزات: rsi, macd, macd_signal, macd_diff, ema_9...
+2025-10-26 16:43:52,806 - ForexBot - INFO - 🔧 النماذج غير مدربة - بدء التدريب...
+2025-10-26 16:43:52,940 - ForexBot - INFO - 🎓 تدريب LSTM...
+2025-10-26 16:43:52,941 - ForexBot - INFO - 🎯 بدء تدريب LSTM...
+2025-10-26 16:43:52,941 - ForexBot - ERROR - ❌ خطأ في تدريب LSTM: Found array with dim 3, while dim <= 2 is required by MinMaxScaler.
+2025-10-26 16:43:52,943 - ForexBot - INFO - ✅ تم تدريب LSTM بنجاح
+2025-10-26 16:43:53,091 - ForexBot - INFO - 🤖 بدء التنبؤ...
+2025-10-26 16:43:53,092 - ForexBot - INFO - 🤖 بدء Ensemble prediction لـ EUR/USD...
+2025-10-26 16:43:53,092 - ForexBot - INFO - 🤖 إرسال طلب تحليل إلى Gemini لـ EUR/USD...
+2025-10-26 16:43:54,015 - ForexBot - INFO - ✅ تحليل Gemini: down (ثقة: 85.00%)
+2025-10-26 16:43:54,017 - ForexBot - WARNING - ⚠️ النموذج غير مدرب
+2025-10-26 16:43:54,017 - ForexBot - INFO - ✅ Ensemble نتيجة: neutral (ثقة: 67.90%, اتفاق: 2/3)
+2025-10-26 16:43:54,018 - ForexBot - INFO - 📊 تم تسجيل إشارة: EUR/USD neutral (67.9%)
+2025-10-26 16:46:02,523 - ForexBot - INFO - ✅ تم الاتصال بـ Alpha Vantage
+2025-10-26 16:46:02,674 - ForexBot - INFO - ✅ تم الاتصال بـ Twelve Data
+2025-10-26 16:46:02,687 - ForexBot - INFO - ✅ تم إنشاء جداول قاعدة البيانات
+2025-10-26 16:46:02,687 - ForexBot - INFO - ✅ تم تكوين Gemini AI (gemini-2.0-flash)
+2025-10-26 16:46:02,687 - ForexBot - INFO - ℹ️ لم يتم العثور على نموذج XGBoost أو Scaler محفوظ - سيتم التدريب عند الحاجة
+2025-10-26 16:46:02,687 - ForexBot - INFO - 🔧 جهاز LSTM: cpu
+2025-10-26 16:46:02,688 - ForexBot - INFO - ℹ️ لم يتم العثور على نموذج محفوظ - سيتم التدريب عند الحاجة
+2025-10-26 16:46:02,688 - ForexBot - INFO - ✅ تم إنشاء Ensemble Predictor
+2025-10-26 16:46:02,688 - ForexBot - INFO - ✅ تم تحميل الإحصائيات من performance_stats.json
+2025-10-26 16:46:02,688 - ForexBot - INFO - ✅ تم إنشاء Performance Tracker
+2025-10-26 16:46:02,810 - ForexBot - INFO - ✅ تم تسجيل المعالجات
+2025-10-26 16:46:02,810 - ForexBot - INFO - ✅ تم إنشاء Telegram Bot
+2025-10-26 16:46:02,810 - ForexBot - INFO - 🚀 بدء تشغيل Telegram Bot...
+2025-10-26 16:46:07,139 - ForexBot - INFO - 📩 رسالة: 📊 إشارة جديدة
+2025-10-26 16:46:07,354 - ForexBot - INFO - 🔄 جمع بيانات EUR/USD...
+2025-10-26 16:46:07,354 - ForexBot - INFO - 🔄 بدء جمع بيانات EUR/USD من جميع المصادر...
+2025-10-26 16:46:07,500 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Twelve Data: 100 سجل
+2025-10-26 16:46:07,728 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من FastForex: 1.16274
+2025-10-26 16:46:07,730 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Exchangerate API: 1.16
+2025-10-26 16:46:08,009 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Yahoo Finance: 1349 سجل
+2025-10-26 16:46:08,012 - ForexBot - INFO - ✅ تم دمج 4 مصادر بيانات لـ EUR/USD: 1361 سجل
+2025-10-26 16:46:08,013 - ForexBot - INFO - 🔄 حساب المؤشرات الفنية...
+2025-10-26 16:46:08,013 - ForexBot - INFO - 🔄 بدء حساب جميع المؤشرات الفنية...
+2025-10-26 16:46:08,015 - ForexBot - INFO - ✅ تم حساب RSI (period=14)
+2025-10-26 16:46:08,016 - ForexBot - INFO - ✅ تم حساب MACD (fast=12, slow=26, signal=9)
+2025-10-26 16:46:08,018 - ForexBot - INFO - ✅ تم حساب EMA للفترات: [9, 21, 50]
+2025-10-26 16:46:08,021 - ForexBot - INFO - ✅ تم حساب Bollinger Bands (period=20, std=2)
+2025-10-26 16:46:08,035 - ForexBot - INFO - ✅ تم حساب ATR (period=14)
+2025-10-26 16:46:08,040 - ForexBot - INFO - ✅ تم حساب ميزات السعر الإضافية
+2025-10-26 16:46:08,041 - ForexBot - WARNING - ⚠️ بيانات الحجم غير متوفرة
+2025-10-26 16:46:08,043 - ForexBot - INFO - 🗑️ تم حذف 140 صف يحتوي على قيم مفقودة
+2025-10-26 16:46:08,043 - ForexBot - INFO - ✅ اكتملت جميع المؤشرات الفنية - البيانات النهائية: 1221 صف
+2025-10-26 16:46:08,045 - ForexBot - INFO - 📊 تم تحضير 22 ميزة للتعلم الآلي
+2025-10-26 16:46:08,045 - ForexBot - INFO -    الميزات: rsi, macd, macd_signal, macd_diff, ema_9...
+2025-10-26 16:46:08,045 - ForexBot - INFO - 🔧 النماذج غير مدربة - بدء التدريب...
+2025-10-26 16:46:08,210 - ForexBot - INFO - 🎓 تدريب XGBoost...
+2025-10-26 16:46:08,212 - ForexBot - INFO - 🎓 بدء تدريب XGBoost بـ 1220 عينة...
+2025-10-26 16:46:08,489 - ForexBot - WARNING - ⚠️ لا يوجد نموذج أو scaler مدرب لحفظه.
+2025-10-26 16:46:08,490 - ForexBot - INFO - ✅ تم تدريب XGBoost بنجاح - الدقة: 70.90%
+2025-10-26 16:46:08,503 - ForexBot - INFO - ✅ تم تدريب XGBoost بنجاح
+2025-10-26 16:46:08,504 - ForexBot - INFO - 🎓 تدريب LSTM...
+2025-10-26 16:46:08,504 - ForexBot - INFO - 🎯 بدء تدريب LSTM...
+2025-10-26 16:57:33,212 - ForexBot - INFO - ✅ تم الاتصال بـ Alpha Vantage
+2025-10-26 16:57:33,589 - ForexBot - INFO - ✅ تم الاتصال بـ Twelve Data
+2025-10-26 16:57:33,600 - ForexBot - INFO - ✅ تم إنشاء جداول قاعدة البيانات
+2025-10-26 16:57:33,600 - ForexBot - INFO - ✅ تم تكوين Gemini AI (gemini-2.0-flash)
+2025-10-26 16:57:33,600 - ForexBot - INFO - ℹ️ لم يتم العثور على نموذج XGBoost أو Scaler محفوظ - سيتم التدريب عند الحاجة
+2025-10-26 16:57:33,600 - ForexBot - INFO - 🔧 جهاز LSTM: cpu
+2025-10-26 16:57:33,601 - ForexBot - INFO - ℹ️ لم يتم العثور على نموذج محفوظ - سيتم التدريب عند الحاجة
+2025-10-26 16:57:33,601 - ForexBot - INFO - ✅ تم إنشاء Ensemble Predictor
+2025-10-26 16:57:33,601 - ForexBot - INFO - ✅ تم إنشاء Performance Tracker
+2025-10-26 16:57:34,016 - ForexBot - INFO - ✅ تم تسجيل المعالجات
+2025-10-26 16:57:34,016 - ForexBot - INFO - ✅ تم إنشاء Telegram Bot
+2025-10-26 16:57:34,017 - ForexBot - INFO - 🚀 بدء تشغيل Telegram Bot...
+2025-10-26 16:59:02,726 - ForexBot - INFO - 📩 رسالة: 📊 إشارة جديدة
+2025-10-26 16:59:03,197 - ForexBot - INFO - 🔄 جمع بيانات EUR/USD...
+2025-10-26 16:59:03,198 - ForexBot - INFO - 🔄 بدء جمع بيانات EUR/USD من جميع المصادر...
+2025-10-26 16:59:03,431 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Twelve Data: 100 سجل
+2025-10-26 16:59:03,513 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Exchangerate API: 1.16
+2025-10-26 16:59:03,694 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من FastForex: 1.16274
+2025-10-26 16:59:04,129 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Yahoo Finance: 1342 سجل
+2025-10-26 16:59:04,132 - ForexBot - INFO - ✅ تم دمج 4 مصادر بيانات لـ EUR/USD: 1353 سجل
+2025-10-26 16:59:04,132 - ForexBot - INFO - 🔄 حساب المؤشرات الفنية...
+2025-10-26 16:59:04,133 - ForexBot - INFO - 🔄 بدء حساب جميع المؤشرات الفنية...
+2025-10-26 16:59:04,136 - ForexBot - INFO - ✅ تم حساب RSI (period=14)
+2025-10-26 16:59:04,152 - ForexBot - INFO - ✅ تم حساب MACD (fast=12, slow=26, signal=9)
+2025-10-26 16:59:04,157 - ForexBot - INFO - ✅ تم حساب EMA للفترات: [9, 21, 50]
+2025-10-26 16:59:04,162 - ForexBot - INFO - ✅ تم حساب Bollinger Bands (period=20, std=2)
+2025-10-26 16:59:04,173 - ForexBot - INFO - ✅ تم حساب ATR (period=14)
+2025-10-26 16:59:04,179 - ForexBot - INFO - ✅ تم حساب ميزات السعر الإضافية
+2025-10-26 16:59:04,180 - ForexBot - WARNING - ⚠️ بيانات الحجم غير متوفرة
+2025-10-26 16:59:04,183 - ForexBot - INFO - 🗑️ تم حذف 134 صف يحتوي على قيم مفقودة
+2025-10-26 16:59:04,212 - ForexBot - INFO - ✅ اكتملت جميع المؤشرات الفنية - البيانات النهائية: 1219 صف
+2025-10-26 16:59:04,214 - ForexBot - INFO - 📊 تم تحضير 22 ميزة للتعلم الآلي
+2025-10-26 16:59:04,215 - ForexBot - INFO -    الميزات: rsi, macd, macd_signal, macd_diff, ema_9...
+2025-10-26 16:59:04,215 - ForexBot - INFO - 🔧 النماذج غير مدربة - بدء التدريب...
+2025-10-26 16:59:04,387 - ForexBot - INFO - 🎓 تدريب XGBoost...
+2025-10-26 16:59:04,387 - ForexBot - INFO - 🎓 بدء تدريب XGBoost بـ 1218 عينة...
+2025-10-26 16:59:04,584 - ForexBot - WARNING - ⚠️ لا يوجد نموذج أو scaler مدرب لحفظه.
+2025-10-26 16:59:04,584 - ForexBot - INFO - ✅ تم تدريب XGBoost بنجاح - الدقة: 74.18%
+2025-10-26 16:59:04,590 - ForexBot - INFO - ✅ تم تدريب XGBoost بنجاح
+2025-10-26 16:59:04,590 - ForexBot - INFO - 🎓 تدريب LSTM...
+2025-10-26 16:59:04,590 - ForexBot - INFO - 🎯 بدء تدريب LSTM...
+2025-10-26 17:00:09,927 - ForexBot - INFO - Epoch [10/50] - Loss: 0.5854, Accuracy: 73.49%
+2025-10-26 17:00:57,653 - ForexBot - INFO - ✅ تم الاتصال بـ Alpha Vantage
+2025-10-26 17:00:58,075 - ForexBot - INFO - ✅ تم الاتصال بـ Twelve Data
+2025-10-26 17:00:58,095 - ForexBot - INFO - ✅ تم إنشاء جداول قاعدة البيانات
+2025-10-26 17:00:58,096 - ForexBot - INFO - ✅ تم تكوين Gemini AI (gemini-2.0-flash)
+2025-10-26 17:00:58,096 - ForexBot - INFO - ℹ️ لم يتم العثور على نموذج XGBoost أو Scaler محفوظ - سيتم التدريب عند الحاجة
+2025-10-26 17:00:58,096 - ForexBot - INFO - 🔧 جهاز LSTM: cpu
+2025-10-26 17:00:58,096 - ForexBot - INFO - ℹ️ لم يتم العثور على نموذج محفوظ - سيتم التدريب عند الحاجة
+2025-10-26 17:00:58,097 - ForexBot - INFO - ✅ تم إنشاء Ensemble Predictor
+2025-10-26 17:00:58,097 - ForexBot - INFO - ✅ تم إنشاء Performance Tracker
+2025-10-26 17:00:58,162 - ForexBot - INFO - ✅ تم تسجيل المعالجات
+2025-10-26 17:00:58,162 - ForexBot - INFO - ✅ تم إنشاء Telegram Bot
+2025-10-26 17:00:58,162 - ForexBot - INFO - 🚀 بدء تشغيل Telegram Bot...
+2025-10-26 17:00:59,190 - ForexBot - INFO - 📩 رسالة: 📊 إشارة جديدة
+2025-10-26 17:00:59,359 - ForexBot - INFO - 🔄 جمع بيانات EUR/USD...
+2025-10-26 17:00:59,359 - ForexBot - INFO - 🔄 بدء جمع بيانات EUR/USD من جميع المصادر...
+2025-10-26 17:00:59,559 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Twelve Data: 100 سجل
+2025-10-26 17:00:59,632 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Exchangerate API: 1.16
+2025-10-26 17:00:59,896 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من FastForex: 1.16274
+2025-10-26 17:01:00,127 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Yahoo Finance: 1342 سجل
+2025-10-26 17:01:00,130 - ForexBot - INFO - ✅ تم دمج 4 مصادر بيانات لـ EUR/USD: 1353 سجل
+2025-10-26 17:01:00,130 - ForexBot - INFO - 🔄 حساب المؤشرات الفنية...
+2025-10-26 17:01:00,130 - ForexBot - INFO - 🔄 بدء حساب جميع المؤشرات الفنية...
+2025-10-26 17:01:00,133 - ForexBot - INFO - ✅ تم حساب RSI (period=14)
+2025-10-26 17:01:00,135 - ForexBot - INFO - ✅ تم حساب MACD (fast=12, slow=26, signal=9)
+2025-10-26 17:01:00,136 - ForexBot - INFO - ✅ تم حساب EMA للفترات: [9, 21, 50]
+2025-10-26 17:01:00,139 - ForexBot - INFO - ✅ تم حساب Bollinger Bands (period=20, std=2)
+2025-10-26 17:01:00,150 - ForexBot - INFO - ✅ تم حساب ATR (period=14)
+2025-10-26 17:01:00,157 - ForexBot - INFO - ✅ تم حساب ميزات السعر الإضافية
+2025-10-26 17:01:00,157 - ForexBot - WARNING - ⚠️ بيانات الحجم غير متوفرة
+2025-10-26 17:01:00,160 - ForexBot - INFO - 🗑️ تم حذف 134 صف يحتوي على قيم مفقودة
+2025-10-26 17:01:00,160 - ForexBot - INFO - ✅ اكتملت جميع المؤشرات الفنية - البيانات النهائية: 1219 صف
+2025-10-26 17:01:00,166 - ForexBot - INFO - 📊 تم تحضير 22 ميزة للتعلم الآلي
+2025-10-26 17:01:00,167 - ForexBot - INFO -    الميزات: rsi, macd, macd_signal, macd_diff, ema_9...
+2025-10-26 17:01:00,213 - ForexBot - INFO - 🔧 النماذج غير مدربة - بدء التدريب...
+2025-10-26 17:01:00,389 - ForexBot - INFO - 🎓 تدريب XGBoost...
+2025-10-26 17:01:00,389 - ForexBot - INFO - 🎓 بدء تدريب XGBoost بـ 1218 عينة...
+2025-10-26 17:01:00,610 - ForexBot - WARNING - ⚠️ لا يوجد نموذج أو scaler مدرب لحفظه.
+2025-10-26 17:01:00,611 - ForexBot - INFO - ✅ تم تدريب XGBoost بنجاح - الدقة: 74.18%
+2025-10-26 17:01:00,618 - ForexBot - INFO - ✅ تم تدريب XGBoost بنجاح
+2025-10-26 17:01:00,618 - ForexBot - INFO - 🎓 تدريب LSTM...
+2025-10-26 17:01:00,618 - ForexBot - INFO - 🎯 بدء تدريب LSTM...
+2025-10-26 17:01:59,233 - ForexBot - INFO - Epoch [10/50] - Loss: 0.5854, Accuracy: 73.49%
+2025-10-26 17:02:55,626 - ForexBot - INFO - Epoch [20/50] - Loss: 0.5854, Accuracy: 73.49%
+2025-10-26 17:03:17,355 - ForexBot - INFO - ✅ تم الاتصال بـ Alpha Vantage
+2025-10-26 17:03:17,651 - ForexBot - INFO - ✅ تم الاتصال بـ Twelve Data
+2025-10-26 17:03:17,670 - ForexBot - INFO - ✅ تم إنشاء جداول قاعدة البيانات
+2025-10-26 17:03:17,672 - ForexBot - INFO - ✅ تم تكوين Gemini AI (gemini-2.0-flash)
+2025-10-26 17:03:17,672 - ForexBot - INFO - ℹ️ لم يتم العثور على نموذج XGBoost أو Scaler محفوظ - سيتم التدريب عند الحاجة
+2025-10-26 17:03:17,672 - ForexBot - INFO - 🔧 جهاز LSTM: cpu
+2025-10-26 17:03:17,673 - ForexBot - INFO - ℹ️ لم يتم العثور على نموذج محفوظ - سيتم التدريب عند الحاجة
+2025-10-26 17:03:17,673 - ForexBot - INFO - ✅ تم إنشاء Ensemble Predictor
+2025-10-26 17:03:17,673 - ForexBot - INFO - ✅ تم إنشاء Performance Tracker
+2025-10-26 17:03:17,745 - ForexBot - INFO - ✅ تم تسجيل المعالجات
+2025-10-26 17:03:17,745 - ForexBot - INFO - ✅ تم إنشاء Telegram Bot
+2025-10-26 17:03:17,745 - ForexBot - INFO - 🚀 بدء تشغيل Telegram Bot...
+2025-10-26 17:03:22,712 - ForexBot - INFO - 📩 رسالة: 📊 إشارة جديدة
+2025-10-26 17:03:22,894 - ForexBot - INFO - 🔄 جمع بيانات EUR/USD...
+2025-10-26 17:03:22,895 - ForexBot - INFO - 🔄 بدء جمع بيانات EUR/USD من جميع المصادر...
+2025-10-26 17:03:23,120 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Twelve Data: 100 سجل
+2025-10-26 17:03:23,194 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Exchangerate API: 1.16
+2025-10-26 17:03:23,297 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من FastForex: 1.16274
+2025-10-26 17:03:23,758 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Yahoo Finance: 1342 سجل
+2025-10-26 17:03:23,760 - ForexBot - INFO - ✅ تم دمج 4 مصادر بيانات لـ EUR/USD: 1353 سجل
+2025-10-26 17:03:23,760 - ForexBot - INFO - 🔄 حساب المؤشرات الفنية...
+2025-10-26 17:03:23,761 - ForexBot - INFO - 🔄 بدء حساب جميع المؤشرات الفنية...
+2025-10-26 17:03:23,763 - ForexBot - INFO - ✅ تم حساب RSI (period=14)
+2025-10-26 17:03:23,764 - ForexBot - INFO - ✅ تم حساب MACD (fast=12, slow=26, signal=9)
+2025-10-26 17:03:23,766 - ForexBot - INFO - ✅ تم حساب EMA للفترات: [9, 21, 50]
+2025-10-26 17:03:23,769 - ForexBot - INFO - ✅ تم حساب Bollinger Bands (period=20, std=2)
+2025-10-26 17:03:23,779 - ForexBot - INFO - ✅ تم حساب ATR (period=14)
+2025-10-26 17:03:23,784 - ForexBot - INFO - ✅ تم حساب ميزات السعر الإضافية
+2025-10-26 17:03:23,785 - ForexBot - WARNING - ⚠️ بيانات الحجم غير متوفرة
+2025-10-26 17:03:23,787 - ForexBot - INFO - 🗑️ تم حذف 134 صف يحتوي على قيم مفقودة
+2025-10-26 17:03:23,787 - ForexBot - INFO - ✅ اكتملت جميع المؤشرات الفنية - البيانات النهائية: 1219 صف
+2025-10-26 17:03:23,814 - ForexBot - INFO - 📊 تم تحضير 22 ميزة للتعلم الآلي
+2025-10-26 17:03:23,815 - ForexBot - INFO -    الميزات: rsi, macd, macd_signal, macd_diff, ema_9...
+2025-10-26 17:03:23,815 - ForexBot - INFO - 🔧 النماذج غير مدربة - بدء التدريب...
+2025-10-26 17:03:24,019 - ForexBot - INFO - 🎓 تدريب XGBoost...
+2025-10-26 17:03:24,215 - ForexBot - INFO - 🎓 بدء تدريب XGBoost بـ 1218 عينة...
+2025-10-26 17:03:24,465 - ForexBot - INFO - 💾 تم حفظ نموذج XGBoost و Scaler في xgboost_forex_model.pkl
+2025-10-26 17:03:24,466 - ForexBot - INFO - ✅ تم تدريب XGBoost بنجاح - الدقة: 74.18%
+2025-10-26 17:03:24,478 - ForexBot - INFO - ✅ تم تدريب XGBoost بنجاح
+2025-10-26 17:03:24,480 - ForexBot - INFO - 🎓 تدريب LSTM...
+2025-10-26 17:03:24,700 - ForexBot - INFO - 🎯 بدء تدريب LSTM...
+2025-10-26 17:04:14,639 - ForexBot - INFO - Epoch [5/20] - Loss: 0.5854, Accuracy: 73.49%
+2025-10-26 17:04:57,419 - ForexBot - INFO - Epoch [10/20] - Loss: 0.5854, Accuracy: 73.49%
+2025-10-26 17:05:40,417 - ForexBot - INFO - Epoch [15/20] - Loss: 0.5854, Accuracy: 73.49%
+2025-10-26 17:06:02,967 - ForexBot - INFO - ✅ تم الاتصال بـ Alpha Vantage
+2025-10-26 17:06:03,270 - ForexBot - INFO - ✅ تم الاتصال بـ Twelve Data
+2025-10-26 17:06:03,284 - ForexBot - INFO - ✅ تم إنشاء جداول قاعدة البيانات
+2025-10-26 17:06:03,285 - ForexBot - INFO - ✅ تم تكوين Gemini AI (gemini-2.0-flash)
+2025-10-26 17:06:03,291 - ForexBot - INFO - ✅ تم تحميل نموذج XGBoost و Scaler من xgboost_forex_model.pkl
+2025-10-26 17:06:03,292 - ForexBot - INFO - 🔧 جهاز LSTM: cpu
+2025-10-26 17:06:03,297 - ForexBot - INFO - ℹ️ لم يتم العثور على نموذج محفوظ - سيتم التدريب عند الحاجة
+2025-10-26 17:06:03,298 - ForexBot - INFO - ✅ تم إنشاء Ensemble Predictor
+2025-10-26 17:06:03,299 - ForexBot - INFO - ✅ تم إنشاء Performance Tracker
+2025-10-26 17:06:03,393 - ForexBot - INFO - ✅ تم تسجيل المعالجات
+2025-10-26 17:06:03,394 - ForexBot - INFO - ✅ تم إنشاء Telegram Bot
+2025-10-26 17:06:03,394 - ForexBot - INFO - 🚀 بدء تشغيل Telegram Bot...
+2025-10-26 17:06:04,428 - ForexBot - INFO - 📩 رسالة: 📊 إشارة جديدة
+2025-10-26 17:06:04,665 - ForexBot - INFO - 🔄 جمع بيانات EUR/USD...
+2025-10-26 17:06:04,666 - ForexBot - INFO - 🔄 بدء جمع بيانات EUR/USD من جميع المصادر...
+2025-10-26 17:06:04,898 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Twelve Data: 100 سجل
+2025-10-26 17:06:04,989 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Exchangerate API: 1.16
+2025-10-26 17:06:05,239 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من FastForex: 1.16274
+2025-10-26 17:06:05,551 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Yahoo Finance: 1342 سجل
+2025-10-26 17:06:05,554 - ForexBot - INFO - ✅ تم دمج 4 مصادر بيانات لـ EUR/USD: 1353 سجل
+2025-10-26 17:06:05,554 - ForexBot - INFO - 🔄 حساب المؤشرات الفنية...
+2025-10-26 17:06:05,555 - ForexBot - INFO - 🔄 بدء حساب جميع المؤشرات الفنية...
+2025-10-26 17:06:05,557 - ForexBot - INFO - ✅ تم حساب RSI (period=14)
+2025-10-26 17:06:05,558 - ForexBot - INFO - ✅ تم حساب MACD (fast=12, slow=26, signal=9)
+2025-10-26 17:06:05,560 - ForexBot - INFO - ✅ تم حساب EMA للفترات: [9, 21, 50]
+2025-10-26 17:06:05,570 - ForexBot - INFO - ✅ تم حساب Bollinger Bands (period=20, std=2)
+2025-10-26 17:06:05,580 - ForexBot - INFO - ✅ تم حساب ATR (period=14)
+2025-10-26 17:06:05,588 - ForexBot - INFO - ✅ تم حساب ميزات السعر الإضافية
+2025-10-26 17:06:05,589 - ForexBot - WARNING - ⚠️ بيانات الحجم غير متوفرة
+2025-10-26 17:06:05,590 - ForexBot - INFO - 🗑️ تم حذف 134 صف يحتوي على قيم مفقودة
+2025-10-26 17:06:05,591 - ForexBot - INFO - ✅ اكتملت جميع المؤشرات الفنية - البيانات النهائية: 1219 صف
+2025-10-26 17:06:05,593 - ForexBot - INFO - 📊 تم تحضير 22 ميزة للتعلم الآلي
+2025-10-26 17:06:05,593 - ForexBot - INFO -    الميزات: rsi, macd, macd_signal, macd_diff, ema_9...
+2025-10-26 17:06:05,593 - ForexBot - INFO - 🔧 النماذج غير مدربة - بدء التدريب...
+2025-10-26 17:06:05,857 - ForexBot - INFO - 🎓 تدريب LSTM...
+2025-10-26 17:06:06,117 - ForexBot - INFO - 🎯 بدء تدريب LSTM...
+2025-10-26 17:06:41,814 - ForexBot - INFO - Epoch [5/20] - Loss: 0.5854, Accuracy: 73.49%
+2025-10-26 17:07:12,114 - ForexBot - INFO - Epoch [10/20] - Loss: 0.5854, Accuracy: 73.49%
+2025-10-26 17:07:42,126 - ForexBot - INFO - Epoch [15/20] - Loss: 0.5854, Accuracy: 73.49%
+2025-10-26 17:08:13,720 - ForexBot - INFO - Epoch [20/20] - Loss: 0.5854, Accuracy: 73.49%
+2025-10-26 17:08:13,720 - ForexBot - INFO - ✅ تم تدريب LSTM بنجاح - الدقة النهائية: 73.49%
+2025-10-26 17:08:13,729 - ForexBot - INFO - 💾 تم حفظ نموذج LSTM في lstm_forex_model.pth
+2025-10-26 17:08:13,730 - ForexBot - INFO - ✅ تم تدريب LSTM بنجاح
+2025-10-26 17:08:14,214 - ForexBot - INFO - 🤖 بدء التنبؤ...
+2025-10-26 17:08:14,214 - ForexBot - INFO - 🤖 بدء Ensemble prediction لـ EUR/USD...
+2025-10-26 17:08:14,215 - ForexBot - INFO - 🤖 إرسال طلب تحليل إلى Gemini لـ EUR/USD...
+2025-10-26 17:08:15,447 - ForexBot - INFO - ✅ تحليل Gemini: neutral (ثقة: 70.00%)
+2025-10-26 17:08:15,452 - ForexBot - WARNING - ⚠️ البيانات قصيرة (1 < 60)
+2025-10-26 17:08:15,452 - ForexBot - INFO - ✅ Ensemble نتيجة: neutral (ثقة: 28.00%, اتفاق: 2/3)
+2025-10-26 17:08:15,453 - ForexBot - INFO - 📊 تم تسجيل إشارة: EUR/USD neutral (28.0%)
+2025-10-26 17:08:15,637 - ForexBot - INFO - 📩 رسالة: 📈 الإحصائيات
+2025-10-26 17:10:23,373 - ForexBot - INFO - ✅ تم الاتصال بـ Alpha Vantage
+2025-10-26 17:10:23,661 - ForexBot - INFO - ✅ تم الاتصال بـ Twelve Data
+2025-10-26 17:10:23,683 - ForexBot - INFO - ✅ تم إنشاء جداول قاعدة البيانات
+2025-10-26 17:10:23,684 - ForexBot - INFO - ✅ تم تكوين Gemini AI (gemini-2.0-flash)
+2025-10-26 17:10:23,687 - ForexBot - INFO - ✅ تم تحميل نموذج XGBoost و Scaler من xgboost_forex_model.pkl
+2025-10-26 17:10:23,687 - ForexBot - INFO - 🔧 جهاز LSTM: cpu
+2025-10-26 17:10:23,718 - ForexBot - INFO - ✅ تم تحميل نموذج LSTM من lstm_forex_model.pth
+2025-10-26 17:10:23,718 - ForexBot - INFO - ✅ تم إنشاء Ensemble Predictor
+2025-10-26 17:10:23,720 - ForexBot - INFO - ✅ تم تحميل الإحصائيات من performance_stats.json
+2025-10-26 17:10:23,720 - ForexBot - INFO - ✅ تم إنشاء Performance Tracker
+2025-10-26 17:10:23,857 - ForexBot - INFO - ✅ تم تسجيل المعالجات
+2025-10-26 17:10:23,858 - ForexBot - INFO - ✅ تم إنشاء Telegram Bot
+2025-10-26 17:10:23,858 - ForexBot - INFO - 🚀 بدء تشغيل Telegram Bot...
+2025-10-26 17:10:32,842 - ForexBot - INFO - 📩 رسالة: 📊 إشارة جديدة
+2025-10-26 17:10:33,312 - ForexBot - INFO - 🔄 جمع بيانات EUR/USD...
+2025-10-26 17:10:33,312 - ForexBot - INFO - 🔄 بدء جمع بيانات EUR/USD من جميع المصادر...
+2025-10-26 17:10:33,548 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Twelve Data: 100 سجل
+2025-10-26 17:10:33,636 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Exchangerate API: 1.16
+2025-10-26 17:10:33,718 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من FastForex: 1.16274
+2025-10-26 17:10:34,198 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Yahoo Finance: 1342 سجل
+2025-10-26 17:10:34,202 - ForexBot - INFO - ✅ تم دمج 4 مصادر بيانات لـ EUR/USD: 1353 سجل
+2025-10-26 17:10:34,202 - ForexBot - INFO - 🔄 حساب المؤشرات الفنية...
+2025-10-26 17:10:34,203 - ForexBot - INFO - 🔄 بدء حساب جميع المؤشرات الفنية...
+2025-10-26 17:10:34,205 - ForexBot - INFO - ✅ تم حساب RSI (period=14)
+2025-10-26 17:10:34,209 - ForexBot - INFO - ✅ تم حساب MACD (fast=12, slow=26, signal=9)
+2025-10-26 17:10:34,211 - ForexBot - INFO - ✅ تم حساب EMA للفترات: [9, 21, 50]
+2025-10-26 17:10:34,214 - ForexBot - INFO - ✅ تم حساب Bollinger Bands (period=20, std=2)
+2025-10-26 17:10:34,226 - ForexBot - INFO - ✅ تم حساب ATR (period=14)
+2025-10-26 17:10:34,234 - ForexBot - INFO - ✅ تم حساب ميزات السعر الإضافية
+2025-10-26 17:10:34,237 - ForexBot - WARNING - ⚠️ بيانات الحجم غير متوفرة
+2025-10-26 17:10:34,241 - ForexBot - INFO - 🗑️ تم حذف 134 صف يحتوي على قيم مفقودة
+2025-10-26 17:10:34,243 - ForexBot - INFO - ✅ اكتملت جميع المؤشرات الفنية - البيانات النهائية: 1219 صف
+2025-10-26 17:10:34,248 - ForexBot - INFO - 📊 تم تحضير 22 ميزة للتعلم الآلي
+2025-10-26 17:10:34,248 - ForexBot - INFO -    الميزات: rsi, macd, macd_signal, macd_diff, ema_9...
+2025-10-26 17:10:34,249 - ForexBot - INFO - 🤖 بدء التنبؤ...
+2025-10-26 17:10:34,249 - ForexBot - INFO - 🤖 بدء Ensemble prediction لـ EUR/USD...
+2025-10-26 17:10:34,249 - ForexBot - INFO - 🤖 إرسال طلب تحليل إلى Gemini لـ EUR/USD...
+2025-10-26 17:10:35,584 - ForexBot - INFO - ✅ تحليل Gemini: neutral (ثقة: 70.00%)
+2025-10-26 17:10:35,622 - ForexBot - INFO - ✅ Ensemble نتيجة: neutral (ثقة: 28.00%, اتفاق: 1/3)
+2025-10-26 17:10:35,624 - ForexBot - INFO - 📊 تم تسجيل إشارة: EUR/USD neutral (28.0%)
+2025-10-26 17:10:48,701 - ForexBot - INFO - 📩 رسالة: 📊 إشارة جديدة
+2025-10-26 17:10:49,213 - ForexBot - INFO - 🔄 جمع بيانات EUR/USD...
+2025-10-26 17:10:49,215 - ForexBot - INFO - 🔄 بدء جمع بيانات EUR/USD من جميع المصادر...
+2025-10-26 17:10:49,438 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Twelve Data: 100 سجل
+2025-10-26 17:10:49,526 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Exchangerate API: 1.16
+2025-10-26 17:10:49,703 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من FastForex: 1.16274
+2025-10-26 17:10:49,937 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Yahoo Finance: 1342 سجل
+2025-10-26 17:10:49,943 - ForexBot - INFO - ✅ تم دمج 4 مصادر بيانات لـ EUR/USD: 1353 سجل
+2025-10-26 17:10:49,944 - ForexBot - INFO - 🔄 حساب المؤشرات الفنية...
+2025-10-26 17:10:49,945 - ForexBot - INFO - 🔄 بدء حساب جميع المؤشرات الفنية...
+2025-10-26 17:10:49,950 - ForexBot - INFO - ✅ تم حساب RSI (period=14)
+2025-10-26 17:10:49,954 - ForexBot - INFO - ✅ تم حساب MACD (fast=12, slow=26, signal=9)
+2025-10-26 17:10:49,957 - ForexBot - INFO - ✅ تم حساب EMA للفترات: [9, 21, 50]
+2025-10-26 17:10:49,961 - ForexBot - INFO - ✅ تم حساب Bollinger Bands (period=20, std=2)
+2025-10-26 17:10:49,981 - ForexBot - INFO - ✅ تم حساب ATR (period=14)
+2025-10-26 17:10:50,022 - ForexBot - INFO - ✅ تم حساب ميزات السعر الإضافية
+2025-10-26 17:10:50,023 - ForexBot - WARNING - ⚠️ بيانات الحجم غير متوفرة
+2025-10-26 17:10:50,036 - ForexBot - INFO - 🗑️ تم حذف 134 صف يحتوي على قيم مفقودة
+2025-10-26 17:10:50,036 - ForexBot - INFO - ✅ اكتملت جميع المؤشرات الفنية - البيانات النهائية: 1219 صف
+2025-10-26 17:10:50,039 - ForexBot - INFO - 📊 تم تحضير 22 ميزة للتعلم الآلي
+2025-10-26 17:10:50,039 - ForexBot - INFO -    الميزات: rsi, macd, macd_signal, macd_diff, ema_9...
+2025-10-26 17:10:50,039 - ForexBot - INFO - 🤖 بدء التنبؤ...
+2025-10-26 17:10:50,039 - ForexBot - INFO - 🤖 بدء Ensemble prediction لـ EUR/USD...
+2025-10-26 17:10:50,040 - ForexBot - INFO - 🤖 إرسال طلب تحليل إلى Gemini لـ EUR/USD...
+2025-10-26 17:10:50,996 - ForexBot - INFO - ✅ تحليل Gemini: neutral (ثقة: 70.00%)
+2025-10-26 17:10:51,006 - ForexBot - INFO - ✅ Ensemble نتيجة: neutral (ثقة: 28.00%, اتفاق: 1/3)
+2025-10-26 17:10:51,008 - ForexBot - INFO - 📊 تم تسجيل إشارة: EUR/USD neutral (28.0%)
+2025-10-26 17:11:06,633 - ForexBot - INFO - 📩 رسالة: 💱 الأزواج المتاحة
+2025-10-26 17:11:14,236 - ForexBot - INFO - 📩 رسالة: AUD/USD
+2025-10-26 17:11:17,297 - ForexBot - INFO - 📩 رسالة: 📊 إشارة جديدة
+2025-10-26 17:11:17,498 - ForexBot - INFO - 🔄 جمع بيانات AUD/USD...
+2025-10-26 17:11:17,498 - ForexBot - INFO - 🔄 بدء جمع بيانات AUD/USD من جميع المصادر...
+2025-10-26 17:11:17,741 - ForexBot - INFO - ✅ تم جمع بيانات AUD/USD من Twelve Data: 100 سجل
+2025-10-26 17:11:17,817 - ForexBot - INFO - ✅ تم جمع بيانات AUD/USD من Exchangerate API: 0.651
+2025-10-26 17:11:17,916 - ForexBot - INFO - ✅ تم جمع بيانات AUD/USD من FastForex: 0.65134
+2025-10-26 17:11:18,421 - ForexBot - INFO - ✅ تم جمع بيانات AUD/USD من Yahoo Finance: 673 سجل
+2025-10-26 17:11:18,425 - ForexBot - INFO - ✅ تم دمج 4 مصادر بيانات لـ AUD/USD: 675 سجل
+2025-10-26 17:11:18,426 - ForexBot - INFO - 🔄 حساب المؤشرات الفنية...
+2025-10-26 17:11:18,426 - ForexBot - INFO - 🔄 بدء حساب جميع المؤشرات الفنية...
+2025-10-26 17:11:18,429 - ForexBot - INFO - ✅ تم حساب RSI (period=14)
+2025-10-26 17:11:18,431 - ForexBot - INFO - ✅ تم حساب MACD (fast=12, slow=26, signal=9)
+2025-10-26 17:11:18,432 - ForexBot - INFO - ✅ تم حساب EMA للفترات: [9, 21, 50]
+2025-10-26 17:11:18,436 - ForexBot - INFO - ✅ تم حساب Bollinger Bands (period=20, std=2)
+2025-10-26 17:11:18,447 - ForexBot - INFO - ✅ تم حساب ATR (period=14)
+2025-10-26 17:11:18,456 - ForexBot - INFO - ✅ تم حساب ميزات السعر الإضافية
+2025-10-26 17:11:18,456 - ForexBot - WARNING - ⚠️ بيانات الحجم غير متوفرة
+2025-10-26 17:11:18,459 - ForexBot - INFO - 🗑️ تم حذف 93 صف يحتوي على قيم مفقودة
+2025-10-26 17:11:18,459 - ForexBot - INFO - ✅ اكتملت جميع المؤشرات الفنية - البيانات النهائية: 582 صف
+2025-10-26 17:11:18,462 - ForexBot - INFO - 📊 تم تحضير 22 ميزة للتعلم الآلي
+2025-10-26 17:11:18,462 - ForexBot - INFO -    الميزات: rsi, macd, macd_signal, macd_diff, ema_9...
+2025-10-26 17:11:18,462 - ForexBot - INFO - 🤖 بدء التنبؤ...
+2025-10-26 17:11:18,462 - ForexBot - INFO - 🤖 بدء Ensemble prediction لـ AUD/USD...
+2025-10-26 17:11:18,463 - ForexBot - INFO - 🤖 إرسال طلب تحليل إلى Gemini لـ AUD/USD...
+2025-10-26 17:11:19,303 - ForexBot - INFO - ✅ تحليل Gemini: neutral (ثقة: 70.00%)
+2025-10-26 17:11:19,310 - ForexBot - INFO - ✅ Ensemble نتيجة: neutral (ثقة: 28.00%, اتفاق: 1/3)
+2025-10-26 17:11:19,310 - ForexBot - INFO - 📊 تم تسجيل إشارة: AUD/USD neutral (28.0%)
+2025-10-26 17:13:58,829 - ForexBot - INFO - 🔒 تم إغلاق الاتصال بقاعدة البيانات
+2025-10-26 17:13:58,829 - ForexBot - INFO - 🔒 تم إغلاق الموارد
+2025-10-26 17:14:06,603 - ForexBot - INFO - ✅ تم الاتصال بـ Alpha Vantage
+2025-10-26 17:14:06,886 - ForexBot - INFO - ✅ تم الاتصال بـ Twelve Data
+2025-10-26 17:14:06,906 - ForexBot - INFO - ✅ تم إنشاء جداول قاعدة البيانات
+2025-10-26 17:14:06,906 - ForexBot - INFO - ✅ تم تكوين Gemini AI (gemini-2.0-flash)
+2025-10-26 17:14:06,910 - ForexBot - INFO - ✅ تم تحميل نموذج XGBoost و Scaler من xgboost_forex_model.pkl
+2025-10-26 17:14:06,910 - ForexBot - INFO - 🔧 جهاز LSTM: cpu
+2025-10-26 17:14:06,925 - ForexBot - INFO - ✅ تم تحميل نموذج LSTM من lstm_forex_model.pth
+2025-10-26 17:14:06,926 - ForexBot - INFO - ✅ تم إنشاء Ensemble Predictor
+2025-10-26 17:14:06,928 - ForexBot - INFO - ✅ تم تحميل الإحصائيات من performance_stats.json
+2025-10-26 17:14:06,928 - ForexBot - INFO - ✅ تم إنشاء Performance Tracker
+2025-10-26 17:14:07,062 - ForexBot - INFO - ✅ تم تسجيل المعالجات
+2025-10-26 17:14:07,063 - ForexBot - INFO - ✅ تم إنشاء Telegram Bot
+2025-10-26 17:14:07,063 - ForexBot - INFO - 🚀 بدء تشغيل Telegram Bot...
+2025-10-26 17:14:16,070 - ForexBot - INFO - 📩 رسالة: 📊 إشارة جديدة
+2025-10-26 17:14:16,699 - ForexBot - INFO - 🔄 جمع بيانات EUR/USD...
+2025-10-26 17:14:16,700 - ForexBot - INFO - 🔄 بدء جمع بيانات EUR/USD من جميع المصادر...
+2025-10-26 17:14:16,953 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Twelve Data: 100 سجل
+2025-10-26 17:14:17,030 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Exchangerate API: 1.16
+2025-10-26 17:14:17,110 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من FastForex: 1.16274
+2025-10-26 17:14:17,546 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Yahoo Finance: 1342 سجل
+2025-10-26 17:14:17,551 - ForexBot - INFO - ✅ تم دمج 4 مصادر بيانات لـ EUR/USD: 1353 سجل
+2025-10-26 17:14:17,552 - ForexBot - INFO - 🔄 حساب المؤشرات الفنية...
+2025-10-26 17:14:17,552 - ForexBot - INFO - 🔄 بدء حساب جميع المؤشرات الفنية...
+2025-10-26 17:14:17,564 - ForexBot - INFO - ✅ تم حساب RSI (period=14)
+2025-10-26 17:14:17,573 - ForexBot - INFO - ✅ تم حساب MACD (fast=12, slow=26, signal=9)
+2025-10-26 17:14:17,579 - ForexBot - INFO - ✅ تم حساب EMA للفترات: [9, 21, 50]
+2025-10-26 17:14:17,583 - ForexBot - INFO - ✅ تم حساب Bollinger Bands (period=20, std=2)
+2025-10-26 17:14:17,596 - ForexBot - INFO - ✅ تم حساب ATR (period=14)
+2025-10-26 17:14:17,620 - ForexBot - INFO - ✅ تم حساب ميزات السعر الإضافية
+2025-10-26 17:14:17,621 - ForexBot - WARNING - ⚠️ بيانات الحجم غير متوفرة
+2025-10-26 17:14:17,623 - ForexBot - INFO - 🗑️ تم حذف 134 صف يحتوي على قيم مفقودة
+2025-10-26 17:14:17,623 - ForexBot - INFO - ✅ اكتملت جميع المؤشرات الفنية - البيانات النهائية: 1219 صف
+2025-10-26 17:14:17,627 - ForexBot - INFO - 📊 تم تحضير 22 ميزة للتعلم الآلي
+2025-10-26 17:14:17,627 - ForexBot - INFO -    الميزات: rsi, macd, macd_signal, macd_diff, ema_9...
+2025-10-26 17:14:17,627 - ForexBot - INFO - 🤖 بدء التنبؤ...
+2025-10-26 17:14:17,628 - ForexBot - INFO - 🤖 بدء Ensemble prediction لـ EUR/USD...
+2025-10-26 17:14:17,628 - ForexBot - INFO - 🔍 تنبؤ Gemini...
+2025-10-26 17:14:17,628 - ForexBot - INFO - 🤖 إرسال طلب تحليل إلى Gemini لـ EUR/USD...
+2025-10-26 17:14:18,667 - ForexBot - INFO - ✅ تحليل Gemini: neutral (ثقة: 70.00%)
+2025-10-26 17:14:18,667 - ForexBot - INFO -    → Gemini: neutral (70.00%)
+2025-10-26 17:14:18,667 - ForexBot - INFO - 🔍 تنبؤ XGBoost...
+2025-10-26 17:14:18,673 - ForexBot - INFO - 📊 XGBoost التفصيل: prediction=1, proba_down=0.258, proba_up=0.742
+2025-10-26 17:14:18,674 - ForexBot - INFO -    → XGBoost: up (74.21%)
+2025-10-26 17:14:18,674 - ForexBot - INFO - 🔍 تنبؤ LSTM (بيانات: 1218 صف)...
+2025-10-26 17:14:18,913 - ForexBot - INFO - 📊 LSTM التفصيل: prediction=0, proba_down=1.000, proba_up=0.000
+2025-10-26 17:14:18,919 - ForexBot - INFO -    → LSTM: down (99.99%)
+2025-10-26 17:14:18,934 - ForexBot - INFO - ✅ Ensemble نتيجة: neutral (ثقة: 28.00%, اتفاق: 1/3)
+2025-10-26 17:14:18,942 - ForexBot - INFO - 📊 تم تسجيل إشارة: EUR/USD neutral (28.0%)
+2025-10-26 17:14:33,415 - ForexBot - INFO - 🔒 تم إغلاق الاتصال بقاعدة البيانات
+2025-10-26 17:14:33,415 - ForexBot - INFO - 🔒 تم إغلاق الموارد
+2025-10-26 17:16:37,036 - ForexBot - INFO - ✅ تم الاتصال بـ Alpha Vantage
+2025-10-26 17:16:37,315 - ForexBot - INFO - ✅ تم الاتصال بـ Twelve Data
+2025-10-26 17:16:37,326 - ForexBot - INFO - ✅ تم إنشاء جداول قاعدة البيانات
+2025-10-26 17:16:37,326 - ForexBot - INFO - ✅ تم تكوين Gemini AI (gemini-2.0-flash)
+2025-10-26 17:16:37,329 - ForexBot - INFO - ✅ تم تحميل نموذج XGBoost و Scaler من xgboost_forex_model.pkl
+2025-10-26 17:16:37,329 - ForexBot - INFO - 🔧 جهاز LSTM: cpu
+2025-10-26 17:16:37,342 - ForexBot - INFO - ✅ تم تحميل نموذج LSTM من lstm_forex_model.pth
+2025-10-26 17:16:37,412 - ForexBot - INFO - ✅ تم إنشاء Ensemble Predictor
+2025-10-26 17:16:37,412 - ForexBot - INFO - ✅ تم تحميل الإحصائيات من performance_stats.json
+2025-10-26 17:16:37,412 - ForexBot - INFO - ✅ تم إنشاء Performance Tracker
+2025-10-26 17:16:37,464 - ForexBot - INFO - ✅ تم تسجيل المعالجات
+2025-10-26 17:16:37,464 - ForexBot - INFO - ✅ تم إنشاء Telegram Bot
+2025-10-26 17:16:37,464 - ForexBot - INFO - 🚀 بدء تشغيل Telegram Bot...
+2025-10-26 17:16:48,760 - ForexBot - INFO - 📩 رسالة: 📊 إشارة جديدة
+2025-10-26 17:16:49,341 - ForexBot - INFO - 🔄 جمع بيانات EUR/USD...
+2025-10-26 17:16:49,341 - ForexBot - INFO - 🔄 بدء جمع بيانات EUR/USD من جميع المصادر...
+2025-10-26 17:16:49,575 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Twelve Data: 100 سجل
+2025-10-26 17:16:49,649 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Exchangerate API: 1.16
+2025-10-26 17:16:49,763 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من FastForex: 1.16274
+2025-10-26 17:16:50,171 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Yahoo Finance: 1342 سجل
+2025-10-26 17:16:50,174 - ForexBot - INFO - ✅ تم دمج 4 مصادر بيانات لـ EUR/USD: 1353 سجل
+2025-10-26 17:16:50,174 - ForexBot - INFO - 🔄 حساب المؤشرات الفنية...
+2025-10-26 17:16:50,174 - ForexBot - INFO - 🔄 بدء حساب جميع المؤشرات الفنية...
+2025-10-26 17:16:50,176 - ForexBot - INFO - ✅ تم حساب RSI (period=14)
+2025-10-26 17:16:50,178 - ForexBot - INFO - ✅ تم حساب MACD (fast=12, slow=26, signal=9)
+2025-10-26 17:16:50,179 - ForexBot - INFO - ✅ تم حساب EMA للفترات: [9, 21, 50]
+2025-10-26 17:16:50,181 - ForexBot - INFO - ✅ تم حساب Bollinger Bands (period=20, std=2)
+2025-10-26 17:16:50,192 - ForexBot - INFO - ✅ تم حساب ATR (period=14)
+2025-10-26 17:16:50,197 - ForexBot - INFO - ✅ تم حساب ميزات السعر الإضافية
+2025-10-26 17:16:50,212 - ForexBot - WARNING - ⚠️ بيانات الحجم غير متوفرة
+2025-10-26 17:16:50,215 - ForexBot - INFO - 🗑️ تم حذف 134 صف يحتوي على قيم مفقودة
+2025-10-26 17:16:50,215 - ForexBot - INFO - ✅ اكتملت جميع المؤشرات الفنية - البيانات النهائية: 1219 صف
+2025-10-26 17:16:50,218 - ForexBot - INFO - 📊 تم تحضير 22 ميزة للتعلم الآلي
+2025-10-26 17:16:50,219 - ForexBot - INFO -    الميزات: rsi, macd, macd_signal, macd_diff, ema_9...
+2025-10-26 17:16:50,219 - ForexBot - INFO - 🤖 بدء التنبؤ...
+2025-10-26 17:16:50,219 - ForexBot - INFO - 🤖 بدء Ensemble prediction لـ EUR/USD...
+2025-10-26 17:16:50,219 - ForexBot - INFO - 🔍 تنبؤ Gemini...
+2025-10-26 17:16:50,220 - ForexBot - INFO - 🤖 إرسال طلب تحليل إلى Gemini لـ EUR/USD...
+2025-10-26 17:16:51,370 - ForexBot - INFO - ✅ تحليل Gemini: neutral (ثقة: 70.00%)
+2025-10-26 17:16:51,370 - ForexBot - INFO -    → Gemini: neutral (70.00%)
+2025-10-26 17:16:51,370 - ForexBot - INFO - 🔍 تنبؤ XGBoost...
+2025-10-26 17:16:51,375 - ForexBot - INFO - 📊 XGBoost التفصيل: prediction=1, proba_down=0.258, proba_up=0.742
+2025-10-26 17:16:51,375 - ForexBot - INFO -    → XGBoost: up (74.21%)
+2025-10-26 17:16:51,375 - ForexBot - INFO - 🔍 تنبؤ LSTM (بيانات: 60 صف من أصل 1218)...
+2025-10-26 17:16:51,399 - ForexBot - INFO - 📊 LSTM التفصيل: prediction=0, proba_down=1.000, proba_up=0.000
+2025-10-26 17:16:51,399 - ForexBot - INFO -    → LSTM: down (99.99%)
+2025-10-26 17:16:51,399 - ForexBot - INFO - ✅ Ensemble نتيجة: neutral (ثقة: 28.00%, اتفاق: 1/3)
+2025-10-26 17:16:51,400 - ForexBot - INFO - 📊 تم تسجيل إشارة: EUR/USD neutral (28.0%)
+2025-10-26 17:17:56,003 - ForexBot - INFO - 🔒 تم إغلاق الاتصال بقاعدة البيانات
+2025-10-26 17:17:56,003 - ForexBot - INFO - 🔒 تم إغلاق الموارد
+2025-10-26 17:18:02,908 - ForexBot - INFO - ✅ تم الاتصال بـ Alpha Vantage
+2025-10-26 17:18:03,166 - ForexBot - INFO - ✅ تم الاتصال بـ Twelve Data
+2025-10-26 17:18:03,179 - ForexBot - INFO - ✅ تم إنشاء جداول قاعدة البيانات
+2025-10-26 17:18:03,179 - ForexBot - INFO - ✅ تم تكوين Gemini AI (gemini-2.0-flash)
+2025-10-26 17:18:03,180 - ForexBot - INFO - ℹ️ لم يتم العثور على نموذج XGBoost أو Scaler محفوظ - سيتم التدريب عند الحاجة
+2025-10-26 17:18:03,180 - ForexBot - INFO - 🔧 جهاز LSTM: cpu
+2025-10-26 17:18:03,180 - ForexBot - INFO - ℹ️ لم يتم العثور على نموذج محفوظ - سيتم التدريب عند الحاجة
+2025-10-26 17:18:03,180 - ForexBot - INFO - ✅ تم إنشاء Ensemble Predictor
+2025-10-26 17:18:03,180 - ForexBot - INFO - ✅ تم تحميل الإحصائيات من performance_stats.json
+2025-10-26 17:18:03,181 - ForexBot - INFO - ✅ تم إنشاء Performance Tracker
+2025-10-26 17:18:03,238 - ForexBot - INFO - ✅ تم تسجيل المعالجات
+2025-10-26 17:18:03,238 - ForexBot - INFO - ✅ تم إنشاء Telegram Bot
+2025-10-26 17:18:03,238 - ForexBot - INFO - 🚀 بدء تشغيل Telegram Bot...
+2025-10-26 17:18:06,673 - ForexBot - INFO - 📩 رسالة: 📊 إشارة جديدة
+2025-10-26 17:18:06,992 - ForexBot - INFO - 🔄 جمع بيانات EUR/USD...
+2025-10-26 17:18:06,992 - ForexBot - INFO - 🔄 بدء جمع بيانات EUR/USD من جميع المصادر...
+2025-10-26 17:18:07,212 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Twelve Data: 100 سجل
+2025-10-26 17:18:07,294 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Exchangerate API: 1.16
+2025-10-26 17:18:07,426 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من FastForex: 1.16274
+2025-10-26 17:18:07,771 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Yahoo Finance: 1342 سجل
+2025-10-26 17:18:07,775 - ForexBot - INFO - ✅ تم دمج 4 مصادر بيانات لـ EUR/USD: 1353 سجل
+2025-10-26 17:18:07,775 - ForexBot - INFO - 🔄 حساب المؤشرات الفنية...
+2025-10-26 17:18:07,776 - ForexBot - INFO - 🔄 بدء حساب جميع المؤشرات الفنية...
+2025-10-26 17:18:07,778 - ForexBot - INFO - ✅ تم حساب RSI (period=14)
+2025-10-26 17:18:07,780 - ForexBot - INFO - ✅ تم حساب MACD (fast=12, slow=26, signal=9)
+2025-10-26 17:18:07,781 - ForexBot - INFO - ✅ تم حساب EMA للفترات: [9, 21, 50]
+2025-10-26 17:18:07,784 - ForexBot - INFO - ✅ تم حساب Bollinger Bands (period=20, std=2)
+2025-10-26 17:18:07,791 - ForexBot - INFO - ✅ تم حساب ATR (period=14)
+2025-10-26 17:18:07,796 - ForexBot - INFO - ✅ تم حساب ميزات السعر الإضافية
+2025-10-26 17:18:07,796 - ForexBot - WARNING - ⚠️ بيانات الحجم غير متوفرة
+2025-10-26 17:18:07,798 - ForexBot - INFO - 🗑️ تم حذف 134 صف يحتوي على قيم مفقودة
+2025-10-26 17:18:07,798 - ForexBot - INFO - ✅ اكتملت جميع المؤشرات الفنية - البيانات النهائية: 1219 صف
+2025-10-26 17:18:07,801 - ForexBot - INFO - 📊 تم تحضير 22 ميزة للتعلم الآلي
+2025-10-26 17:18:07,801 - ForexBot - INFO -    الميزات: rsi, macd, macd_signal, macd_diff, ema_9...
+2025-10-26 17:18:07,801 - ForexBot - INFO - 🔧 النماذج غير مدربة - بدء التدريب...
+2025-10-26 17:18:07,981 - ForexBot - INFO - 🎓 تدريب XGBoost...
+2025-10-26 17:18:08,172 - ForexBot - INFO - 🎓 بدء تدريب XGBoost بـ 1218 عينة...
+2025-10-26 17:18:08,399 - ForexBot - INFO - 💾 تم حفظ نموذج XGBoost و Scaler في xgboost_forex_model.pkl
+2025-10-26 17:18:08,399 - ForexBot - INFO - ✅ تم تدريب XGBoost بنجاح - الدقة: 74.18%
+2025-10-26 17:18:08,421 - ForexBot - INFO - ✅ تم تدريب XGBoost بنجاح
+2025-10-26 17:18:08,422 - ForexBot - INFO - 🎓 تدريب LSTM...
+2025-10-26 17:18:08,613 - ForexBot - INFO - 🎯 بدء تدريب LSTM...
+2025-10-26 17:18:30,812 - ForexBot - INFO - Epoch [5/20] - Loss: 0.5854, Accuracy: 73.49%
+2025-10-26 17:18:55,730 - ForexBot - INFO - Epoch [10/20] - Loss: 0.5854, Accuracy: 73.49%
+2025-10-26 17:19:18,422 - ForexBot - INFO - Epoch [15/20] - Loss: 0.5854, Accuracy: 73.49%
+2025-10-26 17:19:42,631 - ForexBot - INFO - Epoch [20/20] - Loss: 0.5854, Accuracy: 73.49%
+2025-10-26 17:19:42,632 - ForexBot - INFO - ✅ تم تدريب LSTM بنجاح - الدقة النهائية: 73.49%
+2025-10-26 17:19:42,713 - ForexBot - INFO - 💾 تم حفظ نموذج LSTM في lstm_forex_model.pth
+2025-10-26 17:19:42,714 - ForexBot - INFO - ✅ تم تدريب LSTM بنجاح
+2025-10-26 17:19:43,272 - ForexBot - INFO - 🤖 بدء التنبؤ...
+2025-10-26 17:19:43,275 - ForexBot - INFO - 🤖 بدء Ensemble prediction لـ EUR/USD...
+2025-10-26 17:19:43,277 - ForexBot - INFO - 🔍 تنبؤ Gemini...
+2025-10-26 17:19:43,280 - ForexBot - INFO - 🤖 إرسال طلب تحليل إلى Gemini لـ EUR/USD...
+2025-10-26 17:19:44,388 - ForexBot - INFO - ✅ تحليل Gemini: neutral (ثقة: 70.00%)
+2025-10-26 17:19:44,389 - ForexBot - INFO -    → Gemini: neutral (70.00%)
+2025-10-26 17:19:44,389 - ForexBot - INFO - 🔍 تنبؤ XGBoost...
+2025-10-26 17:19:44,391 - ForexBot - INFO - 📊 XGBoost التفصيل: prediction=1, proba_down=0.258, proba_up=0.742
+2025-10-26 17:19:44,392 - ForexBot - INFO -    → XGBoost: up (74.21%)
+2025-10-26 17:19:44,392 - ForexBot - INFO - 🔍 تنبؤ LSTM (بيانات: 60 صف من أصل 1218)...
+2025-10-26 17:19:44,513 - ForexBot - INFO - 📊 LSTM التفصيل: prediction=0, proba_down=1.000, proba_up=0.000
+2025-10-26 17:19:44,515 - ForexBot - WARNING - ⚠️ LSTM يعطي ثقة 100%! قد يكون النموذج overfitted - يُنصح بإعادة التدريب
+2025-10-26 17:19:44,527 - ForexBot - INFO -    → LSTM: down (99.99%)
+2025-10-26 17:19:44,527 - ForexBot - INFO - ✅ Ensemble نتيجة: neutral (ثقة: 28.00%, اتفاق: 1/3)
+2025-10-26 17:19:44,528 - ForexBot - INFO - 📊 تم تسجيل إشارة: EUR/USD neutral (28.0%)
+2025-10-26 17:22:07,793 - ForexBot - INFO - 🔒 تم إغلاق الاتصال بقاعدة البيانات
+2025-10-26 17:22:07,793 - ForexBot - INFO - 🔒 تم إغلاق الموارد
+2025-10-26 17:22:14,869 - ForexBot - INFO - ✅ تم الاتصال بـ Alpha Vantage
+2025-10-26 17:22:15,166 - ForexBot - INFO - ✅ تم الاتصال بـ Twelve Data
+2025-10-26 17:22:15,184 - ForexBot - INFO - ✅ تم إنشاء جداول قاعدة البيانات
+2025-10-26 17:22:15,184 - ForexBot - INFO - ✅ تم تكوين Gemini AI (gemini-2.0-flash)
+2025-10-26 17:22:15,187 - ForexBot - INFO - ✅ تم تحميل نموذج XGBoost و Scaler من xgboost_forex_model.pkl
+2025-10-26 17:22:15,187 - ForexBot - INFO - 🔧 جهاز LSTM: cpu
+2025-10-26 17:22:15,187 - ForexBot - INFO - ℹ️ لم يتم العثور على نموذج محفوظ - سيتم التدريب عند الحاجة
+2025-10-26 17:22:15,187 - ForexBot - INFO - ✅ تم إنشاء Ensemble Predictor
+2025-10-26 17:22:15,188 - ForexBot - INFO - ✅ تم تحميل الإحصائيات من performance_stats.json
+2025-10-26 17:22:15,188 - ForexBot - INFO - ✅ تم إنشاء Performance Tracker
+2025-10-26 17:22:15,237 - ForexBot - INFO - ✅ تم تسجيل المعالجات
+2025-10-26 17:22:15,237 - ForexBot - INFO - ✅ تم إنشاء Telegram Bot
+2025-10-26 17:22:15,237 - ForexBot - INFO - 🚀 بدء تشغيل Telegram Bot...
+2025-10-26 17:22:24,429 - ForexBot - INFO - 📩 رسالة: 📊 إشارة جديدة
+2025-10-26 17:22:24,970 - ForexBot - INFO - 🔄 جمع بيانات EUR/USD...
+2025-10-26 17:22:24,971 - ForexBot - INFO - 🔄 بدء جمع بيانات EUR/USD من جميع المصادر...
+2025-10-26 17:22:25,226 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Twelve Data: 100 سجل
+2025-10-26 17:22:25,301 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Exchangerate API: 1.16
+2025-10-26 17:22:25,568 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من FastForex: 1.16274
+2025-10-26 17:22:25,743 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Yahoo Finance: 1342 سجل
+2025-10-26 17:22:25,747 - ForexBot - INFO - ✅ تم دمج 4 مصادر بيانات لـ EUR/USD: 1353 سجل
+2025-10-26 17:22:25,748 - ForexBot - INFO - 🔄 حساب المؤشرات الفنية...
+2025-10-26 17:22:25,750 - ForexBot - INFO - 🔄 بدء حساب جميع المؤشرات الفنية...
+2025-10-26 17:22:25,754 - ForexBot - INFO - ✅ تم حساب RSI (period=14)
+2025-10-26 17:22:25,756 - ForexBot - INFO - ✅ تم حساب MACD (fast=12, slow=26, signal=9)
+2025-10-26 17:22:25,759 - ForexBot - INFO - ✅ تم حساب EMA للفترات: [9, 21, 50]
+2025-10-26 17:22:25,764 - ForexBot - INFO - ✅ تم حساب Bollinger Bands (period=20, std=2)
+2025-10-26 17:22:25,778 - ForexBot - INFO - ✅ تم حساب ATR (period=14)
+2025-10-26 17:22:25,784 - ForexBot - INFO - ✅ تم حساب ميزات السعر الإضافية
+2025-10-26 17:22:25,784 - ForexBot - WARNING - ⚠️ بيانات الحجم غير متوفرة
+2025-10-26 17:22:25,787 - ForexBot - INFO - 🗑️ تم حذف 134 صف يحتوي على قيم مفقودة
+2025-10-26 17:22:25,787 - ForexBot - INFO - ✅ اكتملت جميع المؤشرات الفنية - البيانات النهائية: 1219 صف
+2025-10-26 17:22:25,790 - ForexBot - INFO - 📊 تم تحضير 22 ميزة للتعلم الآلي
+2025-10-26 17:22:25,790 - ForexBot - INFO -    الميزات: rsi, macd, macd_signal, macd_diff, ema_9...
+2025-10-26 17:22:25,790 - ForexBot - INFO - 🔧 النماذج غير مدربة - بدء التدريب...
+2025-10-26 17:22:26,032 - ForexBot - INFO - 🎓 تدريب LSTM...
+2025-10-26 17:22:26,220 - ForexBot - INFO - 🎯 بدء تدريب LSTM...
+2025-10-26 17:22:50,525 - ForexBot - INFO - Epoch [5/20] - Loss: 0.6016, Accuracy: 73.49%
+2025-10-26 17:23:17,417 - ForexBot - INFO - Epoch [10/20] - Loss: 0.5929, Accuracy: 73.49%
+2025-10-26 17:23:47,819 - ForexBot - INFO - Epoch [15/20] - Loss: 0.5915, Accuracy: 73.49%
+2025-10-26 17:24:15,731 - ForexBot - INFO - Epoch [20/20] - Loss: 0.5925, Accuracy: 73.49%
+2025-10-26 17:24:15,731 - ForexBot - INFO - ✅ تم تدريب LSTM بنجاح - الدقة النهائية: 73.49%
+2025-10-26 17:24:15,736 - ForexBot - INFO - 💾 تم حفظ نموذج LSTM في lstm_forex_model.pth
+2025-10-26 17:24:15,738 - ForexBot - INFO - ✅ تم تدريب LSTM بنجاح
+2025-10-26 17:24:16,300 - ForexBot - INFO - 🤖 بدء التنبؤ...
+2025-10-26 17:24:16,302 - ForexBot - INFO - 🤖 بدء Ensemble prediction لـ EUR/USD...
+2025-10-26 17:24:16,303 - ForexBot - INFO - 🔍 تنبؤ Gemini...
+2025-10-26 17:24:16,303 - ForexBot - INFO - 🤖 إرسال طلب تحليل إلى Gemini لـ EUR/USD...
+2025-10-26 17:24:17,545 - ForexBot - INFO - ✅ تحليل Gemini: neutral (ثقة: 70.00%)
+2025-10-26 17:24:17,546 - ForexBot - INFO -    → Gemini: neutral (70.00%)
+2025-10-26 17:24:17,546 - ForexBot - INFO - 🔍 تنبؤ XGBoost...
+2025-10-26 17:24:17,549 - ForexBot - INFO - 📊 XGBoost التفصيل: prediction=1, proba_down=0.258, proba_up=0.742
+2025-10-26 17:24:17,549 - ForexBot - INFO -    → XGBoost: up (74.21%)
+2025-10-26 17:24:17,549 - ForexBot - INFO - 🔍 تنبؤ LSTM (بيانات: 60 صف من أصل 1218)...
+2025-10-26 17:24:17,554 - ForexBot - INFO - 📊 LSTM التفصيل: prediction=0, proba_down=0.500, proba_up=-0.145
+2025-10-26 17:24:17,554 - ForexBot - INFO -    → LSTM: down (50.04%)
+2025-10-26 17:24:17,554 - ForexBot - INFO - ✅ Ensemble نتيجة: neutral (ثقة: 28.00%, اتفاق: 1/3)
+2025-10-26 17:24:17,555 - ForexBot - INFO - 📊 تم تسجيل إشارة: EUR/USD neutral (28.0%)
+2025-10-26 17:30:09,368 - ForexBot - INFO - ✅ تم الاتصال بـ Alpha Vantage
+2025-10-26 17:30:09,650 - ForexBot - INFO - ✅ تم الاتصال بـ Twelve Data
+2025-10-26 17:30:09,662 - ForexBot - INFO - ✅ تم إنشاء جداول قاعدة البيانات
+2025-10-26 17:30:09,662 - ForexBot - INFO - ✅ تم تكوين Gemini AI (gemini-2.0-flash)
+2025-10-26 17:30:09,662 - ForexBot - INFO - ℹ️ لم يتم العثور على نموذج XGBoost أو Scaler محفوظ - سيتم التدريب عند الحاجة
+2025-10-26 17:30:09,663 - ForexBot - INFO - 🔧 جهاز LSTM: cpu
+2025-10-26 17:30:09,663 - ForexBot - INFO - ℹ️ لم يتم العثور على نموذج محفوظ - سيتم التدريب عند الحاجة
+2025-10-26 17:30:09,663 - ForexBot - INFO - ✅ تم إنشاء Ensemble Predictor
+2025-10-26 17:30:09,663 - ForexBot - INFO - ✅ تم تحميل الإحصائيات من performance_stats.json
+2025-10-26 17:30:09,663 - ForexBot - INFO - ✅ تم إنشاء Performance Tracker
+2025-10-26 17:30:09,837 - ForexBot - INFO - ✅ تم تسجيل المعالجات
+2025-10-26 17:30:09,837 - ForexBot - INFO - ✅ تم إنشاء Telegram Bot
+2025-10-26 17:30:09,837 - ForexBot - INFO - 🚀 بدء تشغيل Telegram Bot...
+2025-10-26 17:30:17,579 - ForexBot - INFO - 📩 رسالة: 📊 إشارة جديدة
+2025-10-26 17:30:18,058 - ForexBot - INFO - 🔄 جمع بيانات EUR/USD...
+2025-10-26 17:30:18,059 - ForexBot - INFO - 🔄 بدء جمع بيانات EUR/USD من جميع المصادر...
+2025-10-26 17:30:18,297 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Twelve Data: 100 سجل
+2025-10-26 17:30:18,374 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Exchangerate API: 1.16
+2025-10-26 17:30:18,561 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من FastForex: 1.16274
+2025-10-26 17:30:18,744 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Yahoo Finance: 1342 سجل
+2025-10-26 17:30:18,746 - ForexBot - INFO - ✅ تم دمج 4 مصادر بيانات لـ EUR/USD: 1353 سجل
+2025-10-26 17:30:18,747 - ForexBot - INFO - 🔄 حساب المؤشرات الفنية...
+2025-10-26 17:30:18,747 - ForexBot - INFO - 🔄 بدء حساب جميع المؤشرات الفنية...
+2025-10-26 17:30:18,749 - ForexBot - INFO - ✅ تم حساب RSI (period=14)
+2025-10-26 17:30:18,750 - ForexBot - INFO - ✅ تم حساب MACD (fast=12, slow=26, signal=9)
+2025-10-26 17:30:18,751 - ForexBot - INFO - ✅ تم حساب EMA للفترات: [9, 21, 50]
+2025-10-26 17:30:18,754 - ForexBot - INFO - ✅ تم حساب Bollinger Bands (period=20, std=2)
+2025-10-26 17:30:18,762 - ForexBot - INFO - ✅ تم حساب ATR (period=14)
+2025-10-26 17:30:18,767 - ForexBot - INFO - ✅ تم حساب ميزات السعر الإضافية
+2025-10-26 17:30:18,767 - ForexBot - WARNING - ⚠️ بيانات الحجم غير متوفرة
+2025-10-26 17:30:18,769 - ForexBot - INFO - 🗑️ تم حذف 134 صف يحتوي على قيم مفقودة
+2025-10-26 17:30:18,769 - ForexBot - INFO - ✅ اكتملت جميع المؤشرات الفنية - البيانات النهائية: 1219 صف
+2025-10-26 17:30:18,772 - ForexBot - INFO - 📊 تم تحضير 22 ميزة للتعلم الآلي
+2025-10-26 17:30:18,772 - ForexBot - INFO -    الميزات: rsi, macd, macd_signal, macd_diff, ema_9...
+2025-10-26 17:30:18,772 - ForexBot - INFO - 🔧 النماذج غير مدربة - بدء التدريب...
+2025-10-26 17:30:18,974 - ForexBot - INFO - 🎓 تدريب XGBoost...
+2025-10-26 17:30:19,189 - ForexBot - INFO - 🎓 بدء تدريب XGBoost بـ 1218 عينة...
+2025-10-26 17:30:19,412 - ForexBot - INFO - 💾 تم حفظ نموذج XGBoost و Scaler في xgboost_forex_model.pkl
+2025-10-26 17:30:19,412 - ForexBot - INFO - ✅ تم تدريب XGBoost بنجاح - الدقة: 74.18%
+2025-10-26 17:30:19,426 - ForexBot - INFO - ✅ تم تدريب XGBoost بنجاح
+2025-10-26 17:30:19,427 - ForexBot - INFO - 🎓 تدريب LSTM...
+2025-10-26 17:30:19,621 - ForexBot - INFO - 🎯 بدء تدريب LSTM...
+2025-10-26 17:30:19,625 - ForexBot - INFO - 📊 تقسيم البيانات: Train=914, Val=184
+2025-10-26 17:30:46,027 - ForexBot - INFO - Epoch [5/50] - Train Loss: 0.5639, Train Acc: 76.70%, Val Loss: 0.5095, Val Acc: 81.52%
+2025-10-26 17:31:08,220 - ForexBot - INFO - Epoch [10/50] - Train Loss: 0.5571, Train Acc: 76.70%, Val Loss: 0.5354, Val Acc: 81.52%
+2025-10-26 17:31:22,215 - ForexBot - INFO - ⏹️ Early stopping at epoch 13
+2025-10-26 17:31:22,216 - ForexBot - INFO - ✅ تم تدريب LSTM بنجاح - Train Acc: 76.70%, Val Acc: 81.52%
+2025-10-26 17:31:22,223 - ForexBot - INFO - 💾 تم حفظ نموذج LSTM في lstm_forex_model.pth
+2025-10-26 17:31:22,224 - ForexBot - INFO - ✅ تم تدريب LSTM بنجاح
+2025-10-26 17:31:22,709 - ForexBot - INFO - 🤖 بدء التنبؤ...
+2025-10-26 17:31:22,709 - ForexBot - INFO - 🤖 بدء Ensemble prediction لـ EUR/USD...
+2025-10-26 17:31:22,709 - ForexBot - INFO - 🔍 تنبؤ Gemini...
+2025-10-26 17:31:22,709 - ForexBot - INFO - 🤖 إرسال طلب تحليل إلى Gemini لـ EUR/USD...
+2025-10-26 17:31:23,526 - ForexBot - INFO - ✅ تحليل Gemini: neutral (ثقة: 70.00%)
+2025-10-26 17:31:23,527 - ForexBot - INFO -    → Gemini: neutral (70.00%)
+2025-10-26 17:31:23,528 - ForexBot - INFO - 🔍 تنبؤ XGBoost...
+2025-10-26 17:31:23,530 - ForexBot - INFO - 📊 XGBoost التفصيل: prediction=1, proba_down=0.258, proba_up=0.742
+2025-10-26 17:31:23,530 - ForexBot - INFO -    → XGBoost: up (74.21%)
+2025-10-26 17:31:23,530 - ForexBot - INFO - 🔍 تنبؤ LSTM (بيانات: 60 صف من أصل 1218)...
+2025-10-26 17:31:23,546 - ForexBot - INFO - 📊 LSTM التفصيل: prediction=0, proba_down=0.639, proba_up=0.361
+2025-10-26 17:31:23,546 - ForexBot - INFO -    → LSTM: down (63.86%)
+2025-10-26 17:31:23,547 - ForexBot - INFO - ✅ Ensemble نتيجة: neutral (ثقة: 28.00%, اتفاق: 1/3)
+2025-10-26 17:31:23,549 - ForexBot - INFO - 📊 تم تسجيل إشارة: EUR/USD neutral (28.0%)
+2025-10-26 17:33:18,803 - ForexBot - INFO - 📩 رسالة: 💱 الأزواج المتاحة
+2025-10-26 17:33:26,701 - ForexBot - INFO - 📩 رسالة: GBP/USD
+2025-10-26 17:33:29,161 - ForexBot - INFO - 📩 رسالة: 📊 إشارة جديدة
+2025-10-26 17:33:29,361 - ForexBot - INFO - 🔄 جمع بيانات GBP/USD...
+2025-10-26 17:33:29,361 - ForexBot - INFO - 🔄 بدء جمع بيانات GBP/USD من جميع المصادر...
+2025-10-26 17:33:29,600 - ForexBot - INFO - ✅ تم جمع بيانات GBP/USD من Twelve Data: 100 سجل
+2025-10-26 17:33:29,686 - ForexBot - INFO - ✅ تم جمع بيانات GBP/USD من Exchangerate API: 1.33
+2025-10-26 17:33:29,812 - ForexBot - INFO - ✅ تم جمع بيانات GBP/USD من FastForex: 1.33107
+2025-10-26 17:33:30,033 - ForexBot - INFO - ✅ تم جمع بيانات GBP/USD من Yahoo Finance: 1342 سجل
+2025-10-26 17:33:30,036 - ForexBot - INFO - ✅ تم دمج 4 مصادر بيانات لـ GBP/USD: 1353 سجل
+2025-10-26 17:33:30,037 - ForexBot - INFO - 🔄 حساب المؤشرات الفنية...
+2025-10-26 17:33:30,037 - ForexBot - INFO - 🔄 بدء حساب جميع المؤشرات الفنية...
+2025-10-26 17:33:30,043 - ForexBot - INFO - ✅ تم حساب RSI (period=14)
+2025-10-26 17:33:30,045 - ForexBot - INFO - ✅ تم حساب MACD (fast=12, slow=26, signal=9)
+2025-10-26 17:33:30,046 - ForexBot - INFO - ✅ تم حساب EMA للفترات: [9, 21, 50]
+2025-10-26 17:33:30,049 - ForexBot - INFO - ✅ تم حساب Bollinger Bands (period=20, std=2)
+2025-10-26 17:33:30,059 - ForexBot - INFO - ✅ تم حساب ATR (period=14)
+2025-10-26 17:33:30,066 - ForexBot - INFO - ✅ تم حساب ميزات السعر الإضافية
+2025-10-26 17:33:30,067 - ForexBot - WARNING - ⚠️ بيانات الحجم غير متوفرة
+2025-10-26 17:33:30,069 - ForexBot - INFO - 🗑️ تم حذف 110 صف يحتوي على قيم مفقودة
+2025-10-26 17:33:30,070 - ForexBot - INFO - ✅ اكتملت جميع المؤشرات الفنية - البيانات النهائية: 1243 صف
+2025-10-26 17:33:30,073 - ForexBot - INFO - 📊 تم تحضير 22 ميزة للتعلم الآلي
+2025-10-26 17:33:30,073 - ForexBot - INFO -    الميزات: rsi, macd, macd_signal, macd_diff, ema_9...
+2025-10-26 17:33:30,073 - ForexBot - INFO - 🤖 بدء التنبؤ...
+2025-10-26 17:33:30,074 - ForexBot - INFO - 🤖 بدء Ensemble prediction لـ GBP/USD...
+2025-10-26 17:33:30,074 - ForexBot - INFO - 🔍 تنبؤ Gemini...
+2025-10-26 17:33:30,074 - ForexBot - INFO - 🤖 إرسال طلب تحليل إلى Gemini لـ GBP/USD...
+2025-10-26 17:33:31,030 - ForexBot - INFO - ✅ تحليل Gemini: up (ثقة: 80.00%)
+2025-10-26 17:33:31,031 - ForexBot - INFO -    → Gemini: up (80.00%)
+2025-10-26 17:33:31,031 - ForexBot - INFO - 🔍 تنبؤ XGBoost...
+2025-10-26 17:33:31,034 - ForexBot - INFO - 📊 XGBoost التفصيل: prediction=1, proba_down=0.306, proba_up=0.694
+2025-10-26 17:33:31,035 - ForexBot - INFO -    → XGBoost: up (69.45%)
+2025-10-26 17:33:31,035 - ForexBot - INFO - 🔍 تنبؤ LSTM (بيانات: 60 صف من أصل 1242)...
+2025-10-26 17:33:31,062 - ForexBot - INFO - 📊 LSTM التفصيل: prediction=0, proba_down=0.635, proba_up=0.365
+2025-10-26 17:33:31,063 - ForexBot - INFO -    → LSTM: down (63.54%)
+2025-10-26 17:33:31,064 - ForexBot - INFO - ✅ Ensemble نتيجة: neutral (ثقة: 56.31%, اتفاق: 2/3)
+2025-10-26 17:33:31,071 - ForexBot - INFO - 📊 تم تسجيل إشارة: GBP/USD neutral (56.3%)
+2025-10-26 17:33:42,219 - ForexBot - INFO - 📩 رسالة: 📊 إشارة جديدة
+2025-10-26 17:33:42,707 - ForexBot - INFO - 🔄 جمع بيانات GBP/USD...
+2025-10-26 17:33:42,707 - ForexBot - INFO - 🔄 بدء جمع بيانات GBP/USD من جميع المصادر...
+2025-10-26 17:33:42,908 - ForexBot - INFO - ✅ تم جمع بيانات GBP/USD من Twelve Data: 100 سجل
+2025-10-26 17:33:42,982 - ForexBot - INFO - ✅ تم جمع بيانات GBP/USD من Exchangerate API: 1.33
+2025-10-26 17:33:43,063 - ForexBot - INFO - ✅ تم جمع بيانات GBP/USD من FastForex: 1.33107
+2025-10-26 17:33:43,959 - ForexBot - INFO - ✅ تم جمع بيانات GBP/USD من Yahoo Finance: 1342 سجل
+2025-10-26 17:33:43,964 - ForexBot - INFO - ✅ تم دمج 4 مصادر بيانات لـ GBP/USD: 1353 سجل
+2025-10-26 17:33:43,965 - ForexBot - INFO - 🔄 حساب المؤشرات الفنية...
+2025-10-26 17:33:43,965 - ForexBot - INFO - 🔄 بدء حساب جميع المؤشرات الفنية...
+2025-10-26 17:33:43,969 - ForexBot - INFO - ✅ تم حساب RSI (period=14)
+2025-10-26 17:33:43,971 - ForexBot - INFO - ✅ تم حساب MACD (fast=12, slow=26, signal=9)
+2025-10-26 17:33:43,973 - ForexBot - INFO - ✅ تم حساب EMA للفترات: [9, 21, 50]
+2025-10-26 17:33:43,977 - ForexBot - INFO - ✅ تم حساب Bollinger Bands (period=20, std=2)
+2025-10-26 17:33:43,988 - ForexBot - INFO - ✅ تم حساب ATR (period=14)
+2025-10-26 17:33:43,993 - ForexBot - INFO - ✅ تم حساب ميزات السعر الإضافية
+2025-10-26 17:33:43,993 - ForexBot - WARNING - ⚠️ بيانات الحجم غير متوفرة
+2025-10-26 17:33:43,995 - ForexBot - INFO - 🗑️ تم حذف 110 صف يحتوي على قيم مفقودة
+2025-10-26 17:33:43,995 - ForexBot - INFO - ✅ اكتملت جميع المؤشرات الفنية - البيانات النهائية: 1243 صف
+2025-10-26 17:33:44,012 - ForexBot - INFO - 📊 تم تحضير 22 ميزة للتعلم الآلي
+2025-10-26 17:33:44,013 - ForexBot - INFO -    الميزات: rsi, macd, macd_signal, macd_diff, ema_9...
+2025-10-26 17:33:44,013 - ForexBot - INFO - 🤖 بدء التنبؤ...
+2025-10-26 17:33:44,013 - ForexBot - INFO - 🤖 بدء Ensemble prediction لـ GBP/USD...
+2025-10-26 17:33:44,013 - ForexBot - INFO - 🔍 تنبؤ Gemini...
+2025-10-26 17:33:44,013 - ForexBot - INFO - 🤖 إرسال طلب تحليل إلى Gemini لـ GBP/USD...
+2025-10-26 17:33:44,853 - ForexBot - INFO - ✅ تحليل Gemini: up (ثقة: 80.00%)
+2025-10-26 17:33:44,853 - ForexBot - INFO -    → Gemini: up (80.00%)
+2025-10-26 17:33:44,854 - ForexBot - INFO - 🔍 تنبؤ XGBoost...
+2025-10-26 17:33:44,856 - ForexBot - INFO - 📊 XGBoost التفصيل: prediction=1, proba_down=0.306, proba_up=0.694
+2025-10-26 17:33:44,856 - ForexBot - INFO -    → XGBoost: up (69.45%)
+2025-10-26 17:33:44,856 - ForexBot - INFO - 🔍 تنبؤ LSTM (بيانات: 60 صف من أصل 1242)...
+2025-10-26 17:33:44,867 - ForexBot - INFO - 📊 LSTM التفصيل: prediction=0, proba_down=0.635, proba_up=0.365
+2025-10-26 17:33:44,867 - ForexBot - INFO -    → LSTM: down (63.54%)
+2025-10-26 17:33:44,868 - ForexBot - INFO - ✅ Ensemble نتيجة: neutral (ثقة: 56.31%, اتفاق: 2/3)
+2025-10-26 17:33:44,869 - ForexBot - INFO - 📊 تم تسجيل إشارة: GBP/USD neutral (56.3%)
+2025-10-26 17:33:54,574 - ForexBot - INFO - 📩 رسالة: 📊 إشارة جديدة
+2025-10-26 17:33:55,169 - ForexBot - INFO - 🔄 جمع بيانات GBP/USD...
+2025-10-26 17:33:55,170 - ForexBot - INFO - 🔄 بدء جمع بيانات GBP/USD من جميع المصادر...
+2025-10-26 17:33:55,398 - ForexBot - INFO - ✅ تم جمع بيانات GBP/USD من Twelve Data: 100 سجل
+2025-10-26 17:33:55,499 - ForexBot - INFO - ✅ تم جمع بيانات GBP/USD من Exchangerate API: 1.33
+2025-10-26 17:33:55,607 - ForexBot - INFO - ✅ تم جمع بيانات GBP/USD من FastForex: 1.33107
+2025-10-26 17:33:55,714 - ForexBot - INFO - ✅ تم جمع بيانات GBP/USD من Yahoo Finance: 1342 سجل
+2025-10-26 17:33:55,719 - ForexBot - INFO - ✅ تم دمج 4 مصادر بيانات لـ GBP/USD: 1353 سجل
+2025-10-26 17:33:55,721 - ForexBot - INFO - 🔄 حساب المؤشرات الفنية...
+2025-10-26 17:33:55,721 - ForexBot - INFO - 🔄 بدء حساب جميع المؤشرات الفنية...
+2025-10-26 17:33:55,725 - ForexBot - INFO - ✅ تم حساب RSI (period=14)
+2025-10-26 17:33:55,729 - ForexBot - INFO - ✅ تم حساب MACD (fast=12, slow=26, signal=9)
+2025-10-26 17:33:55,731 - ForexBot - INFO - ✅ تم حساب EMA للفترات: [9, 21, 50]
+2025-10-26 17:33:55,735 - ForexBot - INFO - ✅ تم حساب Bollinger Bands (period=20, std=2)
+2025-10-26 17:33:55,746 - ForexBot - INFO - ✅ تم حساب ATR (period=14)
+2025-10-26 17:33:55,752 - ForexBot - INFO - ✅ تم حساب ميزات السعر الإضافية
+2025-10-26 17:33:55,752 - ForexBot - WARNING - ⚠️ بيانات الحجم غير متوفرة
+2025-10-26 17:33:55,755 - ForexBot - INFO - 🗑️ تم حذف 110 صف يحتوي على قيم مفقودة
+2025-10-26 17:33:55,758 - ForexBot - INFO - ✅ اكتملت جميع المؤشرات الفنية - البيانات النهائية: 1243 صف
+2025-10-26 17:33:55,763 - ForexBot - INFO - 📊 تم تحضير 22 ميزة للتعلم الآلي
+2025-10-26 17:33:55,764 - ForexBot - INFO -    الميزات: rsi, macd, macd_signal, macd_diff, ema_9...
+2025-10-26 17:33:55,764 - ForexBot - INFO - 🤖 بدء التنبؤ...
+2025-10-26 17:33:55,764 - ForexBot - INFO - 🤖 بدء Ensemble prediction لـ GBP/USD...
+2025-10-26 17:33:55,770 - ForexBot - INFO - 🔍 تنبؤ Gemini...
+2025-10-26 17:33:55,772 - ForexBot - INFO - 🤖 إرسال طلب تحليل إلى Gemini لـ GBP/USD...
+2025-10-26 17:33:56,665 - ForexBot - INFO - ✅ تحليل Gemini: up (ثقة: 80.00%)
+2025-10-26 17:33:56,665 - ForexBot - INFO -    → Gemini: up (80.00%)
+2025-10-26 17:33:56,665 - ForexBot - INFO - 🔍 تنبؤ XGBoost...
+2025-10-26 17:33:56,667 - ForexBot - INFO - 📊 XGBoost التفصيل: prediction=1, proba_down=0.306, proba_up=0.694
+2025-10-26 17:33:56,667 - ForexBot - INFO -    → XGBoost: up (69.45%)
+2025-10-26 17:33:56,667 - ForexBot - INFO - 🔍 تنبؤ LSTM (بيانات: 60 صف من أصل 1242)...
+2025-10-26 17:33:56,669 - ForexBot - INFO - 📊 LSTM التفصيل: prediction=0, proba_down=0.635, proba_up=0.365
+2025-10-26 17:33:56,669 - ForexBot - INFO -    → LSTM: down (63.54%)
+2025-10-26 17:33:56,669 - ForexBot - INFO - ✅ Ensemble نتيجة: neutral (ثقة: 56.31%, اتفاق: 2/3)
+2025-10-26 17:33:56,669 - ForexBot - INFO - 📊 تم تسجيل إشارة: GBP/USD neutral (56.3%)
+2025-10-26 17:33:59,052 - ForexBot - INFO - 📩 رسالة: 💱 الأزواج المتاحة
+2025-10-26 17:34:06,760 - ForexBot - INFO - 📩 رسالة: USD/CAD
+2025-10-26 17:34:10,186 - ForexBot - INFO - 📩 رسالة: 📊 إشارة جديدة
+2025-10-26 17:34:10,358 - ForexBot - INFO - 🔄 جمع بيانات USD/CAD...
+2025-10-26 17:34:10,358 - ForexBot - INFO - 🔄 بدء جمع بيانات USD/CAD من جميع المصادر...
+2025-10-26 17:34:11,553 - ForexBot - INFO - ✅ تم جمع بيانات USD/CAD من Twelve Data: 100 سجل
+2025-10-26 17:34:11,627 - ForexBot - INFO - ✅ تم جمع بيانات USD/CAD من Exchangerate API: 1.4
+2025-10-26 17:34:11,723 - ForexBot - INFO - ✅ تم جمع بيانات USD/CAD من FastForex: 1.3996
+2025-10-26 17:34:11,910 - ForexBot - INFO - ✅ تم جمع بيانات USD/CAD من Yahoo Finance: 1322 سجل
+2025-10-26 17:34:11,913 - ForexBot - INFO - ✅ تم دمج 4 مصادر بيانات لـ USD/CAD: 1324 سجل
+2025-10-26 17:34:11,918 - ForexBot - INFO - 🔄 حساب المؤشرات الفنية...
+2025-10-26 17:34:11,919 - ForexBot - INFO - 🔄 بدء حساب جميع المؤشرات الفنية...
+2025-10-26 17:34:11,927 - ForexBot - INFO - ✅ تم حساب RSI (period=14)
+2025-10-26 17:34:11,931 - ForexBot - INFO - ✅ تم حساب MACD (fast=12, slow=26, signal=9)
+2025-10-26 17:34:11,937 - ForexBot - INFO - ✅ تم حساب EMA للفترات: [9, 21, 50]
+2025-10-26 17:34:11,942 - ForexBot - INFO - ✅ تم حساب Bollinger Bands (period=20, std=2)
+2025-10-26 17:34:11,951 - ForexBot - INFO - ✅ تم حساب ATR (period=14)
+2025-10-26 17:34:11,974 - ForexBot - INFO - ✅ تم حساب ميزات السعر الإضافية
+2025-10-26 17:34:11,974 - ForexBot - WARNING - ⚠️ بيانات الحجم غير متوفرة
+2025-10-26 17:34:11,994 - ForexBot - INFO - 🗑️ تم حذف 109 صف يحتوي على قيم مفقودة
+2025-10-26 17:34:11,995 - ForexBot - INFO - ✅ اكتملت جميع المؤشرات الفنية - البيانات النهائية: 1215 صف
+2025-10-26 17:34:12,001 - ForexBot - INFO - 📊 تم تحضير 22 ميزة للتعلم الآلي
+2025-10-26 17:34:12,002 - ForexBot - INFO -    الميزات: rsi, macd, macd_signal, macd_diff, ema_9...
+2025-10-26 17:34:12,003 - ForexBot - INFO - 🤖 بدء التنبؤ...
+2025-10-26 17:34:12,003 - ForexBot - INFO - 🤖 بدء Ensemble prediction لـ USD/CAD...
+2025-10-26 17:34:12,004 - ForexBot - INFO - 🔍 تنبؤ Gemini...
+2025-10-26 17:34:12,005 - ForexBot - INFO - 🤖 إرسال طلب تحليل إلى Gemini لـ USD/CAD...
+2025-10-26 17:34:12,809 - ForexBot - INFO - ✅ تحليل Gemini: neutral (ثقة: 70.00%)
+2025-10-26 17:34:12,810 - ForexBot - INFO -    → Gemini: neutral (70.00%)
+2025-10-26 17:34:12,810 - ForexBot - INFO - 🔍 تنبؤ XGBoost...
+2025-10-26 17:34:12,812 - ForexBot - INFO - 📊 XGBoost التفصيل: prediction=0, proba_down=0.966, proba_up=0.034
+2025-10-26 17:34:12,812 - ForexBot - INFO -    → XGBoost: down (96.60%)
+2025-10-26 17:34:12,812 - ForexBot - INFO - 🔍 تنبؤ LSTM (بيانات: 60 صف من أصل 1214)...
+2025-10-26 17:34:12,834 - ForexBot - INFO - 📊 LSTM التفصيل: prediction=0, proba_down=0.636, proba_up=0.364
+2025-10-26 17:34:12,836 - ForexBot - INFO -    → LSTM: down (63.58%)
+2025-10-26 17:34:12,836 - ForexBot - INFO - ✅ Ensemble نتيجة: neutral (ثقة: 49.70%, اتفاق: 2/3)
+2025-10-26 17:34:12,838 - ForexBot - INFO - 📊 تم تسجيل إشارة: USD/CAD neutral (49.7%)
+2025-10-26 17:34:19,020 - ForexBot - INFO - 📩 رسالة: 📊 إشارة جديدة
+2025-10-26 17:34:19,583 - ForexBot - INFO - 🔄 جمع بيانات USD/CAD...
+2025-10-26 17:34:19,583 - ForexBot - INFO - 🔄 بدء جمع بيانات USD/CAD من جميع المصادر...
+2025-10-26 17:34:19,804 - ForexBot - INFO - ✅ تم جمع بيانات USD/CAD من Twelve Data: 100 سجل
+2025-10-26 17:34:19,883 - ForexBot - INFO - ✅ تم جمع بيانات USD/CAD من Exchangerate API: 1.4
+2025-10-26 17:34:20,012 - ForexBot - INFO - ✅ تم جمع بيانات USD/CAD من FastForex: 1.3996
+2025-10-26 17:34:20,121 - ForexBot - INFO - ✅ تم جمع بيانات USD/CAD من Yahoo Finance: 1322 سجل
+2025-10-26 17:34:20,123 - ForexBot - INFO - ✅ تم دمج 4 مصادر بيانات لـ USD/CAD: 1324 سجل
+2025-10-26 17:34:20,123 - ForexBot - INFO - 🔄 حساب المؤشرات الفنية...
+2025-10-26 17:34:20,124 - ForexBot - INFO - 🔄 بدء حساب جميع المؤشرات الفنية...
+2025-10-26 17:34:20,125 - ForexBot - INFO - ✅ تم حساب RSI (period=14)
+2025-10-26 17:34:20,127 - ForexBot - INFO - ✅ تم حساب MACD (fast=12, slow=26, signal=9)
+2025-10-26 17:34:20,129 - ForexBot - INFO - ✅ تم حساب EMA للفترات: [9, 21, 50]
+2025-10-26 17:34:20,133 - ForexBot - INFO - ✅ تم حساب Bollinger Bands (period=20, std=2)
+2025-10-26 17:34:20,140 - ForexBot - INFO - ✅ تم حساب ATR (period=14)
+2025-10-26 17:34:20,145 - ForexBot - INFO - ✅ تم حساب ميزات السعر الإضافية
+2025-10-26 17:34:20,145 - ForexBot - WARNING - ⚠️ بيانات الحجم غير متوفرة
+2025-10-26 17:34:20,147 - ForexBot - INFO - 🗑️ تم حذف 109 صف يحتوي على قيم مفقودة
+2025-10-26 17:34:20,147 - ForexBot - INFO - ✅ اكتملت جميع المؤشرات الفنية - البيانات النهائية: 1215 صف
+2025-10-26 17:34:20,149 - ForexBot - INFO - 📊 تم تحضير 22 ميزة للتعلم الآلي
+2025-10-26 17:34:20,149 - ForexBot - INFO -    الميزات: rsi, macd, macd_signal, macd_diff, ema_9...
+2025-10-26 17:34:20,150 - ForexBot - INFO - 🤖 بدء التنبؤ...
+2025-10-26 17:34:20,150 - ForexBot - INFO - 🤖 بدء Ensemble prediction لـ USD/CAD...
+2025-10-26 17:34:20,150 - ForexBot - INFO - 🔍 تنبؤ Gemini...
+2025-10-26 17:34:20,150 - ForexBot - INFO - 🤖 إرسال طلب تحليل إلى Gemini لـ USD/CAD...
+2025-10-26 17:34:20,903 - ForexBot - INFO - ✅ تحليل Gemini: neutral (ثقة: 70.00%)
+2025-10-26 17:34:20,904 - ForexBot - INFO -    → Gemini: neutral (70.00%)
+2025-10-26 17:34:20,904 - ForexBot - INFO - 🔍 تنبؤ XGBoost...
+2025-10-26 17:34:20,906 - ForexBot - INFO - 📊 XGBoost التفصيل: prediction=0, proba_down=0.966, proba_up=0.034
+2025-10-26 17:34:20,906 - ForexBot - INFO -    → XGBoost: down (96.60%)
+2025-10-26 17:34:20,906 - ForexBot - INFO - 🔍 تنبؤ LSTM (بيانات: 60 صف من أصل 1214)...
+2025-10-26 17:34:20,913 - ForexBot - INFO - 📊 LSTM التفصيل: prediction=0, proba_down=0.636, proba_up=0.364
+2025-10-26 17:34:20,913 - ForexBot - INFO -    → LSTM: down (63.58%)
+2025-10-26 17:34:20,913 - ForexBot - INFO - ✅ Ensemble نتيجة: neutral (ثقة: 49.70%, اتفاق: 2/3)
+2025-10-26 17:34:20,914 - ForexBot - INFO - 📊 تم تسجيل إشارة: USD/CAD neutral (49.7%)
+2025-10-26 17:36:55,067 - ForexBot - INFO - 🔒 تم إغلاق الاتصال بقاعدة البيانات
+2025-10-26 17:36:55,069 - ForexBot - INFO - 🔒 تم إغلاق الموارد
+2025-10-26 17:37:04,389 - ForexBot - INFO - ✅ تم الاتصال بـ Alpha Vantage
+2025-10-26 17:37:04,663 - ForexBot - INFO - ✅ تم الاتصال بـ Twelve Data
+2025-10-26 17:37:04,724 - ForexBot - INFO - ✅ تم إنشاء جداول قاعدة البيانات
+2025-10-26 17:37:04,724 - ForexBot - INFO - ✅ تم تكوين Gemini AI (gemini-2.0-flash)
+2025-10-26 17:37:04,759 - ForexBot - INFO - ✅ تم تحميل نموذج XGBoost و Scaler من xgboost_forex_model.pkl
+2025-10-26 17:37:04,760 - ForexBot - INFO - ✅ تم إنشاء Ensemble Predictor
+2025-10-26 17:37:04,760 - ForexBot - INFO - ✅ تم تحميل الإحصائيات من performance_stats.json
+2025-10-26 17:37:04,760 - ForexBot - INFO - ✅ تم إنشاء Performance Tracker
+2025-10-26 17:37:04,874 - ForexBot - INFO - ✅ تم تسجيل المعالجات
+2025-10-26 17:37:04,875 - ForexBot - INFO - ✅ تم إنشاء Telegram Bot
+2025-10-26 17:37:04,877 - ForexBot - INFO - 🚀 بدء تشغيل Telegram Bot...
+2025-10-26 17:37:09,765 - ForexBot - INFO - 📩 رسالة: 📊 إشارة جديدة
+2025-10-26 17:37:10,027 - ForexBot - INFO - 🔄 جمع بيانات EUR/USD...
+2025-10-26 17:37:10,027 - ForexBot - INFO - 🔄 بدء جمع بيانات EUR/USD من جميع المصادر...
+2025-10-26 17:37:10,239 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Twelve Data: 100 سجل
+2025-10-26 17:37:10,310 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Exchangerate API: 1.16
+2025-10-26 17:37:10,398 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من FastForex: 1.16274
+2025-10-26 17:37:10,799 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Yahoo Finance: 1342 سجل
+2025-10-26 17:37:10,803 - ForexBot - INFO - ✅ تم دمج 4 مصادر بيانات لـ EUR/USD: 1353 سجل
+2025-10-26 17:37:10,803 - ForexBot - INFO - 🔄 حساب المؤشرات الفنية...
+2025-10-26 17:37:10,803 - ForexBot - INFO - 🔄 بدء حساب جميع المؤشرات الفنية...
+2025-10-26 17:37:10,805 - ForexBot - INFO - ✅ تم حساب RSI (period=14)
+2025-10-26 17:37:10,807 - ForexBot - INFO - ✅ تم حساب MACD (fast=12, slow=26, signal=9)
+2025-10-26 17:37:10,810 - ForexBot - INFO - ✅ تم حساب EMA للفترات: [9, 21, 50]
+2025-10-26 17:37:10,815 - ForexBot - INFO - ✅ تم حساب Bollinger Bands (period=20, std=2)
+2025-10-26 17:37:10,829 - ForexBot - INFO - ✅ تم حساب ATR (period=14)
+2025-10-26 17:37:10,836 - ForexBot - INFO - ✅ تم حساب ميزات السعر الإضافية
+2025-10-26 17:37:10,838 - ForexBot - WARNING - ⚠️ بيانات الحجم غير متوفرة
+2025-10-26 17:37:10,842 - ForexBot - INFO - 🗑️ تم حذف 134 صف يحتوي على قيم مفقودة
+2025-10-26 17:37:10,842 - ForexBot - INFO - ✅ اكتملت جميع المؤشرات الفنية - البيانات النهائية: 1219 صف
+2025-10-26 17:37:10,846 - ForexBot - INFO - 📊 تم تحضير 22 ميزة للتعلم الآلي
+2025-10-26 17:37:10,847 - ForexBot - INFO -    الميزات: rsi, macd, macd_signal, macd_diff, ema_9...
+2025-10-26 17:37:10,847 - ForexBot - ERROR - ❌ خطأ في توليد الإشارة: 'EnsemblePredictor' object has no attribute 'lstm'
+2025-10-26 17:38:36,272 - ForexBot - INFO - 🔒 تم إغلاق الاتصال بقاعدة البيانات
+2025-10-26 17:38:36,272 - ForexBot - INFO - 🔒 تم إغلاق الموارد
+2025-10-26 17:38:42,733 - ForexBot - INFO - ✅ تم الاتصال بـ Alpha Vantage
+2025-10-26 17:38:43,056 - ForexBot - INFO - ✅ تم الاتصال بـ Twelve Data
+2025-10-26 17:38:43,071 - ForexBot - INFO - ✅ تم إنشاء جداول قاعدة البيانات
+2025-10-26 17:38:43,071 - ForexBot - INFO - ✅ تم تكوين Gemini AI (gemini-2.0-flash)
+2025-10-26 17:38:43,079 - ForexBot - INFO - ✅ تم تحميل نموذج XGBoost و Scaler من xgboost_forex_model.pkl
+2025-10-26 17:38:43,080 - ForexBot - INFO - ✅ تم إنشاء Ensemble Predictor
+2025-10-26 17:38:43,086 - ForexBot - INFO - ✅ تم تحميل الإحصائيات من performance_stats.json
+2025-10-26 17:38:43,086 - ForexBot - INFO - ✅ تم إنشاء Performance Tracker
+2025-10-26 17:38:43,158 - ForexBot - INFO - ✅ تم تسجيل المعالجات
+2025-10-26 17:38:43,159 - ForexBot - INFO - ✅ تم إنشاء Telegram Bot
+2025-10-26 17:38:43,159 - ForexBot - INFO - 🚀 بدء تشغيل Telegram Bot...
+2025-10-26 17:38:48,858 - ForexBot - INFO - 📩 رسالة: 📊 إشارة جديدة
+2025-10-26 17:38:49,348 - ForexBot - INFO - 🔄 جمع بيانات EUR/USD...
+2025-10-26 17:38:49,349 - ForexBot - INFO - 🔄 بدء جمع بيانات EUR/USD من جميع المصادر...
+2025-10-26 17:38:49,660 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Twelve Data: 100 سجل
+2025-10-26 17:38:49,780 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Exchangerate API: 1.16
+2025-10-26 17:38:49,906 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من FastForex: 1.16274
+2025-10-26 17:38:50,156 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Yahoo Finance: 1342 سجل
+2025-10-26 17:38:50,163 - ForexBot - INFO - ✅ تم دمج 4 مصادر بيانات لـ EUR/USD: 1353 سجل
+2025-10-26 17:38:50,163 - ForexBot - INFO - 🔄 حساب المؤشرات الفنية...
+2025-10-26 17:38:50,163 - ForexBot - INFO - 🔄 بدء حساب جميع المؤشرات الفنية...
+2025-10-26 17:38:50,168 - ForexBot - INFO - ✅ تم حساب RSI (period=14)
+2025-10-26 17:38:50,171 - ForexBot - INFO - ✅ تم حساب MACD (fast=12, slow=26, signal=9)
+2025-10-26 17:38:50,172 - ForexBot - INFO - ✅ تم حساب EMA للفترات: [9, 21, 50]
+2025-10-26 17:38:50,178 - ForexBot - INFO - ✅ تم حساب Bollinger Bands (period=20, std=2)
+2025-10-26 17:38:50,197 - ForexBot - INFO - ✅ تم حساب ATR (period=14)
+2025-10-26 17:38:50,226 - ForexBot - INFO - ✅ تم حساب ميزات السعر الإضافية
+2025-10-26 17:38:50,227 - ForexBot - WARNING - ⚠️ بيانات الحجم غير متوفرة
+2025-10-26 17:38:50,229 - ForexBot - INFO - 🗑️ تم حذف 134 صف يحتوي على قيم مفقودة
+2025-10-26 17:38:50,230 - ForexBot - INFO - ✅ اكتملت جميع المؤشرات الفنية - البيانات النهائية: 1219 صف
+2025-10-26 17:38:50,244 - ForexBot - INFO - 📊 تم تحضير 22 ميزة للتعلم الآلي
+2025-10-26 17:38:50,247 - ForexBot - INFO -    الميزات: rsi, macd, macd_signal, macd_diff, ema_9...
+2025-10-26 17:38:50,248 - ForexBot - INFO - 🔧 إنشاء نموذج LSTM جديد لـ EUR/USD
+2025-10-26 17:38:50,250 - ForexBot - INFO - 🔧 جهاز LSTM (EUR_USD): cpu
+2025-10-26 17:38:50,252 - ForexBot - INFO - ℹ️ لم يتم العثور على نموذج محفوظ - سيتم التدريب عند الحاجة
+2025-10-26 17:38:50,253 - ForexBot - INFO - 🔧 النماذج غير مدربة - بدء التدريب...
+2025-10-26 17:38:50,438 - ForexBot - INFO - 🎓 تدريب LSTM لـ EUR/USD...
+2025-10-26 17:38:50,725 - ForexBot - INFO - 🎯 بدء تدريب LSTM لـ EUR_USD...
+2025-10-26 17:38:50,745 - ForexBot - INFO - 📊 تقسيم البيانات: Train=914, Val=184
+2025-10-26 17:39:26,526 - ForexBot - INFO - Epoch [5/50] - Train Loss: 0.5719, Train Acc: 76.70%, Val Loss: 0.5303, Val Acc: 81.52%
+2025-10-26 17:39:52,617 - ForexBot - INFO - Epoch [10/50] - Train Loss: 0.5592, Train Acc: 76.70%, Val Loss: 0.5311, Val Acc: 81.52%
+2025-10-26 17:40:19,125 - ForexBot - INFO - ⏹️ Early stopping at epoch 14
+2025-10-26 17:40:19,126 - ForexBot - INFO - ✅ تم تدريب LSTM بنجاح - Train Acc: 76.70%, Val Acc: 81.52%
+2025-10-26 17:40:19,131 - ForexBot - INFO - 💾 تم حفظ نموذج LSTM (EUR_USD) في lstm_forex_model_EUR_USD.pth
+2025-10-26 17:40:19,132 - ForexBot - INFO - ✅ تم تدريب LSTM لـ EUR/USD بنجاح
+2025-10-26 17:40:19,759 - ForexBot - INFO - 🤖 بدء التنبؤ...
+2025-10-26 17:40:19,759 - ForexBot - INFO - 🤖 بدء Ensemble prediction لـ EUR/USD...
+2025-10-26 17:40:19,759 - ForexBot - INFO - 🔍 تنبؤ Gemini...
+2025-10-26 17:40:19,759 - ForexBot - INFO - 🤖 إرسال طلب تحليل إلى Gemini لـ EUR/USD...
+2025-10-26 17:40:20,916 - ForexBot - INFO - ✅ تحليل Gemini: neutral (ثقة: 70.00%)
+2025-10-26 17:40:20,919 - ForexBot - INFO -    → Gemini: neutral (70.00%)
+2025-10-26 17:40:20,921 - ForexBot - INFO - 🔍 تنبؤ XGBoost...
+2025-10-26 17:40:20,932 - ForexBot - INFO - 📊 XGBoost التفصيل: prediction=1, proba_down=0.258, proba_up=0.742
+2025-10-26 17:40:20,932 - ForexBot - INFO -    → XGBoost: up (74.21%)
+2025-10-26 17:40:20,932 - ForexBot - INFO - 🔍 تنبؤ LSTM (EUR/USD) (بيانات: 60 صف من أصل 1218)...
+2025-10-26 17:40:20,938 - ForexBot - INFO - 📊 LSTM التفصيل: prediction=0, proba_down=0.643, proba_up=0.357
+2025-10-26 17:40:20,938 - ForexBot - INFO -    → LSTM (EUR/USD): down (64.27%)
+2025-10-26 17:40:20,939 - ForexBot - INFO - ✅ Ensemble نتيجة: neutral (ثقة: 28.00%, اتفاق: 1/3)
+2025-10-26 17:40:20,939 - ForexBot - INFO - 📊 تم تسجيل إشارة: EUR/USD neutral (28.0%)
+2025-10-26 17:41:09,177 - ForexBot - INFO - 📩 رسالة: 📊 إشارة جديدة
+2025-10-26 17:41:09,686 - ForexBot - INFO - 🔄 جمع بيانات EUR/USD...
+2025-10-26 17:41:09,690 - ForexBot - INFO - 🔄 بدء جمع بيانات EUR/USD من جميع المصادر...
+2025-10-26 17:41:09,955 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Twelve Data: 100 سجل
+2025-10-26 17:41:10,058 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Exchangerate API: 1.16
+2025-10-26 17:41:10,174 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من FastForex: 1.16274
+2025-10-26 17:41:10,914 - ForexBot - INFO - ✅ تم جمع بيانات EUR/USD من Yahoo Finance: 1342 سجل
+2025-10-26 17:41:10,921 - ForexBot - INFO - ✅ تم دمج 4 مصادر بيانات لـ EUR/USD: 1353 سجل
+2025-10-26 17:41:10,924 - ForexBot - INFO - 🔄 حساب المؤشرات الفنية...
+2025-10-26 17:41:10,926 - ForexBot - INFO - 🔄 بدء حساب جميع المؤشرات الفنية...
+2025-10-26 17:41:10,929 - ForexBot - INFO - ✅ تم حساب RSI (period=14)
+2025-10-26 17:41:10,931 - ForexBot - INFO - ✅ تم حساب MACD (fast=12, slow=26, signal=9)
+2025-10-26 17:41:10,932 - ForexBot - INFO - ✅ تم حساب EMA للفترات: [9, 21, 50]
+2025-10-26 17:41:10,935 - ForexBot - INFO - ✅ تم حساب Bollinger Bands (period=20, std=2)
+2025-10-26 17:41:10,951 - ForexBot - INFO - ✅ تم حساب ATR (period=14)
+2025-10-26 17:41:11,016 - ForexBot - INFO - ✅ تم حساب ميزات السعر الإضافية
+2025-10-26 17:41:11,018 - ForexBot - WARNING - ⚠️ بيانات الحجم غير متوفرة
+2025-10-26 17:41:11,020 - ForexBot - INFO - 🗑️ تم حذف 134 صف يحتوي على قيم مفقودة
+2025-10-26 17:41:11,020 - ForexBot - INFO - ✅ اكتملت جميع المؤشرات الفنية - البيانات النهائية: 1219 صف
+2025-10-26 17:41:11,022 - ForexBot - INFO - 📊 تم تحضير 22 ميزة للتعلم الآلي
+2025-10-26 17:41:11,023 - ForexBot - INFO -    الميزات: rsi, macd, macd_signal, macd_diff, ema_9...
+2025-10-26 17:41:11,023 - ForexBot - INFO - 🤖 بدء التنبؤ...
+2025-10-26 17:41:11,023 - ForexBot - INFO - 🤖 بدء Ensemble prediction لـ EUR/USD...
+2025-10-26 17:41:11,023 - ForexBot - INFO - 🔍 تنبؤ Gemini...
+2025-10-26 17:41:11,023 - ForexBot - INFO - 🤖 إرسال طلب تحليل إلى Gemini لـ EUR/USD...
+2025-10-26 17:41:11,957 - ForexBot - INFO - ✅ تحليل Gemini: neutral (ثقة: 70.00%)
+2025-10-26 17:41:11,957 - ForexBot - INFO -    → Gemini: neutral (70.00%)
+2025-10-26 17:41:11,958 - ForexBot - INFO - 🔍 تنبؤ XGBoost...
+2025-10-26 17:41:11,960 - ForexBot - INFO - 📊 XGBoost التفصيل: prediction=1, proba_down=0.258, proba_up=0.742
+2025-10-26 17:41:11,960 - ForexBot - INFO -    → XGBoost: up (74.21%)
+2025-10-26 17:41:11,961 - ForexBot - INFO - 🔍 تنبؤ LSTM (EUR/USD) (بيانات: 60 صف من أصل 1218)...
+2025-10-26 17:41:12,016 - ForexBot - INFO - 📊 LSTM التفصيل: prediction=0, proba_down=0.643, proba_up=0.357
+2025-10-26 17:41:12,017 - ForexBot - INFO -    → LSTM (EUR/USD): down (64.27%)
+2025-10-26 17:41:12,017 - ForexBot - INFO - ✅ Ensemble نتيجة: neutral (ثقة: 28.00%, اتفاق: 1/3)
+2025-10-26 17:41:12,018 - ForexBot - INFO - 📊 تم تسجيل إشارة: EUR/USD neutral (28.0%)
+2025-10-26 17:41:30,199 - ForexBot - INFO - 📩 رسالة: 💱 الأزواج المتاحة
+2025-10-26 17:41:37,529 - ForexBot - INFO - 📩 رسالة: USD/JPY
+2025-10-26 17:41:39,568 - ForexBot - INFO - 📩 رسالة: 📊 إشارة جديدة
+2025-10-26 17:41:39,763 - ForexBot - INFO - 🔄 جمع بيانات USD/JPY...
+2025-10-26 17:41:39,763 - ForexBot - INFO - 🔄 بدء جمع بيانات USD/JPY من جميع المصادر...
+2025-10-26 17:41:40,002 - ForexBot - INFO - ✅ تم جمع بيانات USD/JPY من Twelve Data: 100 سجل
+2025-10-26 17:41:40,077 - ForexBot - INFO - ✅ تم جمع بيانات USD/JPY من Exchangerate API: 152.82
+2025-10-26 17:41:40,183 - ForexBot - INFO - ✅ تم جمع بيانات USD/JPY من FastForex: 152.88
+2025-10-26 17:41:40,420 - ForexBot - INFO - ✅ تم جمع بيانات USD/JPY من Yahoo Finance: 1319 سجل
+2025-10-26 17:41:40,423 - ForexBot - INFO - ✅ تم دمج 4 مصادر بيانات لـ USD/JPY: 1321 سجل
+2025-10-26 17:41:40,423 - ForexBot - INFO - 🔄 حساب المؤشرات الفنية...
+2025-10-26 17:41:40,423 - ForexBot - INFO - 🔄 بدء حساب جميع المؤشرات الفنية...
+2025-10-26 17:41:40,426 - ForexBot - INFO - ✅ تم حساب RSI (period=14)
+2025-10-26 17:41:40,427 - ForexBot - INFO - ✅ تم حساب MACD (fast=12, slow=26, signal=9)
+2025-10-26 17:41:40,428 - ForexBot - INFO - ✅ تم حساب EMA للفترات: [9, 21, 50]
+2025-10-26 17:41:40,431 - ForexBot - INFO - ✅ تم حساب Bollinger Bands (period=20, std=2)
+2025-10-26 17:41:40,439 - ForexBot - INFO - ✅ تم حساب ATR (period=14)
+2025-10-26 17:41:40,444 - ForexBot - INFO - ✅ تم حساب ميزات السعر الإضافية
+2025-10-26 17:41:40,445 - ForexBot - WARNING - ⚠️ بيانات الحجم غير متوفرة
+2025-10-26 17:41:40,446 - ForexBot - INFO - 🗑️ تم حذف 109 صف يحتوي على قيم مفقودة
+2025-10-26 17:41:40,512 - ForexBot - INFO - ✅ اكتملت جميع المؤشرات الفنية - البيانات النهائية: 1212 صف
+2025-10-26 17:41:40,515 - ForexBot - INFO - 📊 تم تحضير 22 ميزة للتعلم الآلي
+2025-10-26 17:41:40,515 - ForexBot - INFO -    الميزات: rsi, macd, macd_signal, macd_diff, ema_9...
+2025-10-26 17:41:40,515 - ForexBot - INFO - 🔧 إنشاء نموذج LSTM جديد لـ USD/JPY
+2025-10-26 17:41:40,515 - ForexBot - INFO - 🔧 جهاز LSTM (USD_JPY): cpu
+2025-10-26 17:41:40,516 - ForexBot - INFO - ℹ️ لم يتم العثور على نموذج محفوظ - سيتم التدريب عند الحاجة
+2025-10-26 17:41:40,516 - ForexBot - INFO - 🔧 النماذج غير مدربة - بدء التدريب...
+2025-10-26 17:41:40,701 - ForexBot - INFO - 🎓 تدريب LSTM لـ USD/JPY...
+2025-10-26 17:41:40,881 - ForexBot - INFO - 🎯 بدء تدريب LSTM لـ USD_JPY...
+2025-10-26 17:41:40,885 - ForexBot - INFO - 📊 تقسيم البيانات: Train=908, Val=183
+2025-10-26 17:42:21,933 - ForexBot - INFO - Epoch [5/50] - Train Loss: 0.7096, Train Acc: 50.11%, Val Loss: 0.6952, Val Acc: 45.36%
+2025-10-26 17:42:54,931 - ForexBot - INFO - Epoch [10/50] - Train Loss: 0.7084, Train Acc: 51.87%, Val Loss: 0.6949, Val Acc: 45.36%
+2025-10-26 17:43:06,016 - ForexBot - INFO - ⏹️ Early stopping at epoch 12
+2025-10-26 17:43:06,018 - ForexBot - INFO - ✅ تم تدريب LSTM بنجاح - Train Acc: 50.99%, Val Acc: 45.36%
+2025-10-26 17:43:06,023 - ForexBot - INFO - 💾 تم حفظ نموذج LSTM (USD_JPY) في lstm_forex_model_USD_JPY.pth
+2025-10-26 17:43:06,023 - ForexBot - INFO - ✅ تم تدريب LSTM لـ USD/JPY بنجاح
+2025-10-26 17:43:06,577 - ForexBot - INFO - 🤖 بدء التنبؤ...
+2025-10-26 17:43:06,578 - ForexBot - INFO - 🤖 بدء Ensemble prediction لـ USD/JPY...
+2025-10-26 17:43:06,578 - ForexBot - INFO - 🔍 تنبؤ Gemini...
+2025-10-26 17:43:06,578 - ForexBot - INFO - 🤖 إرسال طلب تحليل إلى Gemini لـ USD/JPY...
+2025-10-26 17:43:07,434 - ForexBot - INFO - ✅ تحليل Gemini: up (ثقة: 80.00%)
+2025-10-26 17:43:07,435 - ForexBot - INFO -    → Gemini: up (80.00%)
+2025-10-26 17:43:07,435 - ForexBot - INFO - 🔍 تنبؤ XGBoost...
+2025-10-26 17:43:07,436 - ForexBot - INFO - 📊 XGBoost التفصيل: prediction=1, proba_down=0.467, proba_up=0.533
+2025-10-26 17:43:07,437 - ForexBot - INFO -    → XGBoost: up (53.34%)
+2025-10-26 17:43:07,437 - ForexBot - INFO - 🔍 تنبؤ LSTM (USD/JPY) (بيانات: 60 صف من أصل 1211)...
+2025-10-26 17:43:07,535 - ForexBot - INFO - 📊 LSTM التفصيل: prediction=1, proba_down=0.498, proba_up=0.502
+2025-10-26 17:43:07,536 - ForexBot - INFO -    → LSTM (USD/JPY): up (50.17%)
+2025-10-26 17:43:07,536 - ForexBot - INFO - ✅ Ensemble نتيجة: neutral (ثقة: 63.21%, اتفاق: 3/3)
+2025-10-26 17:43:07,537 - ForexBot - INFO - 📊 تم تسجيل إشارة: USD/JPY neutral (63.2%)
+2025-10-26 17:43:16,949 - ForexBot - INFO - 📩 رسالة: 📊 إشارة جديدة
+2025-10-26 17:43:17,597 - ForexBot - INFO - 🔄 جمع بيانات USD/JPY...
+2025-10-26 17:43:17,598 - ForexBot - INFO - 🔄 بدء جمع بيانات USD/JPY من جميع المصادر...
+2025-10-26 17:43:17,814 - ForexBot - INFO - ✅ تم جمع بيانات USD/JPY من Twelve Data: 100 سجل
+2025-10-26 17:43:17,903 - ForexBot - INFO - ✅ تم جمع بيانات USD/JPY من Exchangerate API: 152.82
+2025-10-26 17:43:18,007 - ForexBot - INFO - ✅ تم جمع بيانات USD/JPY من FastForex: 152.88
+2025-10-26 17:43:18,195 - ForexBot - INFO - ✅ تم جمع بيانات USD/JPY من Yahoo Finance: 1319 سجل
+2025-10-26 17:43:18,198 - ForexBot - INFO - ✅ تم دمج 4 مصادر بيانات لـ USD/JPY: 1321 سجل
+2025-10-26 17:43:18,198 - ForexBot - INFO - 🔄 حساب المؤشرات الفنية...
+2025-10-26 17:43:18,199 - ForexBot - INFO - 🔄 بدء حساب جميع المؤشرات الفنية...
+2025-10-26 17:43:18,201 - ForexBot - INFO - ✅ تم حساب RSI (period=14)
+2025-10-26 17:43:18,203 - ForexBot - INFO - ✅ تم حساب MACD (fast=12, slow=26, signal=9)
+2025-10-26 17:43:18,204 - ForexBot - INFO - ✅ تم حساب EMA للفترات: [9, 21, 50]
+2025-10-26 17:43:18,216 - ForexBot - INFO - ✅ تم حساب Bollinger Bands (period=20, std=2)
+2025-10-26 17:43:18,234 - ForexBot - INFO - ✅ تم حساب ATR (period=14)
+2025-10-26 17:43:18,242 - ForexBot - INFO - ✅ تم حساب ميزات السعر الإضافية
+2025-10-26 17:43:18,243 - ForexBot - WARNING - ⚠️ بيانات الحجم غير متوفرة
+2025-10-26 17:43:18,245 - ForexBot - INFO - 🗑️ تم حذف 109 صف يحتوي على قيم مفقودة
+2025-10-26 17:43:18,245 - ForexBot - INFO - ✅ اكتملت جميع المؤشرات الفنية - البيانات النهائية: 1212 صف
+2025-10-26 17:43:18,251 - ForexBot - INFO - 📊 تم تحضير 22 ميزة للتعلم الآلي
+2025-10-26 17:43:18,256 - ForexBot - INFO -    الميزات: rsi, macd, macd_signal, macd_diff, ema_9...
+2025-10-26 17:43:18,257 - ForexBot - INFO - 🤖 بدء التنبؤ...
+2025-10-26 17:43:18,257 - ForexBot - INFO - 🤖 بدء Ensemble prediction لـ USD/JPY...
+2025-10-26 17:43:18,257 - ForexBot - INFO - 🔍 تنبؤ Gemini...
+2025-10-26 17:43:18,257 - ForexBot - INFO - 🤖 إرسال طلب تحليل إلى Gemini لـ USD/JPY...
+2025-10-26 17:43:19,099 - ForexBot - INFO - ✅ تحليل Gemini: up (ثقة: 80.00%)
+2025-10-26 17:43:19,099 - ForexBot - INFO -    → Gemini: up (80.00%)
+2025-10-26 17:43:19,100 - ForexBot - INFO - 🔍 تنبؤ XGBoost...
+2025-10-26 17:43:19,102 - ForexBot - INFO - 📊 XGBoost التفصيل: prediction=1, proba_down=0.467, proba_up=0.533
+2025-10-26 17:43:19,102 - ForexBot - INFO -    → XGBoost: up (53.34%)
+2025-10-26 17:43:19,103 - ForexBot - INFO - 🔍 تنبؤ LSTM (USD/JPY) (بيانات: 60 صف من أصل 1211)...
+2025-10-26 17:43:19,221 - ForexBot - INFO - 📊 LSTM التفصيل: prediction=1, proba_down=0.498, proba_up=0.502
+2025-10-26 17:43:19,221 - ForexBot - INFO -    → LSTM (USD/JPY): up (50.17%)
+2025-10-26 17:43:19,221 - ForexBot - INFO - ✅ Ensemble نتيجة: neutral (ثقة: 63.21%, اتفاق: 3/3)
+2025-10-26 17:43:19,223 - ForexBot - INFO - 📊 تم تسجيل إشارة: USD/JPY neutral (63.2%)
+2025-10-26 17:43:46,165 - ForexBot - INFO - 📩 رسالة: 💱 الأزواج المتاحة
+2025-10-26 17:43:53,398 - ForexBot - INFO - 📩 رسالة: GBP/USD
+2025-10-26 17:43:57,718 - ForexBot - INFO - 📩 رسالة: 📊 إشارة جديدة
+2025-10-26 17:43:57,899 - ForexBot - INFO - 🔄 جمع بيانات GBP/USD...
+2025-10-26 17:43:57,899 - ForexBot - INFO - 🔄 بدء جمع بيانات GBP/USD من جميع المصادر...
+2025-10-26 17:43:58,209 - ForexBot - INFO - ✅ تم جمع بيانات GBP/USD من Twelve Data: 100 سجل
+2025-10-26 17:43:58,291 - ForexBot - INFO - ✅ تم جمع بيانات GBP/USD من Exchangerate API: 1.33
+2025-10-26 17:43:58,423 - ForexBot - INFO - ✅ تم جمع بيانات GBP/USD من FastForex: 1.33107
+2025-10-26 17:43:58,540 - ForexBot - INFO - ✅ تم جمع بيانات GBP/USD من Yahoo Finance: 1342 سجل
+2025-10-26 17:43:58,543 - ForexBot - INFO - ✅ تم دمج 4 مصادر بيانات لـ GBP/USD: 1353 سجل
+2025-10-26 17:43:58,543 - ForexBot - INFO - 🔄 حساب المؤشرات الفنية...
+2025-10-26 17:43:58,544 - ForexBot - INFO - 🔄 بدء حساب جميع المؤشرات الفنية...
+2025-10-26 17:43:58,546 - ForexBot - INFO - ✅ تم حساب RSI (period=14)
+2025-10-26 17:43:58,554 - ForexBot - INFO - ✅ تم حساب MACD (fast=12, slow=26, signal=9)
+2025-10-26 17:43:58,558 - ForexBot - INFO - ✅ تم حساب EMA للفترات: [9, 21, 50]
+2025-10-26 17:43:58,566 - ForexBot - INFO - ✅ تم حساب Bollinger Bands (period=20, std=2)
+2025-10-26 17:43:58,616 - ForexBot - INFO - ✅ تم حساب ATR (period=14)
+2025-10-26 17:43:58,629 - ForexBot - INFO - ✅ تم حساب ميزات السعر الإضافية
+2025-10-26 17:43:58,631 - ForexBot - WARNING - ⚠️ بيانات الحجم غير متوفرة
+2025-10-26 17:43:58,643 - ForexBot - INFO - 🗑️ تم حذف 110 صف يحتوي على قيم مفقودة
+2025-10-26 17:43:58,645 - ForexBot - INFO - ✅ اكتملت جميع المؤشرات الفنية - البيانات النهائية: 1243 صف
+2025-10-26 17:43:58,648 - ForexBot - INFO - 📊 تم تحضير 22 ميزة للتعلم الآلي
+2025-10-26 17:43:58,648 - ForexBot - INFO -    الميزات: rsi, macd, macd_signal, macd_diff, ema_9...
+2025-10-26 17:43:58,648 - ForexBot - INFO - 🔧 إنشاء نموذج LSTM جديد لـ GBP/USD
+2025-10-26 17:43:58,649 - ForexBot - INFO - 🔧 جهاز LSTM (GBP_USD): cpu
+2025-10-26 17:43:58,649 - ForexBot - INFO - ℹ️ لم يتم العثور على نموذج محفوظ - سيتم التدريب عند الحاجة
+2025-10-26 17:43:58,649 - ForexBot - INFO - 🔧 النماذج غير مدربة - بدء التدريب...
+2025-10-26 17:43:58,877 - ForexBot - INFO - 🎓 تدريب LSTM لـ GBP/USD...
+2025-10-26 17:43:59,055 - ForexBot - INFO - 🎯 بدء تدريب LSTM لـ GBP_USD...
+2025-10-26 17:43:59,059 - ForexBot - INFO - 📊 تقسيم البيانات: Train=933, Val=189
+2025-10-26 17:44:27,839 - ForexBot - INFO - Epoch [5/50] - Train Loss: 0.7080, Train Acc: 56.91%, Val Loss: 0.6960, Val Acc: 50.79%
+2025-10-26 17:44:56,014 - ForexBot - INFO - Epoch [10/50] - Train Loss: 0.7070, Train Acc: 56.81%, Val Loss: 0.6966, Val Acc: 50.79%
+2025-10-26 17:45:04,418 - ForexBot - INFO - ⏹️ Early stopping at epoch 11
+2025-10-26 17:45:04,420 - ForexBot - INFO - ✅ تم تدريب LSTM بنجاح - Train Acc: 56.81%, Val Acc: 50.79%
+2025-10-26 17:45:04,425 - ForexBot - INFO - 💾 تم حفظ نموذج LSTM (GBP_USD) في lstm_forex_model_GBP_USD.pth
+2025-10-26 17:45:04,426 - ForexBot - INFO - ✅ تم تدريب LSTM لـ GBP/USD بنجاح
+2025-10-26 17:45:04,912 - ForexBot - INFO - 🤖 بدء التنبؤ...
+2025-10-26 17:45:04,912 - ForexBot - INFO - 🤖 بدء Ensemble prediction لـ GBP/USD...
+2025-10-26 17:45:04,912 - ForexBot - INFO - 🔍 تنبؤ Gemini...
+2025-10-26 17:45:04,913 - ForexBot - INFO - 🤖 إرسال طلب تحليل إلى Gemini لـ GBP/USD...
+2025-10-26 17:45:05,881 - ForexBot - INFO - ✅ تحليل Gemini: up (ثقة: 80.00%)
+2025-10-26 17:45:05,882 - ForexBot - INFO -    → Gemini: up (80.00%)
+2025-10-26 17:45:05,882 - ForexBot - INFO - 🔍 تنبؤ XGBoost...
+2025-10-26 17:45:05,889 - ForexBot - INFO - 📊 XGBoost التفصيل: prediction=1, proba_down=0.306, proba_up=0.694
+2025-10-26 17:45:05,890 - ForexBot - INFO -    → XGBoost: up (69.45%)
+2025-10-26 17:45:05,890 - ForexBot - INFO - 🔍 تنبؤ LSTM (GBP/USD) (بيانات: 60 صف من أصل 1242)...
+2025-10-26 17:45:05,939 - ForexBot - INFO - 📊 LSTM التفصيل: prediction=0, proba_down=0.559, proba_up=0.441
+2025-10-26 17:45:05,939 - ForexBot - INFO -    → LSTM (GBP/USD): down (55.95%)
+2025-10-26 17:45:05,939 - ForexBot - INFO - ✅ Ensemble نتيجة: neutral (ثقة: 56.31%, اتفاق: 2/3)
+2025-10-26 17:45:05,941 - ForexBot - INFO - 📊 تم تسجيل إشارة: GBP/USD neutral (56.3%)
+2025-10-26 17:51:12,243 - ForexBot - INFO - 📩 رسالة: 📊 إشارة جديدة
+2025-10-26 17:51:12,741 - ForexBot - INFO - 🔄 جمع بيانات GBP/USD...
+2025-10-26 17:51:12,741 - ForexBot - INFO - 🔄 بدء جمع بيانات GBP/USD من جميع المصادر...
+2025-10-26 17:51:13,219 - ForexBot - INFO - ✅ تم جمع بيانات GBP/USD من Twelve Data: 100 سجل
+2025-10-26 17:51:13,306 - ForexBot - INFO - ✅ تم جمع بيانات GBP/USD من Exchangerate API: 1.33
+2025-10-26 17:51:13,513 - ForexBot - INFO - ✅ تم جمع بيانات GBP/USD من FastForex: 1.33107
+2025-10-26 17:51:13,695 - ForexBot - INFO - ✅ تم جمع بيانات GBP/USD من Yahoo Finance: 1342 سجل
+2025-10-26 17:51:13,709 - ForexBot - INFO - ✅ تم دمج 4 مصادر بيانات لـ GBP/USD: 1353 سجل
+2025-10-26 17:51:13,711 - ForexBot - INFO - 🔄 حساب المؤشرات الفنية...
+2025-10-26 17:51:13,712 - ForexBot - INFO - 🔄 بدء حساب جميع المؤشرات الفنية...
+2025-10-26 17:51:13,716 - ForexBot - INFO - ✅ تم حساب RSI (period=14)
+2025-10-26 17:51:13,729 - ForexBot - INFO - ✅ تم حساب MACD (fast=12, slow=26, signal=9)
+2025-10-26 17:51:13,731 - ForexBot - INFO - ✅ تم حساب EMA للفترات: [9, 21, 50]
+2025-10-26 17:51:13,737 - ForexBot - INFO - ✅ تم حساب Bollinger Bands (period=20, std=2)
+2025-10-26 17:51:13,758 - ForexBot - INFO - ✅ تم حساب ATR (period=14)
+2025-10-26 17:51:13,765 - ForexBot - INFO - ✅ تم حساب ميزات السعر الإضافية
+2025-10-26 17:51:13,766 - ForexBot - WARNING - ⚠️ بيانات الحجم غير متوفرة
+2025-10-26 17:51:13,770 - ForexBot - INFO - 🗑️ تم حذف 110 صف يحتوي على قيم مفقودة
+2025-10-26 17:51:13,770 - ForexBot - INFO - ✅ اكتملت جميع المؤشرات الفنية - البيانات النهائية: 1243 صف
+2025-10-26 17:51:13,772 - ForexBot - INFO - 📊 تم تحضير 22 ميزة للتعلم الآلي
+2025-10-26 17:51:13,772 - ForexBot - INFO -    الميزات: rsi, macd, macd_signal, macd_diff, ema_9...
+2025-10-26 17:51:13,773 - ForexBot - INFO - 🤖 بدء التنبؤ...
+2025-10-26 17:51:13,773 - ForexBot - INFO - 🤖 بدء Ensemble prediction لـ GBP/USD...
+2025-10-26 17:51:13,773 - ForexBot - INFO - 🔍 تنبؤ Gemini...
+2025-10-26 17:51:13,773 - ForexBot - INFO - 🤖 إرسال طلب تحليل إلى Gemini لـ GBP/USD...
+2025-10-26 17:51:14,948 - ForexBot - INFO - ✅ تحليل Gemini: up (ثقة: 80.00%)
+2025-10-26 17:51:14,950 - ForexBot - INFO -    → Gemini: up (80.00%)
+2025-10-26 17:51:14,951 - ForexBot - INFO - 🔍 تنبؤ XGBoost...
+2025-10-26 17:51:14,952 - ForexBot - INFO - 📊 XGBoost التفصيل: prediction=1, proba_down=0.306, proba_up=0.694
+2025-10-26 17:51:14,953 - ForexBot - INFO -    → XGBoost: up (69.45%)
+2025-10-26 17:51:14,953 - ForexBot - INFO - 🔍 تنبؤ LSTM (GBP/USD) (بيانات: 60 صف من أصل 1242)...
+2025-10-26 17:51:15,046 - ForexBot - INFO - 📊 LSTM التفصيل: prediction=0, proba_down=0.559, proba_up=0.441
+2025-10-26 17:51:15,048 - ForexBot - INFO -    → LSTM (GBP/USD): down (55.95%)
+2025-10-26 17:51:15,049 - ForexBot - INFO - ✅ Ensemble نتيجة: neutral (ثقة: 56.31%, اتفاق: 2/3)
+2025-10-26 17:51:15,052 - ForexBot - INFO - 📊 تم تسجيل إشارة: GBP/USD neutral (56.3%)
+2025-10-26 17:52:38,889 - ForexBot - INFO - 👤 مستخدم جديد: Garren_Support
+2025-10-26 17:53:51,192 - ForexBot - INFO - 👤 مستخدم جديد: Garren_Support
+2025-10-26 17:53:57,014 - ForexBot - INFO - 📩 رسالة: 📊 إشارة جديدة
+2025-10-26 17:53:57,495 - ForexBot - INFO - 🔄 جمع بيانات GBP/USD...
+2025-10-26 17:53:57,495 - ForexBot - INFO - 🔄 بدء جمع بيانات GBP/USD من جميع المصادر...
+2025-10-26 17:53:57,912 - ForexBot - INFO - ✅ تم جمع بيانات GBP/USD من Twelve Data: 100 سجل
+2025-10-26 17:53:58,024 - ForexBot - INFO - ✅ تم جمع بيانات GBP/USD من Exchangerate API: 1.33
+2025-10-26 17:53:58,132 - ForexBot - INFO - ✅ تم جمع بيانات GBP/USD من FastForex: 1.33107
+2025-10-26 17:53:58,249 - ForexBot - INFO - ✅ تم جمع بيانات GBP/USD من Yahoo Finance: 1342 سجل
+2025-10-26 17:53:58,252 - ForexBot - INFO - ✅ تم دمج 4 مصادر بيانات لـ GBP/USD: 1353 سجل
+2025-10-26 17:53:58,253 - ForexBot - INFO - 🔄 حساب المؤشرات الفنية...
+2025-10-26 17:53:58,253 - ForexBot - INFO - 🔄 بدء حساب جميع المؤشرات الفنية...
+2025-10-26 17:53:58,256 - ForexBot - INFO - ✅ تم حساب RSI (period=14)
+2025-10-26 17:53:58,258 - ForexBot - INFO - ✅ تم حساب MACD (fast=12, slow=26, signal=9)
+2025-10-26 17:53:58,260 - ForexBot - INFO - ✅ تم حساب EMA للفترات: [9, 21, 50]
+2025-10-26 17:53:58,314 - ForexBot - INFO - ✅ تم حساب Bollinger Bands (period=20, std=2)
+2025-10-26 17:53:58,323 - ForexBot - INFO - ✅ تم حساب ATR (period=14)
+2025-10-26 17:53:58,328 - ForexBot - INFO - ✅ تم حساب ميزات السعر الإضافية
+2025-10-26 17:53:58,329 - ForexBot - WARNING - ⚠️ بيانات الحجم غير متوفرة
+2025-10-26 17:53:58,330 - ForexBot - INFO - 🗑️ تم حذف 110 صف يحتوي على قيم مفقودة
+2025-10-26 17:53:58,331 - ForexBot - INFO - ✅ اكتملت جميع المؤشرات الفنية - البيانات النهائية: 1243 صف
+2025-10-26 17:53:58,333 - ForexBot - INFO - 📊 تم تحضير 22 ميزة للتعلم الآلي
+2025-10-26 17:53:58,333 - ForexBot - INFO -    الميزات: rsi, macd, macd_signal, macd_diff, ema_9...
+2025-10-26 17:53:58,333 - ForexBot - INFO - 🤖 بدء التنبؤ...
+2025-10-26 17:53:58,333 - ForexBot - INFO - 🤖 بدء Ensemble prediction لـ GBP/USD...
+2025-10-26 17:53:58,333 - ForexBot - INFO - 🔍 تنبؤ Gemini...
+2025-10-26 17:53:58,335 - ForexBot - INFO - 🤖 إرسال طلب تحليل إلى Gemini لـ GBP/USD...
+2025-10-26 17:53:59,371 - ForexBot - INFO - ✅ تحليل Gemini: up (ثقة: 80.00%)
+2025-10-26 17:53:59,371 - ForexBot - INFO -    → Gemini: up (80.00%)
+2025-10-26 17:53:59,372 - ForexBot - INFO - 🔍 تنبؤ XGBoost...
+2025-10-26 17:53:59,373 - ForexBot - INFO - 📊 XGBoost التفصيل: prediction=1, proba_down=0.306, proba_up=0.694
+2025-10-26 17:53:59,373 - ForexBot - INFO -    → XGBoost: up (69.45%)
+2025-10-26 17:53:59,374 - ForexBot - INFO - 🔍 تنبؤ LSTM (GBP/USD) (بيانات: 60 صف من أصل 1242)...
+2025-10-26 17:53:59,386 - ForexBot - INFO - 📊 LSTM التفصيل: prediction=0, proba_down=0.559, proba_up=0.441
+2025-10-26 17:53:59,386 - ForexBot - INFO -    → LSTM (GBP/USD): down (55.95%)
+2025-10-26 17:53:59,386 - ForexBot - INFO - ✅ Ensemble نتيجة: neutral (ثقة: 56.31%, اتفاق: 2/3)
+2025-10-26 17:53:59,387 - ForexBot - INFO - 📊 تم تسجيل إشارة: GBP/USD neutral (56.3%)

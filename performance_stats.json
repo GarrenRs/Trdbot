@@ -1,0 +1,193 @@
+{
+  "total_signals": 21,
+  "valid_signals": 0,
+  "invalid_signals": 21,
+  "signals_by_pair": {
+    "EUR/USD": 10,
+    "AUD/USD": 1,
+    "GBP/USD": 6,
+    "USD/CAD": 2,
+    "USD/JPY": 2
+  },
+  "signals_by_direction": {
+    "up": 0,
+    "down": 0,
+    "neutral": 21
+  },
+  "average_confidence": 0.41508003484635136,
+  "model_agreements": {
+    "1": 0,
+    "2": 1,
+    "3": 0
+  },
+  "history": [
+    {
+      "timestamp": "2025-10-26T17:08:15.453136",
+      "pair": "EUR/USD",
+      "direction": "neutral",
+      "confidence": 0.27999999999999997,
+      "is_valid": false,
+      "agreement": 2
+    },
+    {
+      "timestamp": "2025-10-26T17:10:35.623779",
+      "pair": "EUR/USD",
+      "direction": "neutral",
+      "confidence": 0.27999999999999997,
+      "is_valid": false,
+      "agreement": 1
+    },
+    {
+      "timestamp": "2025-10-26T17:10:51.007817",
+      "pair": "EUR/USD",
+      "direction": "neutral",
+      "confidence": 0.27999999999999997,
+      "is_valid": false,
+      "agreement": 1
+    },
+    {
+      "timestamp": "2025-10-26T17:11:19.310559",
+      "pair": "AUD/USD",
+      "direction": "neutral",
+      "confidence": 0.27999999999999997,
+      "is_valid": false,
+      "agreement": 1
+    },
+    {
+      "timestamp": "2025-10-26T17:14:18.940745",
+      "pair": "EUR/USD",
+      "direction": "neutral",
+      "confidence": 0.27999999999999997,
+      "is_valid": false,
+      "agreement": 1
+    },
+    {
+      "timestamp": "2025-10-26T17:16:51.399885",
+      "pair": "EUR/USD",
+      "direction": "neutral",
+      "confidence": 0.27999999999999997,
+      "is_valid": false,
+      "agreement": 1
+    },
+    {
+      "timestamp": "2025-10-26T17:19:44.527812",
+      "pair": "EUR/USD",
+      "direction": "neutral",
+      "confidence": 0.27999999999999997,
+      "is_valid": false,
+      "agreement": 1
+    },
+    {
+      "timestamp": "2025-10-26T17:24:17.554949",
+      "pair": "EUR/USD",
+      "direction": "neutral",
+      "confidence": 0.27999999999999997,
+      "is_valid": false,
+      "agreement": 1
+    },
+    {
+      "timestamp": "2025-10-26T17:31:23.547268",
+      "pair": "EUR/USD",
+      "direction": "neutral",
+      "confidence": 0.27999999999999997,
+      "is_valid": false,
+      "agreement": 1
+    },
+    {
+      "timestamp": "2025-10-26T17:33:31.064456",
+      "pair": "GBP/USD",
+      "direction": "neutral",
+      "confidence": 0.5630575489997864,
+      "is_valid": false,
+      "agreement": 2
+    },
+    {
+      "timestamp": "2025-10-26T17:33:44.868330",
+      "pair": "GBP/USD",
+      "direction": "neutral",
+      "confidence": 0.5630575489997864,
+      "is_valid": false,
+      "agreement": 2
+    },
+    {
+      "timestamp": "2025-10-26T17:33:56.669531",
+      "pair": "GBP/USD",
+      "direction": "neutral",
+      "confidence": 0.5630575489997864,
+      "is_valid": false,
+      "agreement": 2
+    },
+    {
+      "timestamp": "2025-10-26T17:34:12.837161",
+      "pair": "USD/CAD",
+      "direction": "neutral",
+      "confidence": 0.4970480024814605,
+      "is_valid": false,
+      "agreement": 2
+    },
+    {
+      "timestamp": "2025-10-26T17:34:20.913827",
+      "pair": "USD/CAD",
+      "direction": "neutral",
+      "confidence": 0.4970480024814605,
+      "is_valid": false,
+      "agreement": 2
+    },
+    {
+      "timestamp": "2025-10-26T17:40:20.939313",
+      "pair": "EUR/USD",
+      "direction": "neutral",
+      "confidence": 0.27999999999999997,
+      "is_valid": false,
+      "agreement": 1
+    },
+    {
+      "timestamp": "2025-10-26T17:41:12.017461",
+      "pair": "EUR/USD",
+      "direction": "neutral",
+      "confidence": 0.27999999999999997,
+      "is_valid": false,
+      "agreement": 1
+    },
+    {
+      "timestamp": "2025-10-26T17:43:07.536907",
+      "pair": "USD/JPY",
+      "direction": "neutral",
+      "confidence": 0.6321197164058686,
+      "is_valid": false,
+      "agreement": 3
+    },
+    {
+      "timestamp": "2025-10-26T17:43:19.222134",
+      "pair": "USD/JPY",
+      "direction": "neutral",
+      "confidence": 0.6321197164058686,
+      "is_valid": false,
+      "agreement": 3
+    },
+    {
+      "timestamp": "2025-10-26T17:45:05.940131",
+      "pair": "GBP/USD",
+      "direction": "neutral",
+      "confidence": 0.5630575489997864,
+      "is_valid": false,
+      "agreement": 2
+    },
+    {
+      "timestamp": "2025-10-26T17:51:15.050876",
+      "pair": "GBP/USD",
+      "direction": "neutral",
+      "confidence": 0.5630575489997864,
+      "is_valid": false,
+      "agreement": 2
+    },
+    {
+      "timestamp": "2025-10-26T17:53:59.386775",
+      "pair": "GBP/USD",
+      "direction": "neutral",
+      "confidence": 0.5630575489997864,
+      "is_valid": false,
+      "agreement": 2
+    }
+  ]
+}

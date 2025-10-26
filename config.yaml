@@ -1,0 +1,93 @@
+# إعدادات البوت
+bot:
+  name: "ForexAI Bot"
+  description: "بوت ذكاء اصطناعي لتحليل سوق الفوركس"
+  
+# أزواج العملات المدعومة
+currency_pairs:
+  - "EUR/USD"
+  - "GBP/USD"
+  - "USD/JPY"
+  - "AUD/USD"
+  - "USD/CAD"
+
+# إعدادات التداول
+trading:
+  min_confidence: 0.75  # الحد الأدنى من الثقة لقبول الإشارة
+  min_timeframe: 1      # دقيقة
+  max_timeframe: 15     # دقيقة
+  stop_loss_pips: 10
+  take_profit_pips: 20
+  min_model_agreement: 2  # عدد النماذج التي يجب أن تتفق
+
+# مصادر البيانات
+data_sources:
+  alpha_vantage:
+    enabled: true
+    rate_limit: 5  # طلبات في الدقيقة
+  
+  twelve_data:
+    enabled: true
+    rate_limit: 8
+  
+  yfinance:
+    enabled: true
+    
+  fastforex:
+    enabled: true
+    rate_limit: 10
+    
+  rss_feeds:
+    enabled: true
+    feeds:
+      - "https://www.investing.com/rss/news.rss"
+      - "https://www.reuters.com/finance/rss"
+
+# إعدادات المؤشرات الفنية
+indicators:
+  rsi:
+    period: 14
+  macd:
+    fast_period: 12
+    slow_period: 26
+    signal_period: 9
+  ema:
+    periods: [9, 21, 50]
+  bollinger_bands:
+    period: 20
+    std_dev: 2
+  atr:
+    period: 14
+
+# إعدادات نماذج التعلم الآلي
+models:
+  xgboost:
+    enabled: true
+    max_depth: 6
+    learning_rate: 0.1
+    n_estimators: 100
+    
+  lstm:
+    enabled: true
+    sequence_length: 60
+    hidden_size: 128
+    num_layers: 2
+    dropout: 0.2
+    
+  gemini:
+    enabled: true
+    model: "gemini-2.0-flash"
+    temperature: 0.3
+    max_tokens: 2048
+
+# إعدادات قاعدة البيانات
+database:
+  type: "duckdb"
+  path: "forex_data.duckdb"
+  backup_interval: 3600  # ثانية
+
+# إعدادات السجلات
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  file: "forex_bot.log"
